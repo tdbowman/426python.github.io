@@ -404,6 +404,10 @@ students = db.get_all_students()
 db.export_to_json("students.json")
 ```
 
+## 🤖 Foundations First: AI and This Week
+
+AI database code often builds SQL with f-strings. Parameterized queries are how you keep a program safe from SQL injection. This week's chapters end with an **AI check**.
+
 ## Summary
 
 ✅ **JSON** - Lightweight data format  

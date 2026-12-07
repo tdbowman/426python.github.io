@@ -405,6 +405,15 @@ for day, amount in sales:
         print(f"  {day}: ${amount}")
 ```
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI writes list code that usually works, and sometimes shares one list between two names without saying so.
+
+**What you need to know to check them.** The difference between a copy and a second name for the same list, and between `sort()` and `sorted()`.
+
+**Try it.** Ask an AI to "make a backup of a list before changing it." Does it write `backup = books`? Change `books` and print `backup` to see why that matters. (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **Lists** - Mutable, use square brackets `[]`  

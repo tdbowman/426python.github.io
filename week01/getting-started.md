@@ -192,3 +192,13 @@ Don't worry if you make mistakes—that's part of learning!
 ---
 
 **Next:** Learn about [Variables and Naming Conventions](variables-and-naming.md)
+
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI assistants are built into the tools you'll use: Gemini in Google Colab, Copilot in VS Code. They can write a whole cell before you finish typing.
+
+**What you need to know to check them.** What a cell is, the order cells run in, and that a notebook remembers variables from cells you ran earlier. AI-written code often assumes something was defined in a cell you never ran.
+
+**Try it.** Ask an AI to write a cell that prints your name and today's date. Before you run it, predict exactly what it will print, and explain every line. (Not for graded work; see the course's AI Use Policy.)
+```
+

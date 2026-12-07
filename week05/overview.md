@@ -143,3 +143,8 @@ This week you'll create programs that:
 ---
 
 Let's start with [For Loops](for-loops.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI writes loops instantly, including off-by-one errors and loops that never stop. Tracing a loop by hand is how you catch them. This week's chapters end with an **AI check**.
+

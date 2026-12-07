@@ -262,6 +262,15 @@ with open("report.txt", "w") as file:
     file.write(f"\nAverage: {average:.1f}\n")
 ```
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI writes file-handling code that runs, often with mode `"w"` where `"a"` was needed, and without thinking about text encoding.
+
+**What you need to know to check them.** File modes (`"r"`, `"w"`, `"a"`), paths, `with`, and `encoding="utf-8"` for names with accents.
+
+**Try it.** Ask an AI for code that logs each checkout to a file. Run it twice. Is the first checkout still in the file? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **with open()** - Always use for automatic file closing  

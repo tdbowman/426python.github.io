@@ -151,3 +151,8 @@ This week you'll create programs that:
 ---
 
 Let's start with [Lists Fundamentals](lists-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI list code usually works. Knowing the difference between a copy and a second name for a list is how you catch the times it doesn't. This week's chapters end with an **AI check**.
+

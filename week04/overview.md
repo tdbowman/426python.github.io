@@ -134,3 +134,8 @@ This week you'll create:
 ---
 
 Let's start with [Function Basics](functions-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI writes whole functions from one sentence. Parameters, return values, and edge cases are how you test whether they work. This week's chapters end with an **AI check**.
+

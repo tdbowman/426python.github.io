@@ -187,3 +187,8 @@ The midterm covers Weeks 1-6:
 ---
 
 Let's start with [Dictionary Basics](dictionaries-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI merges and updates dictionaries in one line. Knowing that keys are unique is how you notice when data is silently overwritten. This week's chapters end with an **AI check**.
+

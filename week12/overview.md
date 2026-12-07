@@ -273,6 +273,10 @@ Examples:
 - Database records
 - UI components
 
+## 🤖 Foundations First: AI and This Week
+
+AI generates classes quickly, sometimes more than you need. Knowing what objects are for is how you judge whether a class helps. This week's chapters end with an **AI check**.
+
 ## Summary
 
 ✅ **Classes** - Blueprints for objects  

@@ -121,3 +121,8 @@ All assignments are due by 11:59 PM on the specified date in Canvas
 ---
 
 Let's start with [Module Basics](modules-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI suggests packages to install, and some of them don't exist. Knowing how imports and packages work is how you check before you install. This week's chapters end with an **AI check**.
+

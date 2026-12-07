@@ -132,6 +132,12 @@ Before starting Block 1, make sure you have:
 
 ---
 
+## 🤖 Foundations First: Python and AI
+
+AI assistants can now write Python for you: Gemini in Google Colab, Copilot in VS Code, and chat tools like ChatGPT and Claude. They are fast, fluent, and often wrong in ways only someone who understands the code will notice: a loop that skips an item, a calculation that drops a cent, a string method that mangles a name, a database query open to SQL injection.
+
+That is why this book teaches the foundations first. You have to understand programming to make full use of AI coding tools, and to know when not to trust them. Chapters end with an **AI check**: what AI tools do with that chapter's topic, what you need to know to check their work, and a short exercise to try. See the course's AI Use Policy for what is allowed in graded work.
+
 ## 🆘 Getting Help
 
 If you need assistance:

@@ -147,6 +147,10 @@ Week 1 introduced you to variables and basic naming. This week you'll learn:
 - Case sensitivity: `myVar` ≠ `myvar` ≠ `MyVar`
 ```
 
+## 🤖 Foundations First: AI and This Week
+
+AI rarely makes syntax errors, but it makes logic errors. Reading error messages and understanding types and operators is how you catch them. This week's chapters end with an **AI check**.
+
 ## What's Next?
 
 After completing Week 2, you'll be ready for Week 3 where we'll explore:

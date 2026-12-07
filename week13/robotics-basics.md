@@ -412,6 +412,15 @@ library.display(lib_robot.get_position())
 
 ---
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI writes robot control code, including sense-think-act loops.
+
+**What you need to know to check them.** What the robot should do when a sensor reading is missing or wrong, and that every loop needs a safe way to stop. In robotics, a bug moves something in the real world.
+
+**Try it.** Ask an AI for a sense-think-act loop for the library robot. What does its code do if the distance sensor returns `None`? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **Robotics = Sense + Decide + Act**  

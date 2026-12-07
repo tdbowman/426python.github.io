@@ -347,6 +347,15 @@ print("=" * 30)
    - Insert into a story template
 ```
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** Asked to "clean up" text, AI chains string methods like `.strip()`, `.lower()`, and `.title()`.
+
+**What you need to know to check them.** What each method actually does to real data. `.title()`, for example, turns "McDonald" into "Mcdonald" and "van der Berg" into "Van Der Berg".
+
+**Try it.** Ask an AI to clean a list of names that includes "McDonald", "O'Neil", "José", and "van der Berg". Whose name did its code change? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **String methods** - Powerful tools for text manipulation  

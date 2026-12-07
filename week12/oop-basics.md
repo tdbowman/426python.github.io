@@ -552,6 +552,15 @@ A robot is a textbook object: it has state that changes over time, behavior that
 | No `__str__` | `<object at 0x7f...>` when printing | Add `__str__` |
 | Inheriting when you meant composition | Awkward, deep hierarchies | Say "is a" vs "has a" out loud |
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI generates classes quickly, sometimes elaborate hierarchies where a dictionary and a function would do.
+
+**What you need to know to check them.** When a class helps, what `self` and `__init__` do, and the mutable default argument trap (`def __init__(self, books=[])`).
+
+**Try it.** Ask an AI for a `Patron` class that keeps a list of checked-out books. Make two patrons and check out a book for one. Does the other patron "have" it too? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **Class** — a blueprint; **object** — a thing built from it  

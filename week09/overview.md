@@ -101,3 +101,8 @@ All assignments are due by 11:59 PM on the specified date in Canvas
 ---
 
 Let's start with [File Operations](files-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI file code runs, but can overwrite your data. File modes, paths, and encodings are how you make sure it does what you meant. This week's chapters end with an **AI check**.
+

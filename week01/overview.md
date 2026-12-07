@@ -101,6 +101,10 @@ All assignments are due by 11:59 PM on the specified date in Canvas
 - [Real Python: Jupyter Notebook Introduction](https://realpython.com/jupyter-notebook-introduction/)
 - [PEP 8 Style Guide](https://www.python.org/dev/peps/pep-0008/)
 
+## 🤖 Foundations First: AI and This Week
+
+AI assistants are built into Jupyter, Colab, and VS Code. Knowing how cells and variables work is how you tell whether their code will run, and why. This week's chapters end with an **AI check**.
+
 ## What's Next?
 
 After completing Week 1, you'll move on to Week 2 where we'll dive deeper into:

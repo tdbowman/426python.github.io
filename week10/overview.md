@@ -203,6 +203,10 @@ print(weather)
 - **REST Countries** - Country information
 - **CoinGecko** - Cryptocurrency data
 
+## 🤖 Foundations First: AI and This Week
+
+AI invents API endpoints and hard-codes keys. Reading documentation and inspecting real JSON is how you check its work. This week's chapters end with an **AI check**.
+
 ## Summary
 
 ✅ **APIs** - Access data from web services  

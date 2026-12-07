@@ -437,6 +437,10 @@ Thank you for your hard work and dedication this semester. Programming is a jour
 
 ---
 
+## 🤖 Foundations First: AI and This Week
+
+By now you can read, test, and question code, whoever wrote it. That is the skill that makes AI coding tools useful instead of risky.
+
 ## Final Submission Checklist
 
 Before submitting, verify:

@@ -154,6 +154,10 @@ This week's concepts power:
 - **Reports** - formatting output professionally
 - **File processing** - reading and cleaning text files
 
+## 🤖 Foundations First: AI and This Week
+
+AI cleans text with a chain of string methods. Knowing what each method does to real names is how you spot what it breaks. This week's chapters end with an **AI check**.
+
 ## What's Next?
 
 After Week 3, you'll move to Week 4 where you'll learn about **Functions** - how to organize code into reusable blocks that make programs more powerful and maintainable.
