@@ -75,23 +75,24 @@ No necesitas motores ni circuitos para aprender los conceptos de la robótica. L
 - Sensores que detectan obstáculos
 - Lógica para navegar y tomar decisiones
 
-### [Semana 14: Proyecto final](../week14/overview.md)
+### [Semana 14: proyecto final](../week14/overview.md)
 - Construye un sistema completo de robot virtual
 - Elige entre estas opciones de proyecto:
-  - Robot autónomo de biblioteca
+  - Robot autónomo para la biblioteca
   - Navegador de respuesta a emergencias
-  - Robot de exploración guiado por IA
-  - Robot que toma decisiones conscientes de la ética
-- Demuestra y presenta tu trabajo
+  - Robot explorador guiado por IA
+  - Robot que toma decisiones con criterios éticos
+- Planifica rutas con búsqueda en anchura y A* ([Planificación de rutas](../week14/path-planning.ipynb))
+- Haz la demostración de tu robot en clase (5 minutos, en la última sesión)
 
 **Concepto clave:** sintetiza todo lo que has aprendido
 
 ### Semana 15: semana de trabajo del proyecto final
-- Sin material nuevo: es tu semana para construir y entregar
-- Pruebas y depuración finales
-- README, docstrings y video de demostración
-- Ensayo de reflexión
-- Entrega en Canvas
+- No hay material nuevo: es tu semana para construir y entregar
+- Pruebas finales y depuración
+- README, docstrings y el video de demostración opcional (puntos extra)
+- Reflexión
+- Entrega tu notebook y tu reflexión en Canvas a más tardar el viernes
 
 **Concepto clave:** entregar es parte del trabajo
 
@@ -137,21 +138,24 @@ No necesitas motores ni circuitos para aprender los conceptos de la robótica. L
 | Lógica de movimiento | ✔️ Obligatorio | ✔️ Obligatorio |
 | Diseño con POO | ✔️ Obligatorio | ✔️ Obligatorio (avanzado) |
 | Almacenamiento de datos | Opcional | ✔️ Obligatorio |
-| Componente de IA | Opcional | ✔️ Obligatorio |
+| Algoritmo de planificación de rutas (A*, Dijkstra) | Opcional | ✔️ Obligatorio |
+| Componente de IA o aprendizaje automático | Opcional | Opcional |
 | Documentación | Moderada | Extensa |
 | Reflexión | ✔️ Obligatoria | ✔️ Obligatoria (teórica) |
 
 ### Entregables
 
-1. **Código en Python**
+Puedes trabajar sin compañero o con un compañero.
+
+1. **Jupyter Notebook** (`LastName_FirstName_RoboticsCapstone.ipynb`)
    - Bien organizado y comentado
    - Usa los principios de la POO
    - Demuestra conceptos de robótica
 
-2. **Video de demostración** (2-3 minutos)
+2. **Video de demostración** (2-3 minutos, opcional, con puntos extra)
    - Muestra el robot en acción
-   - Explica sus funciones principales
-   - Demuestra su toma de decisiones
+   - Explica las características clave
+   - Demuestra la toma de decisiones
 
 3. **Documentación en un README**
    - Una explicación en lenguaje sencillo

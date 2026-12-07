@@ -121,3 +121,8 @@ Esto te permite organizar programas grandes en piezas manejables.
 
 ### 37 4f96506e
 La IA sugiere paquetes para instalar, y algunos no existen. Saber cómo funcionan las importaciones y los paquetes es la forma de comprobarlo antes de instalar. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 27 0917b6c1
+- **Tarea 2**: análisis de datos con Pandas y NumPy (se asigna esta semana y se entrega en la semana 11)
+- **Ejercicio 5**: se entrega esta semana (de la semana 7)
+- **Discusión semanal**: participa en el foro

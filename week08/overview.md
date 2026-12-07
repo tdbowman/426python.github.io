@@ -87,7 +87,7 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Assignment 2** - Assigned this week
+- **Assignment 2** - Analyzing Data with Pandas and NumPy (assigned this week; due Week 11)
 - **Exercise 5** - Due this week (from Week 7)
 - **Weekly Discussion** - Participate in forum
 

@@ -216,3 +216,57 @@ El Bloque 3 se conecta con sistemas externos. Vas a necesitar:
 
 ### 52 f6caeed9
 **¿Lista o listo para trabajar con datos?** ¡Vamos! 📊
+
+### 14 23b91065
+### [Semana 7: diccionarios](../week07/overview.md)
+- Pares clave-valor y operaciones con diccionarios
+- Métodos de los diccionarios (`.get()`, `.keys()`, `.values()`, `.items()`)
+- Diccionarios anidados
+- Comprensiones de diccionarios
+- Combinar diccionarios con listas
+- **EXAMEN PARCIAL** (abarca las semanas 1-6)
+
+### 17 38650031
+### Ejercicios interactivos
+- **Ejercicio 4**: bucles (semana 5)
+- **Ejercicio 5**: diccionarios (se asigna en la semana 7 y se entrega en la semana 8)
+
+### 18 d71b99ae
+### Tareas de programación
+- **Tarea 1**: procesamiento de datos con funciones (se entrega en la semana 6)
+
+### 19 bb2728dc
+### Evaluaciones
+- **EXAMEN PARCIAL** (semana 7)
+  - 90 minutos, en línea y supervisado en Canvas
+  - Abarca las semanas 1-6
+  - Fundamentos de programación, funciones, bucles, listas y tuplas
+
+### 32 f0aab367
+**Semana 5:** domina los bucles antes de seguir; todo los usa  
+**Semana 6:** practica los métodos de las listas hasta que te salgan solos  
+**Semana 7:** haz el examen parcial (semanas 1-6) y luego empieza con los diccionarios  
+
+### 41 ba50d1c9
+**Semanas 1-3:** fundamentos
+- Variables, tipos de datos, operadores
+- Métodos de cadenas, entrada y formato
+
+### 42 1bf77342
+**Semana 4:** lógica y funciones
+- Condicionales (if/elif/else)
+- Definir y llamar funciones
+- Parámetros, valores de retorno y docstrings
+
+### 43 8994edaf
+**Semanas 5-6:** bucles y estructuras de datos
+- Bucles (for y while)
+- Listas y tuplas
+- Métodos y operaciones de las listas
+
+### 45 49fabee2
+### Recursos de estudio
+- Ejercicios del libro (¡con calificación automática!)
+- Los ejercicios 1-4 y la tarea 1
+- Ejemplos de las discusiones semanales
+- Horas de consulta del profesor

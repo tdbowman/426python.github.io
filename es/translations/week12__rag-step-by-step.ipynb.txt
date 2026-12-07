@@ -1,0 +1,167 @@
+
+
+### 1 ee2cc2c2
+# Opcional: generación aumentada por recuperación, paso a paso
+
+### 2 b42c9c5b
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week12/rag-step-by-step.ipynb)
+
+### 3 08f4ef6c
+**Tema:** qué es RAG, dividir documentos en fragmentos, convertir texto en vectores, búsqueda por similitud, construir un prompt, evaluar la recuperación y la versión con LangChain
+
+### 4 f0f9322b
+Este capítulo es **opcional**. Sirve de apoyo para la tarea 3, que da puntos extra. Las partes 1–4 funcionan en cualquier lugar con Python sin más. La parte 5 (LangChain, una base de datos vectorial y un modelo de HuggingFace) necesita conexión a internet y funciona mejor en Google Colab.
+
+### 5 7e160016
+Un modelo de lenguaje responde a partir de lo que absorbió durante su entrenamiento. Pregúntale por el horario de *tu* biblioteca o por la política de *tu* curso y adivinará, a menudo con mucha seguridad. La **generación aumentada por recuperación (RAG, por sus siglas en inglés)** lo soluciona en tres pasos:
+
+### 6 fb13426e
+1. **Recuperar.** Busca en tus propios documentos los fragmentos más relacionados con la pregunta.
+2. **Aumentar.** Pega esos fragmentos en el prompt, con la instrucción de responder solo a partir de ellos.
+3. **Generar.** Deja que el modelo escriba la respuesta.
+
+### 7 020d7287
+La mayor parte de un sistema RAG son los pasos 1 y 2, y son Python corriente: cadenas, listas, diccionarios, bucles y un poco de aritmética. Primero los construiremos a mano, para que cuando LangChain los haga por ti en la parte 5 sepas qué está haciendo.
+
+### 8 200f3981
+## Parte 1: los documentos
+
+### 9 84b58649
+Un sistema RAG es tan bueno como sus documentos. Los nuestros forman un pequeño servicio de ayuda inventado para una biblioteca universitaria: diez documentos breves. Los documentos y las preguntas de prueba están en inglés, porque el código compara palabras exactas; con tus propios documentos en español funciona igual. Para la tarea 3 reunirás al menos diez documentos tuyos; al final de esta parte se muestra cómo leerlos desde archivos.
+
+### 10 1595e044
+Para usar tus propios documentos, pon archivos `.txt` en una carpeta y léelos con un bucle (semana 9). En Colab, primero sube la carpeta con el icono de archivos de la izquierda.
+
+### 11 e66efbba
+### División en fragmentos
+
+### 12 e52bd395
+Los documentos largos se dividen en **fragmentos** (*chunks*), para que la búsqueda devuelva el párrafo pertinente y no un informe entero de 40 páginas. Aquí dividimos en oraciones y guardamos el nombre del documento con cada fragmento, para que cada respuesta pueda citar su fuente.
+
+### 13 4af3b5d9
+lista de pares (fuente, texto)
+
+### 14 c80db2db
+El tamaño de los fragmentos es una verdadera decisión de diseño. Las oraciones son precisas pero pierden contexto ("Cierra a las 6 p. m." ¿Qué edificio?). Los párrafos conservan el contexto pero traen ruido. Los divisores de texto de LangChain cortan por longitud con un solapamiento, para que ninguna idea quede partida por la mitad.
+
+### 15 1d57984a
+## Parte 2: convertir el texto en vectores
+
+### 16 6c658baa
+Las computadoras comparan números, no significados. Así que cada fragmento se convierte en un **vector**: una lista de números, uno por cada palabra del vocabulario. La versión más sencilla, **TF-IDF**, puntúa cada palabra según:
+
+### 17 a0c871a5
+- **TF (frecuencia del término):** cuántas veces aparece la palabra en este fragmento, y
+- **IDF (frecuencia inversa de documento):** lo *rara* que es en el conjunto de fragmentos. "the" aparece en todas partes y no nos dice nada; "interlibrary" es rara y nos dice mucho.
+
+### 18 80a35f4b
+Guardamos cada vector como un diccionario `{palabra: puntuación}`, sin los ceros.
+
+### 19 c30c3ddc
+### Medir la similitud
+
+### 20 5211badb
+Dos vectores apuntan en direcciones parecidas cuando comparten palabras importantes. La **similitud coseno** mide eso: 1 significa la misma dirección y 0, nada en común.
+
+### 21 94e6448f
+sin palabras en común no hay coincidencia
+
+### 22 83e14899
+Esa lista de vectores más la función `retrieve` es una diminuta **base de datos vectorial**. Chroma, FAISS y pgvector (una extensión de PostgreSQL) hacen el mismo trabajo a gran escala, con índices más inteligentes para no comparar con cada fragmento.
+
+### 23 17e20c10
+## Parte 3: aumentar, construyendo el prompt
+
+### 24 500c04b8
+Los fragmentos recuperados entran en el prompt, etiquetados con sus fuentes y con instrucciones claras. De aquí sale la mayor parte de la fiabilidad de RAG: decirle al modelo que se quede dentro de la evidencia y que admita cuando la respuesta no está ahí.
+
+### 25 d16d6a80
+## Parte 4: generar y evaluar con honestidad
+
+### 26 2e85fed5
+Sin un modelo de lenguaje, lo mejor que podemos hacer es devolver el fragmento mejor puntuado con su fuente. Eso se llama respuesta **extractiva**, y es una referencia útil: si tu sistema RAG con un modelo grande no la supera, algo va mal. Un **umbral** permite que el sistema diga "no lo sé" cuando nada coincide lo suficiente.
+
+### 27 8e2f0168
+### Evaluar la recuperación con un conjunto de prueba
+
+### 28 6b89efca
+"Parece que funciona" no es una evaluación. Escribe preguntas cuya fuente correcta conozcas y cuenta cuántas veces el documento correcto aparece entre los primeros resultados (**tasa de acierto**). Incluye preguntas formuladas de manera *distinta* a los documentos, porque eso es lo que hacen los usuarios reales.
+
+### 29 9839f360
+Fíjate bien en los fallos. TF-IDF solo encuentra **exactamente las mismas palabras**: "undergrads" no es "Undergraduates", y ni siquiera "laptop" es "laptops". Algunos aciertos también son suerte: "upstairs" significa la segunda planta, pero la pregunta de los snacks igual encuentra `food.txt` porque comparte la palabra "snacks". Esta es la gran debilidad de los vectores de conteo de palabras, y la razón por la que los sistemas reales usan **embeddings**: vectores producidos por una red neuronal, en los que las palabras con significados parecidos quedan cerca aunque se escriban distinto. La parte 5 los incorpora.
+
+### 30 b1260996
+Un buen informe de la tarea 3 presenta exactamente este tipo de evidencia: un conjunto de prueba, una tasa de acierto y una explicación de los fallos.
+
+### 31 d7945aed
+## Parte 5: el mismo proceso con LangChain, Chroma y HuggingFace
+
+### 32 017bd0e9
+Esta parte necesita acceso a internet para instalar paquetes y descargar dos modelos pequeños (alrededor de 1 GB en total), así que está desactivada por defecto. **En Google Colab**, pon `RUN_LANGCHAIN = True` y ejecuta las celdas; la primera vez tarda unos minutos. La CPU gratuita de Colab basta; una GPU (Entorno de ejecución → Cambiar tipo de entorno de ejecución) es más rápida.
+
+### 33 e8b5a7e7
+Relaciona cada pieza con lo que construiste a mano:
+
+### 34 43c8910c
+| Paso | A mano (partes 1–4) | Versión con LangChain |
+|---|---|---|
+| Dividir en fragmentos | `re.split` en oraciones | `RecursiveCharacterTextSplitter` |
+| Vectorizar | Diccionario TF-IDF | `HuggingFaceEmbeddings` (un pequeño modelo neuronal de embeddings) |
+| Guardar y buscar | lista + `cosine` | Base de datos vectorial `Chroma` |
+| Prompt | `build_prompt` | la misma f-string |
+| Generar | respuesta extractiva | `HuggingFacePipeline` (un pequeño modelo de lenguaje abierto) |
+
+### 35 d76fd4a9
+ponlo en True en Google Colab
+
+### 36 da5edf76
+1. Dividir: unos 200 caracteres por fragmento, con 40 de solapamiento
+
+### 37 1f41d6cb
+2-3. Vectorizar con un modelo neuronal de embeddings y guardar en una base de datos Chroma local
+
+### 38 31e383ee
+Chroma informa de una **distancia**, así que cuanto más pequeña, mejor (lo contrario de la similitud coseno). Comprueba si "undergrads keep a book" ahora encuentra `borrowing.txt`, una pregunta que TF-IDF no acertó. Los modelos de embeddings suelen captar este tipo de reformulación.
+
+### 39 1234a9f9
+Ahora, el paso de generación. `Qwen/Qwen2.5-0.5B-Instruct` es un modelo abierto pequeño de HuggingFace que funciona en una CPU. Es mucho más débil que los chatbots comerciales, y eso lo convierte en un buen maestro: verás con claridad cuándo sigue el contexto y cuándo se desvía.
+
+### 40 ba739270
+Vuelve a pasar el conjunto de prueba de la parte 4 con el recuperador de embeddings
+
+### 41 1227169a
+## Qué incluir en tu informe de la tarea 3
+
+### 42 925e85da
+El enunciado pide tu metodología y tus resultados. Un buen informe responde:
+
+### 43 f760e93e
+- **Documentos:** qué usaste, cuántos y cómo los dividiste en fragmentos (y por qué ese tamaño).
+- **Recuperación:** qué modelo de embeddings y qué almacén vectorial, y la tasa de acierto de tu conjunto de prueba.
+- **Generación:** qué modelo, y ejemplos de una buena respuesta, una respuesta equivocada y un "no lo sé".
+- **Fallos:** dónde se equivocó con toda seguridad y tu mejor explicación (¿un fragmento malo?, ¿falta un documento?, ¿el modelo ignoró el contexto?).
+- **Límites:** qué cambiarías con más tiempo.
+
+### 44 36849b1a
+Tus puntos extra dependen de cuánto completes, así que las partes 1–4 aplicadas a tus propios diez documentos, con una evaluación honesta, ya son una entrega real. Agregar la parte 5 va más allá.
+
+### 46 a1b760cf
+**Qué hacen aquí las herramientas de IA.** La IA escribe en segundos un script completo de RAG con LangChain, pero LangChain cambia de nombre sus paquetes a menudo, así que el código generado importa con frecuencia módulos que ya no existen.
+
+### 47 88e0e34e
+**Qué necesitas saber para comprobarlas.** Qué paso es la división en fragmentos, cuál los embeddings, cuál la recuperación y cuál la generación, para poder probar cada uno por separado cuando el conjunto falla.
+
+### 48 d9e9bdb2
+**Pruébalo.** Pídele a una IA un ejemplo de RAG con LangChain y compara sus importaciones con la parte 5. ¿Qué líneas fallarían hoy? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 50 c60c410d
+**1.** Agrega un documento `parking.txt` a `DOCS`, vuelve a ejecutar las partes 1–4 y pregunta otra vez "Is there a parking garage?".
+
+### 51 ac5e7c5b
+**2.** Cambia `retrieve` para que use `k=1`. ¿Cómo cambia la tasa de acierto? ¿Y con `k=5`?
+
+### 52 82167afe
+**3.** Corrige un fallo de TF-IDF agregando una lista de **sinónimos** (por ejemplo, `"undergrads": "undergraduates"`) que reescriba la pregunta antes de vectorizarla. ¿Por qué este enfoque no escala?
+
+### 53 06297f5c
+**4.** Prueba distintos valores de `threshold` en `answer()`, con preguntas que compartan solo una o dos palabras con los documentos (por ejemplo, "Is the library quiet on Sunday?"). ¿Qué valor rechaza las coincidencias débiles sin bloquear las buenas preguntas?

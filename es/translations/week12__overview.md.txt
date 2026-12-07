@@ -180,3 +180,7 @@ La IA genera clases rápidamente, a veces más de las que necesitas. Saber para 
 ✅ **self**: referencia a la instancia actual
 ✅ **Herencia**: reutiliza y amplía clases
 ✅ **Encapsulamiento**: oculta los detalles de la implementación
+
+### 24 1becdef7
+- **Tarea 3** *(opcional, con puntos extra)*: construir un modelo de IA sencillo (se asigna esta semana y se entrega en la semana 13). El capítulo opcional [Generación aumentada por recuperación, paso a paso](rag-step-by-step.ipynb) te guía por ella.
+- **Discusión semanal**: participa en el foro

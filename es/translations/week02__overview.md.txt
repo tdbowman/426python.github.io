@@ -151,3 +151,9 @@ Después de la semana 2 estarás listo para la semana 3, donde exploraremos:
 
 ### 47 84b60305
 ¡Empecemos con la [Sintaxis de Python](syntax.md)!
+
+### 27 d193537a
+- **Ejercicio 2**: tipos de datos y operadores (se asigna esta semana)
+- **Video de presentación**: se entrega esta semana (de la semana 1)
+- **Ejercicio 1**: se entrega esta semana (de la semana 1)
+- **Discusión semanal**: participa en el foro de discusión

@@ -16,12 +16,11 @@ Si siento que la mayoría no ha dominado alguna parte del material, quizá no av
 
 ## Formato del curso
 
-Este es un **curso híbrido**, lo que significa:
+Este es un **curso hyflex**, lo que significa:
 
-- **Componentes en línea**: clases en video, lecturas, ejercicios
-- **Sesiones presenciales**: cuatro sesiones cara a cara (o por Zoom)
-  - Horario: sábados de 10:30 a. m. a 1:30 p. m.
-  - Lugar: campus principal, Crown Library, Crown 302
+- **Clases semanales**: lunes de 5:30 a 8:00 p. m., en Crown 302 (campus principal, Crown Library) **o** en directo por Zoom; todas las sesiones se graban
+- **Componentes en línea**: este libro de texto, animaciones en video, lecturas y ejercicios
+- **Horas de consulta**: lunes de 2:30 a 3:30 p. m., por Zoom
 
 ## Materiales del curso
 
@@ -49,13 +48,14 @@ Todos los materiales del curso estarán disponibles en nuestro sitio de Canvas:
 
 ## Distribución de la calificación
 
-| Tipo de trabajo | Porcentaje | Detalles |
+| Tipo de actividad | Porcentaje | Detalles |
 |----------------|------------|---------|
-| Participación y profesionalismo | 8% | Participación y actividades en clase |
-| Reflexiones personales | 10% | 5 reflexiones a lo largo del semestre |
-| Ejercicios de programación | 15% | 5 tareas de código más pequeñas |
-| Tareas de programación | 42% | 3 proyectos grandes |
-| Proyecto en grupo | 25% | Proyecto final colaborativo |
+| Participación y profesionalismo | 10% | Clase (en el aula o por Zoom), discusión semanal y comunicación profesional |
+| Ejercicios de programación | 20% | 5 ejercicios, 4% cada uno |
+| Tareas de programación 1 y 2 | 30% | 15% cada una |
+| Evaluación parcial | 15% | 90 minutos, en línea y supervisada en Canvas; abarca las semanas 1-6 |
+| Proyecto final de robótica | 25% | Sin compañero o con un compañero |
+| Tarea 3 | Puntos extra | Opcional; los puntos extra dependen de cuánto completes |
 | **TOTAL** | **100%** | |
 
 ### Escala de calificación

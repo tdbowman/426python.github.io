@@ -142,11 +142,11 @@ Por eso este libro enseña primero los fundamentos. Tienes que entender la progr
 
 Si necesitas ayuda:
 
-- **Repasa las secciones del libro**: aquí está la mayoría de las respuestas
+- **Repasa las secciones del libro**: ahí están la mayoría de las respuestas
 - **Haz los ejercicios**: la práctica hace al maestro
 - **Revisa los foros de discusión**: aprende de tus compañeros
-- **Ven a las horas de consulta**: martes de 2:30 a 3:30 p. m.
-- **Escríbele al profesor**: tbowman@dom.edu
+- **Ve a las horas de consulta**: lunes de 2:30 a 3:30 p. m. por Zoom
+- **Escribe al profesor**: tbowman@dom.edu
 
 ---
 

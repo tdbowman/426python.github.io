@@ -209,3 +209,53 @@ Cuando uso la función integrada help(), muestra el docstring que escribí dentr
 
 ### 73 f7eb24ed
 **Pruébalo.** Pídele a una IA una función que promedie una lista de calificaciones. Llámala con una lista vacía. ¿Qué pasa, y qué debería pasar? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 70 b4eea8ca
+## Crear datos de prueba con `random`
+
+### 71 99ff8a28
+Es más fácil confiar en una función cuando puedes darle muchos datos. Escribir 30 números a mano es lento y aburrido, así que los programas suelen *generar* los datos de prueba. El módulo `random` que viene con Python hace exactamente eso. (La tarea 1 te pide generar así una lista de temperaturas).
+
+### 72 74691740
+`import random` carga el módulo. Aprenderás mucho más sobre los módulos en la semana 8; por ahora, `random.` seguido del nombre de una función es todo lo que necesitas:
+
+### 73 3f6d0888
+| Función | Qué te da |
+|---|---|
+| `random.randint(a, b)` | Un número entero de `a` a `b`, **incluido** `b` |
+| `random.uniform(a, b)` | Un número decimal entre `a` y `b` |
+| `random.choices(options, k=n)` | Una lista de `n` elecciones de `options` (se pueden repetir) |
+| `random.seed(n)` | Hace que los números "aleatorios" sean los mismos cada vez que ejecutas la celda |
+
+### 74 ec0c2757
+los mismos números en cada ejecución, así tus resultados se pueden repetir
+
+### 75 d8eddf45
+como tirar un dado
+
+### 76 597c7b3f
+### Una lista completa de una vez
+
+### 77 171633b0
+`random.choices()` construye una lista en una sola línea. `range(-10, 41)` significa todos los números enteros de -10 a 40, y `k=30` pide 30 de ellos:
+
+### 78 996e78d3
+¿Quieres decimales en lugar de enteros? Esta línea usa una *comprensión de listas* y un bucle `for`, que aprenderás bien en las semanas 5 y 6. Por ahora puedes copiar el patrón: llama a `random.uniform()` 30 veces y redondea cada resultado a un decimal.
+
+### 79 386ba07c
+### Prueba tu función con datos que puedas comprobar a mano
+
+### 80 4c6203a5
+Los datos aleatorios sirven para *ejercitar* una función, pero con solo mirar no sabes si la respuesta es correcta. Así que prueba primero con una lista pequeña cuya respuesta ya conoces, y después ejecútala con la lista aleatoria.
+
+### 81 4f0fd6c5
+1. Una lista cuya respuesta conocemos
+
+### 82 1b1f5fbb
+se espera: 3 readings, from 3 to 7
+
+### 83 331600a5
+2. Después, los datos generados
+
+### 84 2c11261b
+Si tu resultado cambia cada vez que ejecutas el notebook, comprueba que `random.seed()` se ejecute **antes** de la línea que crea la lista. Sin semilla, quien califica (o tú mismo, la semana que viene) obtiene números distintos cada vez.

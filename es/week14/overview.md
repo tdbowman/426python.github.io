@@ -158,7 +158,7 @@ Elige UNO de los siguientes tipos de proyecto:
 - Lectura y escritura de archivos para el registro
 - Visualización de datos
 - Un componente de IA o aprendizaje automático
-- Búsqueda de rutas avanzada
+- Búsqueda de rutas avanzada (consulta [Planificación de rutas](path-planning.ipynb))
 
 ### Posgrado (LIS 826)
 
@@ -179,16 +179,21 @@ Elige UNO de los siguientes tipos de proyecto:
 
 ## 📦 Entregables
 
-### 1. Código en Python
-**Archivo:** `robot_capstone.py` (u organizado como paquete)
+```{note}
+Puedes trabajar **sin compañero o con un compañero**. Si trabajas con un compañero, tu notebook debe indicar quién hizo cada paso y cuál fue tu propia contribución.
+```
+
+### 1. Jupyter Notebook (tu código)
+**Archivo:** `LastName_FirstName_RoboticsCapstone.ipynb`
 
 **Debe incluir:**
 - Código bien organizado y legible
-- Diseño con POO (clases y métodos)
-- Docstrings completos
-- Comentarios en línea para la lógica compleja
-- Una función de prueba o demostración
-- Instrucciones de uso en el encabezado
+- Diseño con POO (una clase `Robot` con métodos para moverse, percibir y decidir)
+- Un entorno de cuadrícula con obstáculos, detección de colisiones y búsqueda de la meta
+- Un ciclo percibir-pensar-actuar que funcione por sí solo
+- Docstrings y comentarios completos que expliquen el *porqué*
+- Celdas Markdown que expliquen tus decisiones de diseño y los problemas que encontraste
+- Una demostración del robot en acción (ejecuta todas las celdas de arriba abajo)
 
 **Lista de comprobación de la calidad del código:**
 - [ ] Sigue la guía de estilo PEP 8
@@ -196,16 +201,20 @@ Elige UNO de los siguientes tipos de proyecto:
 - [ ] Las variables tienen nombres descriptivos
 - [ ] No hay números mágicos escritos a mano
 - [ ] Incluye manejo de errores
-- [ ] El código se ejecuta sin errores
+- [ ] Todas las celdas se ejecutan sin errores, en orden
+
+```{tip}
+Los estudiantes de posgrado necesitan un algoritmo de planificación como A* o Dijkstra. [Planificación de rutas: búsqueda en anchura y A*](path-planning.ipynb) enseña ambos y muestra cómo conectar un planificador a tu robot.
+```
 
 ---
 
-### 2. Video de demostración (2-3 minutos)
-**Archivo:** `demo_video.mp4` (o un enlace a YouTube/Vimeo)
+### 2. Puntos extra: video de demostración (2-3 minutos)
+**Archivo:** `demo_video.mp4` (o un enlace a YouTube o Vimeo). Opcional, con puntos extra.
 
-**Debe mostrar:**
+**Muestra:**
 - El robot en acción
-- Sus funciones principales
+- Las características clave
 - La resolución de problemas en acción
 - El proceso de toma de decisiones
 - Un breve recorrido por el código
@@ -218,8 +227,8 @@ Elige UNO de los siguientes tipos de proyecto:
 
 ---
 
-### 3. Documentación en un README
-**Archivo:** `README.md`
+### 3. Documentación README
+**Dónde:** una celda Markdown al principio de tu notebook, o un archivo `README.md` aparte
 
 **Debe incluir:**
 - El título y la descripción del proyecto
@@ -235,8 +244,8 @@ Elige UNO de los siguientes tipos de proyecto:
 
 ---
 
-### 4. Ensayo de reflexión (2-3 páginas)
-**Archivo:** `reflection.pdf` o `.docx`
+### 4. Reflexión
+**Archivo:** `reflection.pdf` o `.docx` (breve; estudiantes de posgrado: 2-3 páginas)
 
 **Debe tratar:**
 
@@ -279,27 +288,14 @@ Elige UNO de los siguientes tipos de proyecto:
 
 ## 📅 Calendario
 
-### Las tareas de esta semana:
+| Cuándo | Qué |
+|---|---|
+| Semana 13 | Define qué proyecto harás y tu plan de diseño |
+| Semana 14 (clase del lunes) | Funcionalidad básica terminada; **demostración de 5 minutos en clase** (en el aula o por Zoom) y preguntas. Última sesión de clase. |
+| Semana 15, miércoles | Pruebas finales; termina tu reflexión |
+| Semana 15, viernes | **Entrega del proyecto final**: notebook y reflexión (más el video de demostración opcional) |
 
-**Lunes y martes:**
-- Termina el diseño del robot
-- Completa la funcionalidad central
-- Haz pruebas a fondo
-
-**Miércoles y jueves:**
-- Pule y agrega funciones
-- Crea la documentación
-- Graba el video de demostración
-
-**Viernes:**
-- Pruebas finales
-- Termina la reflexión
-- Entrega todos los archivos
-
-**Día de las presentaciones:**
-- Demostración en vivo de 5 minutos
-- Preguntas y respuestas con la clase
-- ¡A celebrar! 🎉
+Las fechas exactas están en Canvas.
 
 ---
 
@@ -333,18 +329,14 @@ Elige UNO de los siguientes tipos de proyecto:
 ## 🚀 Entrega
 
 ### Dónde entregar
-- Sube todos los archivos a Canvas
-- Fecha de entrega: CONSULTA CANVAS**
+- Sube tus archivos a la actividad del proyecto final en Canvas
+- Fecha de entrega: viernes de la semana 15 (consulta la fecha en Canvas)
 
 ### Lista de archivos
-- [ ] `robot_capstone.py` (tu código)
-- [ ] `demo_video.mp4` (o un enlace)
-- [ ] `README.md` (documentación)
+- [ ] `LastName_FirstName_RoboticsCapstone.ipynb` (tu código, tus explicaciones y el README)
 - [ ] `reflection.pdf` (o .docx)
-- [ ] Cualquier archivo adicional (mapas del mundo, datos, etc.)
-
-### Cómo nombrar el archivo
-`Apellido_Nombre_RobotCapstone.zip`
+- [ ] Opcional, con puntos extra: `demo_video.mp4` (o un enlace)
+- [ ] Cualquier archivo adicional que necesite tu notebook (mapas del mundo, datos, etc.)
 
 ---
 
@@ -386,13 +378,14 @@ Elige UNO de los siguientes tipos de proyecto:
 
 ### Del curso
 - Semana 12: conceptos de POO
-- Semana 13: fundamentos de la simulación robótica
+- Semana 13: fundamentos de simulación robótica
+- Semana 14: [Planificación de rutas: BFS y A*](path-planning.ipynb)
 - Los conceptos de todas las semanas anteriores
 
 ### Recursos externos
 - La documentación de Python
 - Stack Overflow
-- Horas de consulta (martes de 2:30 a 3:30 p. m.)
+- Horas de consulta (lunes de 2:30 a 3:30 p. m. por Zoom)
 - Foros de discusión
 
 ---
@@ -410,7 +403,7 @@ Elige UNO de los siguientes tipos de proyecto:
 
 ### Próximos pasos:
 - **Python avanzado**: decoradores, generadores, async
-- **Ciencia de datos**: Pandas, NumPy, scikit-learn
+- **Ciencia de datos**: más Pandas y NumPy, scikit-learn
 - **Desarrollo web**: Flask, Django
 - **IA y aprendizaje automático**: TensorFlow, PyTorch
 - **Contribuye al código abierto**
@@ -449,12 +442,12 @@ A estas alturas puedes leer, probar y cuestionar el código, lo haya escrito qui
 
 Antes de entregar, comprueba que:
 - [ ] El código se ejecuta sin errores
-- [ ] Todas las funciones trabajan como se describe
+- [ ] Todas las características funcionan como las describes
 - [ ] La documentación está completa
-- [ ] El video de demostración es claro y conciso
 - [ ] La reflexión responde a todas las preguntas
 - [ ] Los archivos tienen el nombre correcto
-- [ ] Todo está en UN solo archivo zip
+- [ ] Si trabajaste con un compañero, indicas las contribuciones de cada uno
+- [ ] (Puntos extra) El video de demostración es claro y conciso
 - [ ] Lo entregaste en Canvas antes de la fecha límite
 
 **¡Ahora ve a construir un robot increíble!** 🎉

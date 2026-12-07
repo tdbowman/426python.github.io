@@ -149,3 +149,7 @@ Esta semana crearás programas que:
 
 ### 41 80bc4d37
 El código de listas que escribe la IA suele funcionar. Saber la diferencia entre una copia y un segundo nombre para la misma lista es la forma de detectar las veces en que no funciona. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 25 8800397b
+- **Tarea 1**: se entrega esta semana (procesamiento de datos con funciones)
+- **Discusión semanal**: participa en el foro

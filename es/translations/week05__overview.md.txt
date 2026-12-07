@@ -140,3 +140,8 @@ Esta semana crearás programas que:
 
 ### 40 4717f903
 La IA escribe bucles al instante, incluidos los errores de "uno de más o de menos" y los bucles que nunca terminan. Seguir un bucle a mano es la forma de detectarlos. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 25 70a8b34b
+- **Ejercicio 4**: bucles (se asigna y se entrega esta semana)
+- **Ejercicio 3**: se entrega esta semana (de la semana 3)
+- **Discusión semanal**: participa en el foro

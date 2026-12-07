@@ -130,3 +130,7 @@ Esta semana vas a crear:
 
 ### 39 c3ba8b7d
 La IA escribe funciones completas a partir de una sola oración. Los parámetros, los valores de retorno y los casos límite son la forma de comprobar si funcionan. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 25 55202e19
+- **Tarea 1**: procesamiento de datos con funciones (se asigna esta semana y se entrega en la semana 6). La nueva sección *Crear datos de prueba con `random`* del capítulo de esta semana muestra cómo generar la lista de temperaturas que pide.
+- **Discusión semanal**: participa en el foro

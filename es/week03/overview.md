@@ -90,6 +90,7 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
+- **Ejercicio 3**: cadenas y formato (se asigna esta semana y se entrega en la semana 5)
 - **Ejercicio 2**: se entrega esta semana (de la semana 2)
 - **Discusión semanal**: participa en el foro
 

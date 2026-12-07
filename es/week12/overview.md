@@ -81,6 +81,7 @@
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
+- **Tarea 3** *(opcional, con puntos extra)*: construir un modelo de IA sencillo (se asigna esta semana y se entrega en la semana 13). El capítulo opcional [Generación aumentada por recuperación, paso a paso](rag-step-by-step.ipynb) te guía por ella.
 - **Discusión semanal**: participa en el foro
 
 ## Lecturas

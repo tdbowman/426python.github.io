@@ -87,10 +87,8 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Ejercicio 5**: a fondo con los diccionarios (se asigna esta semana)
-- **Tarea 1**: se entrega esta semana (Procesamiento de datos con listas y tuplas)
-- **Idea del proyecto en grupo**: se entrega esta semana
-- **EXAMEN PARCIAL**: abarca las semanas 1-6
+- **EXAMEN PARCIAL**: 90 minutos, en línea y supervisado en Canvas; abarca las semanas 1-6
+- **Ejercicio 5**: diccionarios (se asigna esta semana y se entrega en la semana 8)
 - **Discusión semanal**: participa en el foro
 
 ## Lecturas

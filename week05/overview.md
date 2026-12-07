@@ -88,8 +88,8 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Exercise 4** - Loop the Loop (assigned this week)
-- **Exercise 3** - Due this week
+- **Exercise 4** - Loops (assigned and due this week)
+- **Exercise 3** - Due this week (from Week 3)
 - **Weekly Discussion** - Participate in forum
 
 ## Readings

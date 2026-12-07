@@ -103,14 +103,14 @@ class Robot:
 ## 📝 Tareas de este bloque
 
 ### Tareas de programación
-- **Tarea 2**
-  - Trabaja con archivos y datos estructurados
-  - Aplica los módulos y la organización del código
+- **Tarea 2: análisis de datos con Pandas y NumPy** (se asigna en la semana 8 y se entrega en la semana 11)
+  - Carga un conjunto de datos de al menos 100 filas, límpialo, analízalo y redacta lo que encontraste
+  - Se enseña en [Análisis de datos con Pandas y NumPy](../week09/pandas-numpy.ipynb) (semana 9)
 
-- **Tarea 3** *(puntos extra este semestre)*
-  - Trabaja con API o bases de datos
-  - Integra fuentes de datos externas
-  - Construye un flujo de datos completo
+- **Tarea 3: construir un modelo de IA sencillo** *(opcional, con puntos extra; se asigna en la semana 12 y se entrega en la semana 13)*
+  - Construye un pequeño sistema de generación aumentada por recuperación (RAG) con al menos diez documentos tuyos
+  - Evalúalo con honestidad e informa de tu metodología
+  - Se explica paso a paso en el capítulo opcional [Generación aumentada por recuperación, paso a paso](../week12/rag-step-by-step.ipynb)
 
 ### Reflexiones personales
 - **Reflexión n.º 2**: IA y automatización

@@ -102,3 +102,7 @@
 
 ### 32 77bcfa8e
 El código de archivos que escribe la IA funciona, pero puede sobrescribir tus datos. Los modos de archivo, las rutas y las codificaciones son la forma de asegurarte de que haga lo que querías. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 26 963c0353
+- **Tarea 2**: sigue trabajando. El capítulo de esta semana, [Análisis de datos con Pandas y NumPy](pandas-numpy.ipynb), enseña todo lo que pide: cargar, limpiar, analizar y redactar un informe sobre un conjunto de datos.
+- **Discusión semanal**: participa en el foro

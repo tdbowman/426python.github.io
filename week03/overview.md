@@ -90,6 +90,7 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
+- **Exercise 3** - Strings and Formatting (assigned this week; due Week 5)
 - **Exercise 2** - Due this week (from Week 2)
 - **Weekly Discussion** - Participate in forum
 

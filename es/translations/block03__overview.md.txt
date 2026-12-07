@@ -282,3 +282,15 @@ En el Bloque 3 es donde el trabajo de posgrado se diferencia:
 
 ### 69 62a7b9dc
 **¿Lista o listo para integrar sistemas?** ¡Conectémonos! 🌐
+
+### 25 5ec54048
+### Tareas de programación
+- **Tarea 2: análisis de datos con Pandas y NumPy** (se asigna en la semana 8 y se entrega en la semana 11)
+  - Carga un conjunto de datos de al menos 100 filas, límpialo, analízalo y redacta lo que encontraste
+  - Se enseña en [Análisis de datos con Pandas y NumPy](../week09/pandas-numpy.ipynb) (semana 9)
+
+### 26 dca7ba4f
+- **Tarea 3: construir un modelo de IA sencillo** *(opcional, con puntos extra; se asigna en la semana 12 y se entrega en la semana 13)*
+  - Construye un pequeño sistema de generación aumentada por recuperación (RAG) con al menos diez documentos tuyos
+  - Evalúalo con honestidad e informa de tu metodología
+  - Se explica paso a paso en el capítulo opcional [Generación aumentada por recuperación, paso a paso](../week12/rag-step-by-step.ipynb)

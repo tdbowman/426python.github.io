@@ -70,7 +70,7 @@
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Tarea 3**: se asigna esta semana
+- **Tarea 2**: sigue trabajando (se entrega en la semana 11)
 - **Discusión semanal**: participa en el foro
 
 ## Lecturas

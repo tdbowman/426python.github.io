@@ -84,10 +84,10 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Install Anaconda** - Complete before first class
-- **Create GitHub Account** - Submit username to Canvas
-- **Intro Video** - Record and post a brief introduction
-- **Exercise 1** - Basic variables and print statements
+- **Intro Survey** - Due this week
+- **Intro Video** - Record and post a brief introduction (due Week 2)
+- **Exercise 1** - Variables and Naming (due Week 2)
+- **Set up your tools** - Anaconda (Jupyter Notebook), VS Code, or Google Colab before Week 2
 - **Weekly Discussion** - Participate in the discussion forum
 
 ## Readings

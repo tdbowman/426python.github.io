@@ -84,8 +84,8 @@
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
+- **Tarea 2**: sigue trabajando. El capítulo de esta semana, [Análisis de datos con Pandas y NumPy](pandas-numpy.ipynb), enseña todo lo que pide: cargar, limpiar, analizar y redactar un informe sobre un conjunto de datos.
 - **Discusión semanal**: participa en el foro
-
 
 ## Lecturas
 

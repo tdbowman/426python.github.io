@@ -496,3 +496,115 @@ Antes de entregar, comprueba que:
 
 ### 101 606b2bd3
 **¡Ahora ve a construir un robot increíble!** 🎉
+
+### 42 d02103be
+**Opcional (para puntos extra):**
+- Lectura y escritura de archivos para el registro
+- Visualización de datos
+- Un componente de IA o aprendizaje automático
+- Búsqueda de rutas avanzada (consulta [Planificación de rutas](path-planning.ipynb))
+
+### 47 d58f18e5
+Puedes trabajar **sin compañero o con un compañero**. Si trabajas con un compañero, tu notebook debe indicar quién hizo cada paso y cuál fue tu propia contribución.
+
+### 48 6829d0a1
+### 1. Jupyter Notebook (tu código)
+**Archivo:** `LastName_FirstName_RoboticsCapstone.ipynb`
+
+### 49 2c677267
+**Debe incluir:**
+- Código bien organizado y legible
+- Diseño con POO (una clase `Robot` con métodos para moverse, percibir y decidir)
+- Un entorno de cuadrícula con obstáculos, detección de colisiones y búsqueda de la meta
+- Un ciclo percibir-pensar-actuar que funcione por sí solo
+- Docstrings y comentarios completos que expliquen el *porqué*
+- Celdas Markdown que expliquen tus decisiones de diseño y los problemas que encontraste
+- Una demostración del robot en acción (ejecuta todas las celdas de arriba abajo)
+
+### 50 e462fcdd
+**Lista de comprobación de la calidad del código:**
+- [ ] Sigue la guía de estilo PEP 8
+- [ ] Todas las funciones tienen docstrings
+- [ ] Las variables tienen nombres descriptivos
+- [ ] No hay números mágicos escritos a mano
+- [ ] Incluye manejo de errores
+- [ ] Todas las celdas se ejecutan sin errores, en orden
+
+### 51 5726a9ff
+Los estudiantes de posgrado necesitan un algoritmo de planificación como A* o Dijkstra. [Planificación de rutas: búsqueda en anchura y A*](path-planning.ipynb) enseña ambos y muestra cómo conectar un planificador a tu robot.
+
+### 52 78214571
+### 2. Puntos extra: video de demostración (2-3 minutos)
+**Archivo:** `demo_video.mp4` (o un enlace a YouTube o Vimeo). Opcional, con puntos extra.
+
+### 53 846819c1
+**Muestra:**
+- El robot en acción
+- Las características clave
+- La resolución de problemas en acción
+- El proceso de toma de decisiones
+- Un breve recorrido por el código
+
+### 55 5fe3cf9d
+### 3. Documentación README
+**Dónde:** una celda Markdown al principio de tu notebook, o un archivo `README.md` aparte
+
+### 58 915854c6
+### 4. Reflexión
+**Archivo:** `reflection.pdf` o `.docx` (breve; estudiantes de posgrado: 2-3 páginas)
+
+### 66 0e142dc6
+| Cuándo | Qué |
+|---|---|
+| Semana 13 | Define qué proyecto harás y tu plan de diseño |
+| Semana 14 (clase del lunes) | Funcionalidad básica terminada; **demostración de 5 minutos en clase** (en el aula o por Zoom) y preguntas. Última sesión de clase. |
+| Semana 15, miércoles | Pruebas finales; termina tu reflexión |
+| Semana 15, viernes | **Entrega del proyecto final**: notebook y reflexión (más el video de demostración opcional) |
+
+### 67 1605989e
+Las fechas exactas están en Canvas.
+
+### 73 6919edc0
+### Dónde entregar
+- Sube tus archivos a la actividad del proyecto final en Canvas
+- Fecha de entrega: viernes de la semana 15 (consulta la fecha en Canvas)
+
+### 74 a8009df1
+### Lista de archivos
+- [ ] `LastName_FirstName_RoboticsCapstone.ipynb` (tu código, tus explicaciones y el README)
+- [ ] `reflection.pdf` (o .docx)
+- [ ] Opcional, con puntos extra: `demo_video.mp4` (o un enlace)
+- [ ] Cualquier archivo adicional que necesite tu notebook (mapas del mundo, datos, etc.)
+
+### 83 0d5d4c7f
+### Del curso
+- Semana 12: conceptos de POO
+- Semana 13: fundamentos de simulación robótica
+- Semana 14: [Planificación de rutas: BFS y A*](path-planning.ipynb)
+- Los conceptos de todas las semanas anteriores
+
+### 84 f58e8fd0
+### Recursos externos
+- La documentación de Python
+- Stack Overflow
+- Horas de consulta (lunes de 2:30 a 3:30 p. m. por Zoom)
+- Foros de discusión
+
+### 87 1f3167ca
+### Próximos pasos:
+- **Python avanzado**: decoradores, generadores, async
+- **Ciencia de datos**: más Pandas y NumPy, scikit-learn
+- **Desarrollo web**: Flask, Django
+- **IA y aprendizaje automático**: TensorFlow, PyTorch
+- **Contribuye al código abierto**
+
+### 98 342d9aa2
+Antes de entregar, comprueba que:
+- [ ] El código se ejecuta sin errores
+- [ ] Todas las características funcionan como las describes
+- [ ] La documentación está completa
+- [ ] La reflexión responde a todas las preguntas
+- [ ] Los archivos tienen el nombre correcto
+- [ ] Si trabajaste con un compañero, indicas las contribuciones de cada uno
+- [ ] (Puntos extra) El video de demostración es claro y conciso
+- [ ] Lo entregaste en Canvas antes de la fecha límite

@@ -84,8 +84,8 @@ Welcome to Week 9! File handling lets your programs read and write data, making 
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
+- **Assignment 2** - Keep working. This week's chapter [Analyzing Data with Pandas and NumPy](pandas-numpy.ipynb) teaches everything it asks for: loading, cleaning, analyzing, and writing up a dataset.
 - **Weekly Discussion** - Participate in forum
-
 
 ## Readings
 

@@ -87,7 +87,7 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Tarea 2**: se asigna esta semana
+- **Tarea 2**: análisis de datos con Pandas y NumPy (se asigna esta semana y se entrega en la semana 11)
 - **Ejercicio 5**: se entrega esta semana (de la semana 7)
 - **Discusión semanal**: participa en el foro
 

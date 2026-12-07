@@ -89,7 +89,7 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Exercise 2** - Variable data types and operations (assigned this week)
+- **Exercise 2** - Data Types and Operators (assigned this week)
 - **Intro Video** - Due this week (from Week 1)
 - **Exercise 1** - Due this week (from Week 1)
 - **Weekly Discussion** - Participate in the discussion forum

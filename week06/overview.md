@@ -91,7 +91,7 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Exercise 4** - Due this week
+- **Assignment 1** - Due this week (Data Processing with Functions)
 - **Weekly Discussion** - Participate in forum
 
 ## Readings

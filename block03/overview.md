@@ -103,14 +103,14 @@ class Robot:
 ## 📝 Assignments in This Block
 
 ### Programming Assignments
-- **Assignment 2**
-  - Work with files and structured data
-  - Apply modules and organization
+- **Assignment 2: Analyzing Data with Pandas and NumPy** (assigned Week 8, due Week 11)
+  - Load a dataset of at least 100 rows, clean it, analyze it, and write up what you found
+  - Taught in [Analyzing Data with Pandas and NumPy](../week09/pandas-numpy.ipynb) (Week 9)
 
-- **Assignment 3** *(bonus this semester)*
-  - Work with APIs or databases
-  - Integrate external data sources
-  - Build a complete data pipeline
+- **Assignment 3: Building a Simple AI Model** *(optional, for bonus points; assigned Week 12, due Week 13)*
+  - Build a small retrieval-augmented generation (RAG) system over at least ten of your own documents
+  - Evaluate it honestly and report your methodology
+  - Walked through in the optional chapter [Retrieval-Augmented Generation, Step by Step](../week12/rag-step-by-step.ipynb)
 
 ### Personal Reflections
 - **Reflection #2** - AI and automation

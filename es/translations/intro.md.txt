@@ -196,3 +196,10 @@ o ve directamente a la [Semana 1: Introducción al curso](week01/overview.md)
 
 ### 49 9264ff04
 **¡Aprendamos a programar y a construir algunos robots!** 🤖
+
+### 40 b209dfc2
+- **Repasa las secciones del libro**: ahí están la mayoría de las respuestas
+- **Haz los ejercicios**: la práctica hace al maestro
+- **Revisa los foros de discusión**: aprende de tus compañeros
+- **Ve a las horas de consulta**: lunes de 2:30 a 3:30 p. m. por Zoom
+- **Escribe al profesor**: tbowman@dom.edu

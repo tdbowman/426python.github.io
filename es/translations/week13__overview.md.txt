@@ -120,3 +120,9 @@ Este es el bucle central:
 
 ### 35 74e52aa4
 La IA escribe bucles de control para robots. Detenerse de forma segura y manejar los datos de sensores que faltan es como revisas el código que mueve cosas en el mundo real. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 26 5f1962d4
+- **Proyecto final de robótica**: se asigna esta semana; define qué proyecto harás y tu plan de diseño (se entrega el viernes de la semana 15)
+- **Tarea 3** *(opcional, con puntos extra)*: se entrega esta semana (de la semana 12)
+- **Experimenta**: prueba distintos comportamientos del robot
+- **Discusión semanal**: comparte ideas para tu robot

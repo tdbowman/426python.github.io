@@ -81,6 +81,7 @@ Welcome to Week 12! Object-Oriented Programming (OOP) is a powerful programming 
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
+- **Assignment 3** *(optional, for bonus points)* - Building a Simple AI Model (assigned this week; due Week 13). The optional chapter [Retrieval-Augmented Generation, Step by Step](rag-step-by-step.ipynb) walks through it.
 - **Weekly Discussion** - Participate in forum
 
 ## Readings

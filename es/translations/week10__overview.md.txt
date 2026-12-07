@@ -147,3 +147,7 @@ La IA inventa direcciones de API y escribe las claves dentro del código. Leer l
 ✅ **Peticiones GET**: obtienen datos
 ✅ **Manejo de errores**: para los problemas de red
 ✅ **Datos reales**: construye apps con información en vivo
+
+### 21 5c5c7a58
+- **Tarea 2**: sigue trabajando (se entrega en la semana 11)
+- **Discusión semanal**: participa en el foro

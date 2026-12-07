@@ -77,13 +77,12 @@ Programar no consiste en memorizar sintaxis: consiste en desarrollar una nueva f
 - **Ejercicio 1**: variables y nombres
 - **Ejercicio 2**: tipos de datos y operadores
 - **Ejercicio 3**: cadenas y formato
-- **Ejercicio 4**: diversión con funciones
 
 ### Tarea de programación
-- **Tarea 1: Procesamiento de datos con listas y tuplas**
-  - Aplica lo que has aprendido a datos reales
-  - Practica funciones, bucles y estructuras de datos
-  - Construye un programa completo desde cero
+- **Tarea 1: procesamiento de datos con funciones** (se asigna en la semana 4 y se entrega en la semana 6)
+  - Genera una lista de 30 temperaturas aleatorias (consulta *Crear datos de prueba con `random`* en la semana 4)
+  - Escribe funciones para la media, el máximo y el mínimo
+  - Documenta cada paso en un Jupyter Notebook
 
 ### Reflexión
 - **Reflexión personal n.º 1**: ¿qué significa "pensar como programador"?

@@ -88,8 +88,8 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Ejercicio 4**: bucle tras bucle (se asigna esta semana)
-- **Ejercicio 3**: se entrega esta semana
+- **Ejercicio 4**: bucles (se asigna y se entrega esta semana)
+- **Ejercicio 3**: se entrega esta semana (de la semana 3)
 - **Discusión semanal**: participa en el foro
 
 ## Lecturas

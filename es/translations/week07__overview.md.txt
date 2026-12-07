@@ -180,3 +180,8 @@ El parcial abarca las semanas 1-6:
 
 ### 50 f101ea8c
 La IA combina y actualiza diccionarios en una sola línea. Saber que las claves son únicas es la forma de notar cuando los datos se sobrescriben sin avisar. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 24 816b09ee
+- **EXAMEN PARCIAL**: 90 minutos, en línea y supervisado en Canvas; abarca las semanas 1-6
+- **Ejercicio 5**: diccionarios (se asigna esta semana y se entrega en la semana 8)
+- **Discusión semanal**: participa en el foro

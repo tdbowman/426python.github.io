@@ -159,3 +159,16 @@ Al terminar el Bloque 1, podrás:
 
 ### 41 b28ce2ed
 **¡Empecemos!** 🎉
+
+### 19 b884a87a
+### Ejercicios interactivos (con calificación automática)
+- **Ejercicio 1**: variables y nombres
+- **Ejercicio 2**: tipos de datos y operadores
+- **Ejercicio 3**: cadenas y formato
+
+### 20 6dcb5fc4
+### Tarea de programación
+- **Tarea 1: procesamiento de datos con funciones** (se asigna en la semana 4 y se entrega en la semana 6)
+  - Genera una lista de 30 temperaturas aleatorias (consulta *Crear datos de prueba con `random`* en la semana 4)
+  - Escribe funciones para la media, el máximo y el mínimo
+  - Documenta cada paso en un Jupyter Notebook

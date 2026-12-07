@@ -108,3 +108,10 @@ Después de la semana 1 pasarás a la semana 2, donde profundizaremos en:
 
 ### 34 d03ca242
 ¡Empecemos con la [Introducción al curso](course-introduction.md)!
+
+### 26 96834bda
+- **Encuesta inicial**: se entrega esta semana
+- **Video de presentación**: graba y publica una breve presentación (se entrega en la semana 2)
+- **Ejercicio 1**: variables y nombres (se entrega en la semana 2)
+- **Prepara tus herramientas**: Anaconda (Jupyter Notebook), VS Code o Google Colab antes de la semana 2
+- **Discusión semanal**: participa en el foro de discusión

@@ -378,3 +378,48 @@ Al terminar el Bloque 4, habrás:
 
 ### 79 449d78b2
 **¿Listo para construir tu robot?** ¡Vamos! 🚀
+
+### 18 3a0cc19b
+### [Semana 14: proyecto final](../week14/overview.md)
+- Construye un sistema completo de robot virtual
+- Elige entre estas opciones de proyecto:
+  - Robot autónomo para la biblioteca
+  - Navegador de respuesta a emergencias
+  - Robot explorador guiado por IA
+  - Robot que toma decisiones con criterios éticos
+- Planifica rutas con búsqueda en anchura y A* ([Planificación de rutas](../week14/path-planning.ipynb))
+- Haz la demostración de tu robot en clase (5 minutos, en la última sesión)
+
+### 20 2c7a5255
+### Semana 15: semana de trabajo del proyecto final
+- No hay material nuevo: es tu semana para construir y entregar
+- Pruebas finales y depuración
+- README, docstrings y el video de demostración opcional (puntos extra)
+- Reflexión
+- Entrega tu notebook y tu reflexión en Canvas a más tardar el viernes
+
+### 31 91f8d70e
+| Requisito | Pregrado (INF 426) | Posgrado (LIS 826) |
+|-------------|------------------------|-------------------|
+| Lógica de movimiento | ✔️ Obligatorio | ✔️ Obligatorio |
+| Diseño con POO | ✔️ Obligatorio | ✔️ Obligatorio (avanzado) |
+| Almacenamiento de datos | Opcional | ✔️ Obligatorio |
+| Algoritmo de planificación de rutas (A*, Dijkstra) | Opcional | ✔️ Obligatorio |
+| Componente de IA o aprendizaje automático | Opcional | Opcional |
+| Documentación | Moderada | Extensa |
+| Reflexión | ✔️ Obligatoria | ✔️ Obligatoria (teórica) |
+
+### 33 8c5d4024
+Puedes trabajar sin compañero o con un compañero.
+
+### 34 430299b4
+1. **Jupyter Notebook** (`LastName_FirstName_RoboticsCapstone.ipynb`)
+   - Bien organizado y comentado
+   - Usa los principios de la POO
+   - Demuestra conceptos de robótica
+
+### 35 cc90db8e
+2. **Video de demostración** (2-3 minutos, opcional, con puntos extra)
+   - Muestra el robot en acción
+   - Explica las características clave
+   - Demuestra la toma de decisiones

@@ -145,7 +145,7 @@ If you need assistance:
 - **Review textbook sections** - Most answers are here
 - **Try the exercises** - Practice makes perfect
 - **Check discussion forums** - Learn from peers
-- **Attend office hours** - Tuesday 2:30-3:30pm
+- **Attend office hours** - Mondays 2:30-3:30pm on Zoom
 - **Email instructor** - tbowman@dom.edu
 
 ---

@@ -84,10 +84,10 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Instala Anaconda**: hazlo antes de la primera clase
-- **Crea una cuenta de GitHub**: entrega tu nombre de usuario en Canvas
-- **Video de presentación**: graba y publica una breve presentación
-- **Ejercicio 1**: variables básicas y sentencias print
+- **Encuesta inicial**: se entrega esta semana
+- **Video de presentación**: graba y publica una breve presentación (se entrega en la semana 2)
+- **Ejercicio 1**: variables y nombres (se entrega en la semana 2)
+- **Prepara tus herramientas**: Anaconda (Jupyter Notebook), VS Code o Google Colab antes de la semana 2
 - **Discusión semanal**: participa en el foro de discusión
 
 ## Lecturas

@@ -87,10 +87,8 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Exercise 5** - Dictionary Delve (assigned this week)
-- **Assignment 1** - Due this week (Data Processing with Lists and Tuples)
-- **Group Project Idea** - Due this week
-- **MIDTERM EXAM** - Covers Weeks 1-6
+- **MIDTERM EXAM** - 90 minutes, online and proctored in Canvas; covers Weeks 1-6
+- **Exercise 5** - Dictionaries (assigned this week; due Week 8)
 - **Weekly Discussion** - Participate in forum
 
 ## Readings

@@ -70,7 +70,7 @@ Welcome to Week 10! Learn to fetch data from the internet and work with web APIs
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Assignment 3** - Assigned this week
+- **Assignment 2** - Keep working (due Week 11)
 - **Weekly Discussion** - Participate in forum
 
 ## Readings

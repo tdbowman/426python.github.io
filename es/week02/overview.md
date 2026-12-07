@@ -89,7 +89,7 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Ejercicio 2**: tipos de datos y operaciones con variables (se asigna esta semana)
+- **Ejercicio 2**: tipos de datos y operadores (se asigna esta semana)
 - **Video de presentación**: se entrega esta semana (de la semana 1)
 - **Ejercicio 1**: se entrega esta semana (de la semana 1)
 - **Discusión semanal**: participa en el foro de discusión

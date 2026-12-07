@@ -64,6 +64,7 @@ project:
         - file: week09/overview.md
           children:
             - file: week09/files-basics.md
+            - file: week09/pandas-numpy.ipynb
             - file: week09/walkthrough.ipynb
         - file: week10/overview.md
           children:
@@ -79,6 +80,7 @@ project:
             - file: week12/oop-basics.md
             - file: week12/classes-practice.ipynb
             - file: week12/walkthrough.ipynb
+            - file: week12/rag-step-by-step.ipynb
     - file: block04/overview.md
       children:
         - file: week13/overview.md
@@ -89,6 +91,7 @@ project:
           children:
             - file: week14/code-and-society.md
             - file: week14/walkthrough.ipynb
+            - file: week14/path-planning.ipynb
     - file: wrap-up.md
     - file: glossary.md
     - file: references.md

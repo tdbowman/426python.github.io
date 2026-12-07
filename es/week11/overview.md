@@ -91,7 +91,6 @@ Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indi
 - **Tarea 2**: se entrega esta semana
 - **Discusión semanal**: participa en el foro
 
-
 ## Lecturas
 
 **Obligatorias (en inglés):**

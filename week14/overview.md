@@ -158,7 +158,7 @@ Choose ONE of the following project types:
 - File I/O for logging
 - Data visualization
 - AI/ML component
-- Advanced pathfinding
+- Advanced pathfinding (see [Path Planning](path-planning.ipynb))
 
 ### Graduate (LIS 826)
 
@@ -179,16 +179,21 @@ Choose ONE of the following project types:
 
 ## 📦 Deliverables
 
-### 1. Python Code
-**File:** `robot_capstone.py` (or organized as package)
+```{note}
+You may work **alone or with one partner**. If you work with a partner, your notebook must say who did each step and what your own contribution was.
+```
+
+### 1. Jupyter Notebook (your code)
+**File:** `LastName_FirstName_RoboticsCapstone.ipynb`
 
 **Must include:**
 - Well-organized, readable code
-- OOP design (classes and methods)
-- Comprehensive docstrings
-- Inline comments for complex logic
-- Test/demo function
-- Usage instructions in header
+- OOP design (a `Robot` class with methods for movement, sensing, and decision-making)
+- A grid-based environment with obstacles, collision detection, and goal-seeking
+- A sense-think-act loop that runs on its own
+- Comprehensive docstrings and comments that explain *why*
+- Markdown cells explaining your design decisions and the problems you hit
+- A demonstration of the robot in action (run all cells top to bottom)
 
 **Code Quality Checklist:**
 - [ ] Follows PEP 8 style guidelines
@@ -196,14 +201,18 @@ Choose ONE of the following project types:
 - [ ] Variables have descriptive names
 - [ ] No hardcoded magic numbers
 - [ ] Error handling included
-- [ ] Code runs without errors
+- [ ] Every cell runs without errors, in order
+
+```{tip}
+Graduate students need a planning algorithm such as A* or Dijkstra. [Path Planning: Breadth-First Search and A*](path-planning.ipynb) teaches both and shows how to plug a planner into your robot.
+```
 
 ---
 
-### 2. Demo Video (2-3 minutes)
-**File:** `demo_video.mp4` (or link to YouTube/Vimeo)
+### 2. Bonus: Demo Video (2-3 minutes)
+**File:** `demo_video.mp4` (or link to YouTube/Vimeo). Optional, for bonus points.
 
-**Must show:**
+**Show:**
 - Robot in action
 - Key features demonstrated
 - Problem-solving in action
@@ -219,7 +228,7 @@ Choose ONE of the following project types:
 ---
 
 ### 3. README Documentation
-**File:** `README.md`
+**Where:** a Markdown cell at the top of your notebook, or a separate `README.md`
 
 **Must include:**
 - Project title and description
@@ -235,8 +244,8 @@ Choose ONE of the following project types:
 
 ---
 
-### 4. Reflection Paper (2-3 pages)
-**File:** `reflection.pdf` or `.docx`
+### 4. Reflection
+**File:** `reflection.pdf` or `.docx` (brief; graduate students: 2-3 pages)
 
 **Must address:**
 
@@ -279,27 +288,14 @@ Choose ONE of the following project types:
 
 ## 📅 Timeline
 
-### This Week's Tasks:
+| When | What |
+|---|---|
+| Week 13 | Finalize your project choice and design plan |
+| Week 14 (Monday class) | Core functionality working; **5-minute demo in class** (in the room or on Zoom), then Q&A. Last class meeting. |
+| Week 15, Wednesday | Final testing; finish your reflection |
+| Week 15, Friday | **Capstone due**: notebook and reflection (plus the optional demo video) |
 
-**Monday-Tuesday:**
-- Finalize robot design
-- Complete core functionality
-- Test thoroughly
-
-**Wednesday-Thursday:**
-- Add polish and features
-- Create documentation
-- Record demo video
-
-**Friday:**
-- Final testing
-- Complete reflection
-- Submit all files
-
-**Presentation Day:**
-- 5-minute live demo
-- Q&A with class
-- Celebrate! 🎉
+Exact dates are in Canvas.
 
 ---
 
@@ -333,18 +329,14 @@ Choose ONE of the following project types:
 ## 🚀 Submission
 
 ### Where to Submit
-- Upload all files to Canvas
-- Due: SEE CANVAS**
+- Upload your files to the Capstone assignment in Canvas
+- Due: Friday of Week 15 (see Canvas for the date)
 
 ### File Checklist
-- [ ] `robot_capstone.py` (your code)
-- [ ] `demo_video.mp4` (or link)
-- [ ] `README.md` (documentation)
+- [ ] `LastName_FirstName_RoboticsCapstone.ipynb` (your code, explanations, and README)
 - [ ] `reflection.pdf` (or .docx)
-- [ ] Any additional files (world maps, data, etc.)
-
-### Naming Convention
-`LastName_FirstName_RobotCapstone.zip`
+- [ ] Optional bonus: `demo_video.mp4` (or a link)
+- [ ] Any additional files your notebook needs (world maps, data, etc.)
 
 ---
 
@@ -387,12 +379,13 @@ Choose ONE of the following project types:
 ### From the Course
 - Week 12: OOP concepts
 - Week 13: Robotics simulation basics
+- Week 14: [Path Planning: BFS and A*](path-planning.ipynb)
 - All previous weeks' concepts
 
 ### External Resources
 - Python documentation
 - Stack Overflow
-- Office hours (Tuesday 2:30-3:30pm)
+- Office hours (Mondays 2:30-3:30pm on Zoom)
 - Discussion forums
 
 ---
@@ -410,7 +403,7 @@ Choose ONE of the following project types:
 
 ### Next Steps:
 - **Advanced Python** - Decorators, generators, async
-- **Data Science** - Pandas, NumPy, scikit-learn
+- **Data Science** - more Pandas and NumPy, scikit-learn
 - **Web Development** - Flask, Django
 - **AI/ML** - TensorFlow, PyTorch
 - **Contribute to open source**
@@ -451,10 +444,10 @@ Before submitting, verify:
 - [ ] Code runs without errors
 - [ ] All features work as described
 - [ ] Documentation is complete
-- [ ] Demo video is clear and concise
 - [ ] Reflection addresses all prompts
 - [ ] Files are properly named
-- [ ] Everything is in ONE zip file
+- [ ] If you worked with a partner, your contributions are stated
+- [ ] (Bonus) Demo video is clear and concise
 - [ ] Submitted to Canvas before deadline
 
 **Now go build an amazing robot!** 🎉

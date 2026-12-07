@@ -91,10 +91,10 @@ Al terminar esta semana, podrás:
 Esta semana se centra en construir las bases de tu proyecto final
 ```
 
-- **Sin tarea formal**: céntrate en aprender los conceptos de robótica
-- **Prepárate para la semana 14**: empieza a planificar el robot de tu proyecto final
+- **Proyecto final de robótica**: se asigna esta semana; define qué proyecto harás y tu plan de diseño (se entrega el viernes de la semana 15)
+- **Tarea 3** *(opcional, con puntos extra)*: se entrega esta semana (de la semana 12)
 - **Experimenta**: prueba distintos comportamientos del robot
-- **Discusión semanal**: comparte ideas de robots
+- **Discusión semanal**: comparte ideas para tu robot
 
 ## Conceptos clave
 

@@ -157,3 +157,8 @@ Después de la semana 3 pasarás a la semana 4, donde aprenderás sobre las **fu
 
 ### 47 d847289d
 ¡Empecemos con los [Métodos de cadenas](string-methods.md)!
+
+### 27 d9595120
+- **Ejercicio 3**: cadenas y formato (se asigna esta semana y se entrega en la semana 5)
+- **Ejercicio 2**: se entrega esta semana (de la semana 2)
+- **Discusión semanal**: participa en el foro

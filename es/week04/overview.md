@@ -85,8 +85,7 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Tarea 1**: se asigna esta semana (Procesamiento de datos con listas y tuplas)
-- **Ejercicio 3**: diversión con funciones (se asigna esta semana)
+- **Tarea 1**: procesamiento de datos con funciones (se asigna esta semana y se entrega en la semana 6). La nueva sección *Crear datos de prueba con `random`* del capítulo de esta semana muestra cómo generar la lista de temperaturas que pide.
 - **Discusión semanal**: participa en el foro
 
 ## Lecturas

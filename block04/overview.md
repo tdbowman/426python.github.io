@@ -82,16 +82,17 @@ You don't need motors and circuits to learn robotics concepts. Professional robo
   - Emergency response navigator
   - AI-guided exploration robot
   - Ethics-aware decision robot
-- Demonstrate and present your work
+- Plan routes with breadth-first search and A* ([Path Planning](../week14/path-planning.ipynb))
+- Demo your robot in class (5 minutes, last class meeting)
 
 **Key Concept:** Synthesize everything you've learned
 
 ### Week 15: Capstone Work Week
 - No new material — this is your build-and-submit week
 - Final testing and debugging
-- README, docstrings, and demo video
-- Reflection paper
-- Submit on Canvas
+- README, docstrings, and the optional bonus demo video
+- Reflection
+- Submit your notebook and reflection on Canvas by Friday
 
 **Key Concept:** Shipping is part of the work
 
@@ -137,18 +138,21 @@ You don't need motors and circuits to learn robotics concepts. Professional robo
 | Movement logic | ✔️ Required | ✔️ Required |
 | OOP design | ✔️ Required | ✔️ Required (advanced) |
 | Data storage | Optional | ✔️ Required |
-| AI component | Optional | ✔️ Required |
+| Path-planning algorithm (A*, Dijkstra) | Optional | ✔️ Required |
+| AI/ML component | Optional | Optional |
 | Documentation | Moderate | Extensive |
 | Reflection | ✔️ Required | ✔️ Required (theoretical) |
 
 ### Deliverables
 
-1. **Python Code**
+You may work alone or with one partner.
+
+1. **Jupyter Notebook** (`LastName_FirstName_RoboticsCapstone.ipynb`)
    - Well-organized, commented
    - Uses OOP principles
    - Demonstrates robotics concepts
 
-2. **Demo Video** (2-3 minutes)
+2. **Demo Video** (2-3 minutes, optional bonus)
    - Show robot in action
    - Explain key features
    - Demonstrate decision-making
