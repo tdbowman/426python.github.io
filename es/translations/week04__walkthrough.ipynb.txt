@@ -1,0 +1,101 @@
+### 1 8de7c904
+# Recorrido guiado de la semana 4: convertir un script en herramientas
+
+### 2 e7d4bb86
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week04/walkthrough.ipynb)
+
+### 3 27d6bf56
+**Tema:** definir funciones, parámetros, valores de retorno, docstrings, alcance
+
+### 4 bbe37609
+Este es un script que funciona pero hace mal su trabajo: se repite, y cambiar una regla significa editar cuatro lugares. Lo vamos a reorganizar en funciones: el momento en que tu código deja de ser un script y empieza a ser una caja de herramientas.
+
+### 6 fb6391f4
+## Paso 1: el problema, la repetición
+
+### 7 a49d6451
+Léelo y cuenta cuántas veces aparecen las mismas tres líneas.
+
+### 8 f54d9db8
+La versión de 'antes': funciona, pero mírala
+
+### 9 5803c433
+## Paso 2: una función le pone nombre a un trabajo
+
+### 10 9f02006f
+`def` la define. El nombre debe decir lo que *hace*. No se ejecuta nada hasta que
+la llamas.
+
+### 11 012fde6a
+## Paso 3: los parámetros la hacen flexible
+
+### 12 8ed6ff1b
+Los números fijos dentro de una función son una trampa. Conviértelos en parámetros y
+dales **valores predeterminados** para que el caso común siga siendo corto.
+
+### 13 d58072fb
+usa ambos valores predeterminados
+
+### 14 81e3d384
+tarifa para estudiantes
+
+### 15 6c884e7a
+tope más bajo
+
+### 16 386b49de
+## Paso 4: return devuelve un valor; print solo lo muestra
+
+### 17 42b47a7c
+Esto confunde a casi todo el mundo alguna vez. Una función que imprime no te deja
+nada con qué trabajar después.
+
+### 18 90859866
+lo muestra, devuelve None
+
+### 19 23f3f240
+devuelve el valor
+
+### 20 f0262f88
+## Paso 5: los docstrings explican el contrato
+
+### 21 8b90be54
+Una cadena en la primera línea de una función es su **docstring**. `help()` te la lee,
+y también cualquier editor.
+
+### 22 d1d9113d
+## Paso 6: alcance, lo que una función puede ver y lo que no
+
+### 23 95b0608e
+Los nombres que se crean dentro de una función viven solo ahí. Es una ventaja:
+significa que no puedes estropear sin querer algo de otra parte.
+
+### 24 ad2ca34d
+definida aquí afuera
+
+### 25 63c81aeb
+print(local_note)   # quita el comentario: NameError, ya no existe
+
+### 26 d0e8b858
+## Paso 7: las funciones pequeñas se combinan
+
+### 27 0330e0e7
+Cada una hace una sola cosa. Juntas hacen algo útil.
+
+### 30 1a5d8737
+El mismo comportamiento que en el paso 1, con una cuarta parte de la repetición, y la
+política de multas ahora vive en un solo lugar.
+
+### 31 b9bac37a
+Semana 4: multas, como una pequeña caja de herramientas
+
+### 34 ced97030
+**1.** Llama a `total_owed(records, daily_rate=0.10)` y compara. Un argumento, toda una política nueva.
+
+### 35 beb2c75e
+**2.** Escribe `worst_offender(records)` para que devuelva el nombre con la multa más alta.
+
+### 36 bb77f383
+**3.** Agrega un parámetro `grace_days=0` a `calculate_fine` para que los primeros N días sean gratis.
+
+### 37 77efe26f
+**4.** Ejecuta `help(format_notice)`. Ahora escribe un docstring tan bueno que alguien pueda usar la función sin leer su cuerpo.

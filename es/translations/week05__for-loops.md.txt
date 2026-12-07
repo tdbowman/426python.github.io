@@ -1,0 +1,324 @@
+### 1 8797c034
+# Bucles en Python
+
+### 2 9aa919e1
+## ¿Qué son los bucles?
+
+### 3 3e959554
+Los bucles te permiten repetir código muchas veces sin escribirlo una y otra vez. Son esenciales para procesar colecciones de datos y automatizar tareas repetitivas.
+
+### 4 07db770c
+## Bucles for
+
+### 5 11d8da15
+Los bucles for recorren una secuencia (lista, cadena, rango, etc.).
+
+### 6 315d71db
+### Bucle for básico
+
+### 7 0748ea58
+Recorre una lista
+
+### 9 d0be2dc4
+apple
+
+### 10 250e77f1
+banana
+
+### 11 7e41c648
+cherry
+
+### 12 4c806339
+### La función range()
+
+### 13 b6017a8e
+`range()` genera una secuencia de números:
+
+### 14 f389ab07
+range(stop): de 0 a stop-1
+
+### 15 11a7ca21
+Imprime: 0, 1, 2, 3, 4
+
+### 16 3ea95006
+range(start, stop)
+
+### 17 96145ae0
+Imprime: 2, 3, 4, 5
+
+### 18 4a800322
+range(start, stop, step)
+
+### 19 691c0dae
+Imprime: 0, 2, 4, 6, 8
+
+### 20 58c9c529
+### Recorrer cadenas
+
+### 21 f8137c1f
+Imprime cada letra en una línea nueva
+
+### 22 fc71f075
+### Usar enumerate()
+
+### 23 09066c58
+Obtén el índice y el valor a la vez:
+
+### 25 4ec32e9f
+0: apple
+
+### 26 fb9da5fa
+1: banana
+
+### 27 02773afa
+2: cherry
+
+### 28 5735b81c
+### Ejemplos prácticos de bucles for
+
+### 29 6388279a
+**Ejemplo 1: suma números**
+
+### 30 bde2948e
+Sum: 15
+
+### 31 e18e44d9
+**Ejemplo 2: calcula un promedio**
+
+### 32 19e0e7f0
+Average: 86.6
+
+### 33 e7142149
+**Ejemplo 3: procesa nombres**
+
+### 34 1b36fe2c
+Pon en mayúscula la inicial de cada nombre
+
+### 35 8246fdf2
+## Bucles while
+
+### 36 5ecd83f9
+Los bucles while se repiten mientras una condición sea True.
+
+### 37 5bcd1d4c
+### Bucle while básico
+
+### 38 40d45bb9
+FUNDAMENTAL: ¡la condición tiene que cambiar en algún momento!
+
+### 40 dab53b2b
+### Bucle para pedir datos
+
+### 41 91dd7bd9
+### Validar la entrada
+
+### 42 1ce2ef51
+Sale del bucle: ¡entrada válida!
+
+### 43 94c10a08
+### Evitar los bucles infinitos
+
+### 44 8068e94d
+**¡Los bucles infinitos no terminan nunca!** Asegúrate siempre de que la condición pueda volverse False.
+
+### 45 7ef0b0f7
+MAL: bucle infinito:
+
+### 46 b6dc46a8
+¡Se nos olvidó incrementar count!
+
+### 47 574f35ce
+BIEN: terminará:
+
+### 48 aecb6e36
+La condición acabará siendo False
+
+### 49 1f9bda53
+
+## Sentencias de control de bucles
+
+### break: sale del bucle antes de tiempo
+
+```python
+# Encuentra el primer número par
+numbers = [1, 3, 5, 8, 9, 10]
+
+for num in numbers:
+    if num % 2 == 0:
+        print(f"Found even number: {num}")
+        break  # Deja de buscar, ya encontramos uno
+
+# Salida: Found even number: 8
+
+### 50 0e4c18b3
+### continue: pasa a la siguiente vuelta
+
+### 51 f8dab28b
+Imprime solo los números impares
+
+### 52 e6577662
+Sáltate los números pares
+
+### 53 d3d8eb6b
+Imprime: 1, 3, 5, 7, 9
+
+### 54 79b5d3af
+### else en los bucles
+
+### 55 a9d84c4a
+El bloque `else` se ejecuta si el bucle termina normalmente (sin `break`):
+
+### 56 d48fca59
+Busca un elemento
+
+### 57 1aed77c4
+Salida: grape not found
+
+### 58 c45c7b6d
+## Bucles anidados
+
+### 59 8543da9a
+Bucles dentro de bucles; útiles para datos multidimensionales:
+
+### 60 a0c9f908
+Tabla de multiplicar
+
+### 61 58730d26
+Línea en blanco después de cada fila
+
+### 63 0d4b6d38
+1 x 1 = 1
+
+### 64 935997b9
+1 x 2 = 2
+
+### 65 682aa185
+1 x 3 = 3
+
+### 66 e3870d03
+2 x 1 = 2
+
+### 67 dca63b3c
+2 x 2 = 4
+
+### 68 ee83f419
+2 x 3 = 6
+
+### 69 6eae3a5b
+...
+
+### 70 19f9eb0c
+**Ejemplo de patrón:**
+
+### 71 7c2410fc
+Línea nueva
+
+### 73 df58248c
+*
+
+### 74 bc2f74c2
+**
+
+### 75 36c3eaa0
+***
+
+### 76 f44217a8
+****
+
+### 77 133e3d6b
+*****
+
+### 79 2352e04c
+### Ejemplo 1: calculadora de calificaciones
+
+### 80 b546bdb8
+Pide varias calificaciones al usuario
+
+### 82 ed0e3955
+### Ejemplo 2: encuentra números primos
+
+### 83 aadbe24d
+Encuentra todos los números primos hasta n
+
+### 84 31bbdf15
+### Ejemplo 3: procesa una lista de compras
+
+### 85 67263e78
+Muestra la lista
+
+### 86 82b338bd
+## Patrones comunes
+
+### 87 fed3bdb3
+### Patrón acumulador
+
+### 88 e15093d6
+Cuenta los números positivos
+
+### 89 b586b9c5
+### Patrón de búsqueda
+
+### 90 ff984f56
+Encuentra la posición de un elemento
+
+### 91 e11f0949
+### Patrón de filtro
+
+### 92 0046f3fb
+Obtén los números pares
+
+### 93 02afc7fa
+[2, 4, 6, 8]
+
+### 94 a92867ce
+## Consejos de eficiencia con bucles
+
+### 95 7fd2dec1
+1. **Calcula de antemano cuando puedas**: no vuelvas a calcular el mismo valor en cada vuelta
+2. **Sal pronto**: sal del bucle en cuanto encuentres lo que necesitas
+3. **Usa el bucle adecuado**: for cuando conoces el número de vueltas, while para condiciones
+4. **No modifiques una lista mientras la recorres**: puede producir un comportamiento inesperado
+
+### 96 e2fbec42
+## Ejercicios de práctica
+
+### 97 9120b677
+Pruébalo tú
+
+### 98 52219dc9
+1. **FizzBuzz:** imprime los números del 1 al 100, pero:
+   - "Fizz" para los múltiplos de 3
+   - "Buzz" para los múltiplos de 5
+   - "FizzBuzz" para los múltiplos de ambos
+
+### 99 03369985
+2. **Invierte una cadena:** usa un bucle para invertir cualquier cadena
+
+### 100 1f33dec2
+3. **Seguridad de una contraseña:** comprueba que la contraseña tenga:
+   - Al menos 8 caracteres
+   - Mayúsculas y minúsculas
+   - Al menos un dígito
+
+### 101 3b5b285a
+4. **Juego de adivinar el número:** la computadora elige un número al azar y el usuario adivina hasta acertar
+
+### 103 33f177f8
+**Qué hacen aquí las herramientas de IA.** La IA escribe bucles `for` y `while` en segundos, incluidos los errores clásicos: rangos con uno de más o de menos, bucles que nunca terminan y listas que cambian mientras se recorren.
+
+### 104 afbea56c
+**Lo que necesitas saber para revisarlas.** Qué incluye y qué excluye `range()`, qué hace que un bucle `while` termine y por qué no debes quitar elementos de una lista que estás recorriendo.
+
+### 105 8a345f31
+**Pruébalo.** Pídele a una IA un bucle que quite los libros vencidos de una lista mientras la recorre. Pruébalo con dos libros vencidos seguidos. ¿Se quitan los dos? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 107 ebad941e
+✅ **Bucles for**: recorren secuencias
+✅ **Bucles while**: repiten mientras la condición sea True
+✅ **break**: sale del bucle antes de tiempo
+✅ **continue**: pasa a la siguiente vuelta
+✅ **Bucles anidados**: bucles dentro de bucles
+✅ **Patrones comunes**: acumular, buscar, filtrar
+
+### 108 5d0fc96b
+**Siguiente:** ¡practica con los ejercicios!

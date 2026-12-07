@@ -1,0 +1,157 @@
+### 1 8f3b8619
+# Fundamentos de la robótica (¡sin hardware!)
+
+### 2 6654677a
+## ¿Qué es la robótica?
+
+### 3 2952d04c
+En esencia, la robótica consiste en crear sistemas capaces de:
+1. **Percibir** el entorno
+2. **Decidir** qué hacer
+3. **Actuar** según sus decisiones
+
+### 4 a3fa69e4
+**¡No necesitas motores ni circuitos para aprender estos conceptos!**
+
+### 5 45e380b6
+Esto SÍ es robótica:
+
+### 6 173d63cb
+PERCIBIR
+
+### 7 02977df2
+DECIDIR
+
+### 8 35eb929f
+ACTUAR
+
+### 9 301f7b1f
+## Construir un mundo de cuadrícula
+
+### 10 9646594c
+Creemos un mundo 2D sencillo donde pueda vivir nuestro robot.
+
+### 11 c5e97e8d
+### La clase GridWorld
+
+### 12 43e8b371
+Conjunto de tuplas (x, y)
+
+### 13 7cd45b9c
+Robot
+
+### 14 9fe00ace
+Meta
+
+### 15 07d1f5c7
+Obstáculo
+
+### 16 3159fe42
+Vacío
+
+### 17 e749ad4e
+Crea un mundo
+
+### 19 db24687c
+## Crear una clase Robot
+
+### 20 bfed3739
+Constantes de dirección
+
+### 21 031051b7
+Avanza en la dirección actual hasta chocar con un obstáculo o con el borde
+
+### 22 4dfa628b
+Comprueba si chocó con un obstáculo o con el límite
+
+### 23 5ed92614
+Evita un bucle infinito
+
+### 24 5dca6698
+## Usar el robot
+
+### 25 c3509136
+### Ejemplo 1: control manual
+
+### 26 60ae0e9c
+Crea el mundo y el robot
+
+### 27 665ba044
+Comandos manuales
+
+### 28 0cf2b975
+No puede avanzar (se sale de la cuadrícula)
+
+### 29 0854e6c3
+### Ejemplo 2: un comportamiento autónomo sencillo
+
+### 30 e86f88d0
+Muestra el progreso cada 10 pasos
+
+### 32 0ab6c79e
+## Sensores: detección virtual
+
+### 33 00a20442
+### Sensor de distancia
+
+### 34 11251dd4
+¿Qué tan lejos está el obstáculo?
+
+### 35 150bcaa2
+Úsalo para decidir
+
+### 36 be58d3ce
+### Detección de obstáculos (booleana)
+
+### 38 ab0e76a0
+### Detección de la meta
+
+### 40 74fcb5ba
+## El bucle de percibir, pensar y actuar
+
+### 41 e61d42a9
+Este es el corazón de la robótica:
+
+### 43 1be97c16
+PENSAR (decidir según los sensores)
+
+### 44 1fa900fa
+ACTUAR (ejecutar la decisión)
+
+### 45 f461d783
+Revisa los alrededores con más cuidado
+
+### 46 d44d645f
+Muestra el estado cada pocos pasos
+
+### 47 70e00eb3
+## Ejemplo práctico: un robot de biblioteca
+
+### 48 ec0fdbd2
+Navegación sencilla
+
+### 49 e6e25470
+Usa el robot de biblioteca
+
+### 50 398574d1
+Agrega estanterías como obstáculos
+
+### 52 1a68613f
+**Qué hacen aquí las herramientas de IA.** La IA escribe código para controlar robots, incluidos los bucles de percibir, pensar y actuar.
+
+### 53 04e79135
+**Lo que necesitas saber para revisarlas.** Qué debe hacer el robot cuando la lectura de un sensor falta o es incorrecta, y que todo bucle necesita una forma segura de detenerse. En la robótica, un error mueve algo en el mundo real.
+
+### 54 56623934
+**Pruébalo.** Pídele a una IA un bucle de percibir, pensar y actuar para el robot de biblioteca. ¿Qué hace su código si el sensor de distancia devuelve `None`? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 56 103546e2
+✅ **Robótica = percibir + decidir + actuar**
+✅ **La simulación enseña conceptos reales**
+✅ **La POO es perfecta para diseñar robots**
+✅ **Los mundos de cuadrícula permiten navegar**
+✅ **Los sensores virtuales aportan datos**
+✅ **Los algoritmos de decisión controlan el comportamiento**
+
+### 57 528445e7
+**Siguiente:** ¡construye robots más complejos en tu proyecto final!

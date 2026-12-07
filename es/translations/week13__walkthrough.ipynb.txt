@@ -1,0 +1,93 @@
+### 1 2e6bbf44
+# Recorrido guiado de la semana 13: construir un robot que percibe
+
+### 2 5b688767
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week13/walkthrough.ipynb)
+
+### 3 cb78d953
+**Tema:** mundos de cuadrícula, clases de robot, sensores, el bucle de percibir, pensar y actuar
+
+### 4 4f8721f7
+Todo lo del semestre, apuntando a una sola cosa: un robot virtual en un mundo de cuadrícula. Esta semana construimos el mundo, ponemos un robot en él y le damos sensores. La próxima semana empieza a tomar sus propias decisiones.
+
+### 6 f61d033c
+## Paso 1: el mundo es una cuadrícula
+
+### 7 5d5f63d9
+Una lista de listas: `0` es suelo libre y `1` es un obstáculo. Los índices de fila y columna
+son todas las coordenadas que necesitamos.
+
+### 8 39e929ae
+## Paso 2: una clase GridWorld
+
+### 9 450c8005
+Envuelve la cuadrícula para que las reglas sobre ella (qué está dentro de los límites, qué está bloqueado) vivan
+junto a los datos.
+
+### 10 4bc00058
+## Paso 3: un robot que sabe dónde está
+
+### 11 4d034786
+Posición, orientación y un registro. Ese es todo el estado.
+
+### 12 2957759c
+## Paso 4: actuar, girar y avanzar
+
+### 13 25bd60cc
+El movimiento consulta primero el mundo. Un robot que atraviesa paredes no te enseña
+nada.
+
+### 14 bc06165a
+amplía la clase que acabamos de crear
+
+### 15 2fb6b107
+## Paso 5: percibir, ¿qué puede detectar el robot?
+
+### 16 2199b268
+Los robots reales no conocen el mapa: conocen lo que sus sensores informan en este momento.
+Si mantienes eso honesto, la simulación enseña las lecciones correctas.
+
+### 17 b7935471
+## Paso 6: dibuja el mundo con el robot dentro
+
+### 18 59efc5bd
+Poder *ver* el estado es la diferencia entre depurar en minutos y
+depurar en horas.
+
+### 19 d0cc0f15
+## Paso 7: percibir, pensar, actuar, paso a paso
+
+### 20 5574601e
+El bucle que está en el corazón de la robótica. Percibe el mundo, decide, haz una cosa y repite.
+Aquí el "pensamiento" es tonto a propósito: sigue de frente si puedes y, si no, gira.
+
+### 21 f2e15288
+PERCIBIR + PENSAR
+
+### 22 35eb929f
+ACTUAR
+
+### 25 a06ca9c3
+El mundo, el robot, los sensores, el dibujo y un recorrido autónomo corto, en una sola celda que puedes
+copiar directamente a tu proyecto final.
+
+### 26 043f0afc
+Semana 13: un mundo de cuadrícula y un robot que percibe
+
+### 27 cdab90e4
+--- percibir
+
+### 28 7cf36638
+--- actuar
+
+### 31 18f81633
+**1.** Agrega `turn_left()` y confirma que cuatro giros a la izquierda devuelven la orientación al punto de partida.
+
+### 32 83d7fb64
+**2.** Agrega un atributo `battery` que empiece en 20 y baje 1 con cada movimiento. Detén el bucle cuando llegue a cero.
+
+### 33 253000f8
+**3.** Cambia la cuadrícula (agrega una pared, mueve la meta) y vuelve a ejecutar. El código del robot no debería necesitar ni un solo cambio.
+
+### 34 47f494bb
+**4.** Imprime `robot.render()` dentro del bucle para verlo moverse paso a paso.

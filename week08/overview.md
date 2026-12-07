@@ -87,7 +87,7 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Assignment 2** - Assigned this week
+- **Assignment 2** - Analyzing Data with Pandas and NumPy (assigned this week; due Week 11)
 - **Exercise 5** - Due this week (from Week 7)
 - **Weekly Discussion** - Participate in forum
 
@@ -121,3 +121,8 @@ All assignments are due by 11:59 PM on the specified date in Canvas
 ---
 
 Let's start with [Module Basics](modules-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI suggests packages to install, and some of them don't exist. Knowing how imports and packages work is how you check before you install. This week's chapters end with an **AI check**.
+

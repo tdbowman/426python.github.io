@@ -409,6 +409,15 @@ print(even_numbers)  # [2, 4, 6, 8]
 4. **Number Guessing Game:** Computer picks random number, user guesses until correct
 ```
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI writes `for` and `while` loops in seconds, including the classic bugs: off-by-one ranges, loops that never stop, and lists changed while being looped over.
+
+**What you need to know to check them.** What `range()` includes and excludes, what makes a `while` loop end, and why you shouldn't remove items from a list you're looping over.
+
+**Try it.** Ask an AI for a loop that removes overdue books from a list while looping over it. Test it with two overdue books in a row. Are both removed? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **For loops** - Iterate over sequences  

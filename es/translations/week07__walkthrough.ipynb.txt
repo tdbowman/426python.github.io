@@ -1,0 +1,107 @@
+### 1 3d6a53ec
+# Recorrido guiado de la semana 7: un contador de circulación
+
+### 2 0ed8695c
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week07/walkthrough.ipynb)
+
+### 3 ceb4f063
+**Tema:** diccionarios, métodos, diccionarios anidados, comprensiones
+
+### 4 eeda5e15
+Las listas son buenas para el orden. Los diccionarios son buenos para la *búsqueda*: dame la cuenta de este título. Vamos a contar los préstamos por título y luego por sucursal, y terminaremos con la estructura anidada que usará cada respuesta de API en el Bloque 3.
+
+### 6 32e70a34
+## Paso 1: pares clave-valor
+
+### 7 34ed33be
+Llaves y `key: value`. Busca las cosas por su clave, no por su posición.
+
+### 8 34280ac4
+## Paso 2: agrega, actualiza, quita
+
+### 9 2167b93e
+Asignar a una clave nueva la crea; asignar a una clave existente la reemplaza.
+
+### 10 c2a6b03f
+nueva
+
+### 11 4da4c435
+reemplazada
+
+### 12 a6dfdeaa
+eliminada
+
+### 13 cc24768d
+## Paso 3: get() te salva del KeyError
+
+### 14 e2ebbd6b
+`loans["Missing"]` lanza un error. `loans.get("Missing", 0)` devuelve un valor predeterminado. Ese
+valor predeterminado es lo que hace que contar funcione.
+
+### 15 57917060
+print(loans["Missing"])          # quita el comentario: KeyError
+
+### 16 6eef6648
+None
+
+### 17 87a32d09
+0, mucho más útil
+
+### 18 bc8473a7
+## Paso 4: el patrón para contar
+
+### 19 61baa45f
+Este bucle de cuatro líneas es de lo más útil de Python. Apréndelo una vez y
+úsalo para siempre.
+
+### 20 411c02c4
+## Paso 5: recorre claves, valores o ambos
+
+### 21 c192749c
+`.items()` es lo que quieres casi siempre.
+
+### 22 5944ae25
+claves
+
+### 23 048b0cb1
+valores
+
+### 24 fc39b18f
+ambos
+
+### 25 e1b75f35
+## Paso 6: ordena un diccionario por sus valores
+
+### 26 74c198f5
+Los diccionarios no tienen un orden que tú controles, así que, cuando necesites una clasificación,
+ordena sus elementos en una lista.
+
+### 27 e77c090d
+## Paso 7: anidamiento, un diccionario de diccionarios
+
+### 28 e5d25d10
+Esta es la forma de casi todas las respuestas JSON que encontrarás en la semana 10.
+
+### 29 b6124e5c
+## Paso 8: diccionarios por comprensión
+
+### 30 232e9b94
+La misma idea que una lista por comprensión, pero produces pares `key: value`.
+
+### 33 81ca3897
+El patrón para contar, una estructura anidada y un informe ordenado, todo junto.
+
+### 34 2beb3610
+Semana 7: contador de circulación
+
+### 37 b6f662ca
+**1.** En el programa terminado, `setdefault` hace el mismo trabajo que `get`, un nivel más adentro. Reescribe esa línea con `if branch not in by_branch:` y mira cuál prefieres.
+
+### 38 8c4b1d98
+**2.** Agrega una tercera sucursal a los datos. ¿Hay que cambiar algo del código del informe?
+
+### 39 40a56634
+**3.** Construye un diccionario por comprensión que asocie cada título con su porcentaje del total.
+
+### 40 b841eef6
+**4.** Escribe `titles_at(branch)` para que devuelva una lista ordenada de los títulos que circularon en una sucursal.

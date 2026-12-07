@@ -1,0 +1,429 @@
+### 1 f3e5f87d
+# Diccionarios en Python
+
+### 2 f80c634e
+## ¿Qué son los diccionarios?
+
+### 3 1985996b
+Los diccionarios guardan datos como **pares clave-valor**. En lugar de acceder a los elementos por su posición (como en las listas), accedes a ellos con una clave que tiene significado.
+
+### 4 5a52f551
+Lista: acceso por posición
+
+### 5 d08129fb
+"Alice"; pero ¿qué significa la posición 0?
+
+### 6 fa257167
+Diccionario: acceso por clave
+
+### 7 323a8cef
+"Alice"; ¡se explica solo!
+
+### 8 5663e8e9
+## Crear diccionarios
+
+### 9 478e877a
+### Sintaxis básica
+
+### 10 7fba2a87
+Diccionario vacío
+
+### 11 b52d7ed3
+Diccionario con elementos
+
+### 12 4ec3240a
+Las claves y los valores pueden ser de distintos tipos
+
+### 13 0e87918c
+clave de cadena, valor de cadena
+
+### 14 5cee7a37
+clave de cadena, valor entero
+
+### 15 1ce34582
+clave de cadena, valor de lista
+
+### 16 d0b0c601
+clave de cadena, valor booleano
+
+### 17 c00308a0
+### Reglas de las claves
+
+### 18 ab6c03c1
+**Las claves deben ser:**
+- **Únicas**: una clave repetida sobrescribe el valor anterior
+- **Inmutables**: cadenas, números y tuplas, SÍ; listas, NO
+
+### 19 35215221
+**Los valores pueden ser:**
+- **De cualquier tipo**: cadenas, números, listas, ¡incluso otros diccionarios!
+
+### 20 9a939693
+Claves válidas
+
+### 21 7a229efa
+clave de cadena ✓
+
+### 22 c48e7f3d
+clave numérica ✓
+
+### 23 e6dd0ce5
+clave de tupla ✓
+
+### 24 6e4cbf83
+Clave no válida
+
+### 25 f31a1afb
+invalid = {
+
+### 26 ba0f6e73
+[1, 2]: "value"   # clave de lista ✗ ¡ERROR!
+
+### 27 c2b7df62
+}
+
+### 28 efa02b2e
+## Acceder a los valores de un diccionario
+
+### 29 2bb859f8
+### Con corchetes
+
+### 30 afd2dd6b
+Accede por clave
+
+### 31 ab209bc5
+"Alice"
+
+### 32 4453c324
+ERROR si la clave no existe
+
+### 33 d4aebf32
+print(person["email"])  # ¡KeyError!
+
+### 34 eaa0291a
+### El método .get() (¡más seguro!)
+
+### 35 78c765ee
+get() devuelve None si falta la clave
+
+### 36 6eef6648
+None
+
+### 37 fe0b39b0
+get() con valor predeterminado
+
+### 38 3bf2431b
+"No email"
+
+### 39 f10dd1ca
+Compáralo con los corchetes
+
+### 40 5a3b2018
+person["email"]  # ¡Fallaría!
+
+### 41 dc3a6a1b
+**¡Usa .get() cuando no estés seguro de que una clave exista!** Evita que el programa falle y te permite dar valores predeterminados.
+
+### 42 a1e192bd
+## Modificar diccionarios
+
+### 43 049d4d1a
+### Agregar y actualizar elementos
+
+### 44 deec0e0c
+Agrega un nuevo par clave-valor
+
+### 45 7f579a68
+{"name": "Alice", "age": 25}
+
+### 46 1eca5772
+Actualiza un valor existente
+
+### 47 6bea5abe
+{"name": "Alice", "age": 26}
+
+### 48 d364c59d
+Agrega varios elementos
+
+### 49 b64517ae
+### Eliminar elementos
+
+### 50 53882548
+del: quita un elemento por su clave
+
+### 52 2f97cbbe
+pop(): quita el elemento y devuelve su valor
+
+### 53 97b9f62b
+{"name": "Alice"}
+
+### 54 97b16ea9
+pop() con valor predeterminado (sin error si falta)
+
+### 55 8f27041c
+"Not found"
+
+### 56 a74108f1
+clear(): quita todos los elementos
+
+### 57 bf21a9e8
+{}
+
+### 58 8182ca28
+## Métodos de diccionarios
+
+### 59 a3adf164
+### Obtener claves, valores y elementos
+
+### 60 b6b2922c
+Obtén todas las claves
+
+### 61 04cee3ee
+dict_keys(['name', 'age', 'major', 'gpa'])
+
+### 62 0fdf50d1
+Obtén todos los valores
+
+### 63 8d272492
+dict_values(['Bob', 20, 'CS', 3.7])
+
+### 64 1dab5632
+Obtén todos los pares clave-valor
+
+### 65 dc435906
+dict_items([('name', 'Bob'), ('age', 20), ...])
+
+### 66 c35b1a2d
+Convierte en listas
+
+### 67 38a070e8
+### update(): combina diccionarios
+
+### 68 3e3c6e0f
+Agrega a person todos los elementos de additional
+
+### 69 cbf060e8
+{"name": "Alice", "age": 25, "city": "Boston", "job": "Engineer"}
+
+### 70 21447466
+update() sobrescribe las claves existentes
+
+### 71 1f6df270
+26 (actualizado)
+
+### 72 f9991ddf
+### setdefault(): agrega si falta
+
+### 73 ea461205
+Agrega la clave solo si no existe
+
+### 75 cf2a9249
+Si la clave existe, no hace nada
+
+### 76 48056438
+¡Sigue en 25, no cambió!
+
+### 77 f7b1fd9f
+## Comprobar si algo pertenece
+
+### 78 43652688
+Comprueba si la clave existe
+
+### 79 22ca74c3
+Esto comprueba CLAVES, no valores
+
+### 80 919877f7
+False (Alice es un valor, no una clave)
+
+### 81 8097500a
+True (name es una clave)
+
+### 82 60404b21
+## Recorrer diccionarios con bucles
+
+### 83 8c9120f6
+### Recorrer las claves
+
+### 84 014ac94e
+Lo predeterminado: recorre las claves
+
+### 86 6ae99955
+name
+
+### 87 5dc56b9a
+age
+
+### 88 2c54892c
+city
+
+### 89 ff3f21e1
+Más explícito
+
+### 90 3174ed74
+### Recorrer los valores
+
+### 92 35318264
+Alice
+
+### 93 1e377a41
+Boston
+
+### 94 ed70a69a
+### Recorrer los elementos (claves Y valores)
+
+### 95 d9a545ff
+La mejor forma de obtener la clave y el valor
+
+### 97 33baece6
+name: Alice
+
+### 98 151ce630
+age: 25
+
+### 99 d375f68d
+city: Boston
+
+### 100 79731f86
+## Diccionarios anidados
+
+### 101 3d2b2212
+Los diccionarios pueden contener otros diccionarios:
+
+### 102 fe21ef3b
+Empresa con departamentos
+
+### 103 59856601
+Accede a los valores anidados
+
+### 105 fcef2be3
+Agrega un diccionario anidado
+
+### 106 f1b9614f
+## Listas de diccionarios
+
+### 107 8df80df4
+Un patrón común para guardar varios registros:
+
+### 108 a28ff1d6
+Lista de registros de estudiantes
+
+### 109 6d4d96a6
+Procesa todos los estudiantes
+
+### 110 3042b66b
+Encuentra estudiantes concretos
+
+### 111 3f6befe1
+## Diccionarios por comprensión
+
+### 112 1a5eb0a5
+Crea diccionarios de forma concisa:
+
+### 113 b2288947
+Crea un diccionario a partir de dos listas
+
+### 114 6845f83b
+{"name": "Alice", "age": 25, "city": "Boston"}
+
+### 115 d1e54a37
+Crea un diccionario con un cálculo
+
+### 116 f9005d86
+{0: 0, 1: 1, 2: 4, 3: 9, 4: 16}
+
+### 117 674aa225
+Con condición
+
+### 118 5bab789d
+{0: 0, 2: 4, 4: 16, 6: 36, 8: 64}
+
+### 120 ed03a1c4
+### Ejemplo 1: gestor de contactos
+
+### 122 2bd73e20
+### Ejemplo 2: contador de palabras
+
+### 123 e5cb134b
+Cuenta la frecuencia de las palabras
+
+### 124 983ee55d
+Muestra los resultados
+
+### 126 7c8c8bac
+the: 3
+
+### 127 223eea60
+quick: 1
+
+### 128 648d8b7a
+brown: 1
+
+### 129 792b71e8
+fox: 2
+
+### 130 6eae3a5b
+...
+
+### 131 ad63e76d
+### Ejemplo 3: libro de calificaciones
+
+### 132 d2f45c93
+Calcula los promedios
+
+### 133 a2d436e2
+Agrega una calificación nueva
+
+### 134 5ff56967
+Agrega un estudiante nuevo
+
+### 135 7a7fea6f
+### Ejemplo 4: ajustes de configuración
+
+### 136 7b34b38f
+Accede a los ajustes
+
+### 137 b8b632fb
+Actualiza los ajustes
+
+### 138 82b338bd
+## Patrones comunes
+
+### 139 0e28e03e
+### Patrón de diccionario con valor predeterminado
+
+### 140 a84f4dfb
+Cuenta elementos usando get()
+
+### 141 6e6b7b42
+{"apple": 3, "banana": 2, "cherry": 1}
+
+### 142 5103555e
+### Patrón de agrupación
+
+### 143 09187ff6
+Agrupa a los estudiantes por carrera
+
+### 144 f70aa52e
+{"CS": ["Alice", "Charlie"], "Math": ["Bob", "Diana"]}
+
+### 146 ec246773
+**Qué hacen aquí las herramientas de IA.** La IA combina y actualiza diccionarios en una sola línea.
+
+### 147 64cd7fcb
+**Lo que necesitas saber para revisarlas.** Las claves son únicas, así que combinar dos diccionarios reemplaza valores sin avisar; `.get()` con un valor predeterminado evita el `KeyError`.
+
+### 148 46b2c118
+**Pruébalo.** Pídele a una IA que combine dos diccionarios de préstamos por sucursal. ¿Suma las cuentas, o uno de los diccionarios sobrescribe al otro? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 150 054375a1
+✅ **Diccionarios**: pares clave-valor para datos asociativos
+✅ **Claves**: deben ser únicas e inmutables
+✅ **Valores**: pueden ser de cualquier tipo
+✅ **.get()**: acceso seguro con valores predeterminados
+✅ **Métodos**: keys(), values(), items(), update(), pop()
+✅ **Recorrido**: con bucles sobre claves, valores o elementos
+✅ **Anidamiento**: los diccionarios pueden contener diccionarios
+✅ **Uso en el mundo real**: contactos, configuraciones, registros de datos
+
+### 151 5d0fc96b
+**Siguiente:** ¡practica con los ejercicios!

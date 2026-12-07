@@ -49,6 +49,7 @@ By the end of this week, you will be able to:
 - Write function docstrings
 - Use default parameter values
 - Create functions that call other functions
+- Generate test data with the `random` module
 
 ## Topics Covered
 
@@ -85,8 +86,7 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Assignment 1** - Assigned this week (Data Processing with Lists and Tuples)
-- **Exercise 3** - Fun with Functions (assigned this week)
+- **Assignment 1** - Data Processing with Functions (assigned this week; due Friday of Week 6). The new section *Making Test Data with `random`* in this week's chapter shows how to generate the temperature list it asks for.
 - **Weekly Discussion** - Participate in forum
 
 ## Readings
@@ -134,3 +134,8 @@ This week you'll create:
 ---
 
 Let's start with [Function Basics](functions-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI writes whole functions from one sentence. Parameters, return values, and edge cases are how you test whether they work. This week's chapters end with an **AI check**.
+

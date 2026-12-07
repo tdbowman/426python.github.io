@@ -1,0 +1,192 @@
+### 1 402e9c7d
+# Introducción al curso
+
+### 2 e3540213
+## ¡Te damos la bienvenida a Programación en Python!
+
+### 3 9f46aecb
+Mientras te acomodas en el curso, ten presente que una comunicación regular y efectiva entre tú y yo es esencial para tu éxito. Me alegra ser tu profesor y enseñarte a programar en Python.
+
+### 4 d2fe8158
+## Filosofía del curso
+
+### 5 77ef7b1a
+Me reservo el derecho de cambiar el programa del curso si en algún momento del semestre estoy avanzando y la mayoría de ustedes no me está siguiendo.
+
+### 6 959085cb
+Si siento que la mayoría no ha dominado alguna parte del material, quizá no avance con la clase normal. En cambio, puedo volver a la semana anterior para asegurarme de que estén donde necesitan estar.
+
+### 7 3cb0a1ba
+**No voy a avanzar solo para cubrir todo el programa si la mayoría de los estudiantes no entiende un concepto importante.** Eso no sería justo para ti: estás aquí para aprender a programar, no para cubrir cierta cantidad de temas del programa.
+
+### 8 d94f2115
+## Formato del curso
+
+### 9 1ec94236
+Este es un **curso híbrido**, lo que significa:
+
+### 10 c9b82613
+- **Componentes en línea**: clases en video, lecturas, ejercicios
+- **Sesiones presenciales**: cuatro sesiones cara a cara (o por Zoom)
+  - Horario: sábados de 10:30 a. m. a 1:30 p. m.
+  - Lugar: campus principal, Crown Library, Crown 302
+
+### 11 3ff2ce8f
+## Materiales del curso
+
+### 12 cf5dc1de
+Todos los materiales del curso estarán disponibles en nuestro sitio de Canvas:
+
+### 13 ff6480c1
+### Cómo moverte por Canvas
+
+### 14 888e5bbc
+**Página de bienvenida**
+- Tu punto de partida cada semana
+- Publicación y entrega de tareas
+
+### 15 18f06100
+**Discusiones**
+- Participación semanal obligatoria
+- Entregas en video
+- Respuestas a tus compañeros
+
+### 16 a4ddafb3
+**Módulos**
+- Todas las lecturas y los materiales complementarios
+- Tutoriales en video y recursos
+- Haz clic en 'Module X - Outline' para ver la descripción de la semana
+
+### 17 97b06fc8
+**Anuncios**
+- Revísalos con frecuencia
+- Información importante del curso
+
+### 18 fd2bf7e4
+## Distribución de la calificación
+
+### 19 914e3fb4
+| Tipo de trabajo | Porcentaje | Detalles |
+|----------------|------------|---------|
+| Participación y profesionalismo | 8% | Participación y actividades en clase |
+| Reflexiones personales | 10% | 5 reflexiones a lo largo del semestre |
+| Ejercicios de programación | 15% | 5 tareas de código más pequeñas |
+| Tareas de programación | 42% | 3 proyectos grandes |
+| Proyecto en grupo | 25% | Proyecto final colaborativo |
+| **TOTAL** | **100%** | |
+
+### 20 a111512c
+### Escala de calificación
+
+### 21 a01ae4be
+#### Estudiantes de licenciatura
+
+### 22 985fbed4
+| Calificación | Puntos | Rango |
+|-------|--------|-------|
+| A+, A | 4.00 | 95-100 |
+| A- | 3.67 | 90-94 |
+| B+ | 3.33 | 87-89 |
+| B | 3.00 | 83-86 |
+| B- | 2.67 | 80-82 |
+| C+ | 2.33 | 77-79 |
+| C | 2.00 | 73-76 |
+| C- | 1.67 | 70-72 |
+| D | 1.00 | 65-69 |
+| F | 0.00 | <65 |
+
+### 23 0ff55507
+#### Estudiantes de posgrado
+
+### 24 d36155f5
+El trabajo de posgrado se califica con más rigor y exige demostrar una profundidad y amplitud de conocimientos de programación acordes con un curso de posgrado.
+
+### 25 10711115
+| Calificación | Puntos | Rango |
+|-------|--------|-------|
+| A+, A | 4.00 | 95-100 |
+| A- | 3.67 | 90-94 |
+| B+ | 3.33 | 87-89 |
+| B | 3.00 | 83-86 |
+| B- | 2.67 | 80-82 |
+| C+ | 2.33 | 77-79 |
+| C | 2.00 | 73-76 |
+| C- | 1.67 | 70-72 |
+| F | 0.00 | <70 |
+
+### 26 0ee56fca
+## Expectativas
+
+### 27 7a08aecf
+### Participación (8%)
+
+### 28 9f2c0e3f
+Para cumplir con las expectativas de participación:
+
+### 29 788cd74b
+- **Mira todas las clases a tiempo**: cada lección se apoya en lo anterior
+- **Haz las lecturas antes de clase**: llega preparado para conversar
+- **Participa en las discusiones**: contribuye de forma significativa en los foros semanales
+- **Haz preguntas**: no esperes a estar perdido
+
+### 30 e9236ee7
+### Trabajos escritos
+
+### 31 1e076996
+- La redacción debe ser adecuada a la tarea y gramaticalmente correcta
+- Si escribir te cuesta, pide ayuda en el Writing Lab
+- Revisa tu trabajo o pídele a alguien de confianza que lo lea
+
+### 32 dae4e252
+## Expectativas distintas para estudiantes de licenciatura y de posgrado
+
+### 33 6c722366
+1. **Examen parcial**
+   - Licenciatura: preguntas tradicionales + 1 pregunta de programación
+   - Posgrado: preguntas tradicionales + 2 preguntas de programación (más a fondo)
+
+### 34 fd3a4588
+2. **Tareas de programación**
+   - Ambos grupos hacen las mismas tareas
+   - Al posgrado se le califica con más rigor
+   - El posgrado debe demostrar técnicas de programación avanzadas
+
+### 35 ce66e992
+3. **Ejercicios de programación**
+   - Ambos grupos hacen ejercicios idénticos
+   - Desarrollan las habilidades básicas necesarias para avanzar
+
+### 36 bde85298
+4. **Participación en clase**
+   - Ambos grupos tienen semanas de discusión y puntos de participación
+
+### 37 63306939
+## Recordatorios importantes
+
+### 38 420fd062
+**Integridad académica**: todo el trabajo debe ser tuyo. Se fomenta la colaboración para aprender, pero lo que entregas debe reflejar tu comprensión y tu esfuerzo individuales.
+
+### 39 6abf907e
+Si alguna vez tienes preguntas o dudas sobre tus calificaciones, **¡pregunta!** Recibo con gusto las preguntas sobre calificaciones como oportunidades para pensar críticamente sobre el trabajo que hacemos.
+
+### 40 ef6b8d0d
+**Siguiente:** aprende sobre [Primeros pasos con Python](getting-started.md)
+
+### 9 b396b137
+Este es un **curso hyflex**, lo que significa:
+
+### 10 14c93605
+- **Clases semanales**: lunes de 5:30 a 8:00 p. m., en Crown 302 (campus principal, Crown Library) **o** en directo por Zoom; todas las sesiones se graban
+- **Componentes en línea**: este libro de texto, animaciones en video, lecturas y ejercicios
+- **Horas de consulta**: lunes de 2:30 a 3:30 p. m., por Zoom
+
+### 19 02c7f2c2
+| Tipo de actividad | Porcentaje | Detalles |
+|----------------|------------|---------|
+| Participación y profesionalismo | 10% | Clase (en el aula o por Zoom), discusión semanal y comunicación profesional |
+| Ejercicios de programación | 20% | 5 ejercicios, 4% cada uno |
+| Tareas de programación 1 y 2 | 30% | 15% cada una |
+| Evaluación parcial | 15% | 90 minutos, en línea y supervisada en Canvas; abarca las semanas 1-6 |
+| Proyecto final de robótica | 25% | Sin compañero o con un compañero |
+| Tarea 3 | Puntos extra | Opcional; los puntos extra dependen de cuánto completes |
+| **TOTAL** | **100%** | |

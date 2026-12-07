@@ -1,0 +1,320 @@
+### 1 f7859400
+# Módulos de Python
+
+### 2 c9b94425
+## ¿Qué son los módulos?
+
+### 3 9f7cf0c6
+Un módulo es simplemente un archivo de Python (`.py`) que contiene funciones, variables y clases. Los módulos te permiten organizar el código y reutilizarlo en distintos proyectos.
+
+### 4 014e8694
+¡Todo este archivo podría ser un módulo!
+
+### 5 bc3282ba
+my_module.py
+
+### 6 91abcaac
+## Importar módulos
+
+### 7 c3e8c6e9
+### Importación básica
+
+### 8 2b0b5a19
+Importa el módulo completo
+
+### 9 1181376d
+Usa module.function()
+
+### 10 a33beb13
+4.0
+
+### 11 29edec2b
+3.141592653589793
+
+### 12 221fcfb9
+### from … import
+
+### 13 3b6c2556
+Importa elementos concretos
+
+### 14 6957ae08
+Úsalos directamente, sin el nombre del módulo
+
+### 17 5642dc7e
+### Importar con un alias
+
+### 18 24b21635
+Dale al módulo un nombre más corto
+
+### 19 fc42a857
+O para importaciones concretas
+
+### 20 fe8c10da
+### Importar todo (¡no se recomienda!)
+
+### 21 499b9530
+Importa todos los elementos
+
+### 22 bc4c45cd
+Puedes usarlo todo sin prefijo
+
+### 25 a3b6a4aa
+PERO: ¡puede causar choques de nombres!
+
+### 26 63a89792
+**Evita `from module import *`**
+No queda claro qué nombres importas, ¡y puede sobrescribir tus variables!
+
+### 27 b8347c3f
+## Módulos populares de la biblioteca estándar
+
+### 28 a5c0ddf6
+### math: funciones matemáticas
+
+### 29 0f386d7e
+Constantes
+
+### 31 9b79a23f
+2.718281828459045
+
+### 32 2b961dea
+Funciones
+
+### 34 db63fca6
+8.0
+
+### 35 e8dc057d
+1.0
+
+### 36 0608b52e
+2.302585092994046
+
+### 37 4bd6e442
+### random: números aleatorios
+
+### 38 f090fa86
+Número de punto flotante aleatorio entre 0 y 1
+
+### 39 eab6bbb8
+Entero aleatorio dentro de un rango
+
+### 40 bac058bd
+de 1 a 10, ambos incluidos
+
+### 41 4dacca01
+Elección aleatoria de una lista
+
+### 42 ab1811b9
+Baraja una lista
+
+### 43 fc788811
+Muestra aleatoria (varias elecciones)
+
+### 44 d0d74ffb
+### datetime: fechas y horas
+
+### 45 0d6b1e78
+Fecha y hora actuales
+
+### 46 1b204d32
+2024-12-21 14:30:45.123456
+
+### 47 2910f1fa
+Solo la fecha actual
+
+### 48 b80cd13a
+2024-12-21
+
+### 49 c48990fc
+Crea una fecha concreta
+
+### 50 c67b9b30
+Aritmética de fechas
+
+### 51 841f8328
+Formato
+
+### 53 1d322d4a
+December 21, 2024
+
+### 54 f5e7661b
+### os: interfaz con el sistema operativo
+
+### 55 e7cb6e4a
+Carpeta actual
+
+### 56 ba13066f
+Lista los archivos de la carpeta
+
+### 57 f997df1a
+Comprueba si un archivo existe
+
+### 58 3616e173
+Une rutas (funciona en cualquier sistema operativo)
+
+### 59 dd88ef02
+Obtén información del archivo
+
+### 60 926435cf
+size = os.path.getsize('myfile.txt')
+
+### 61 bd3cd283
+### sys: parámetros propios del sistema
+
+### 62 63a49d02
+Versión de Python
+
+### 63 5663b863
+Argumentos de la línea de comandos
+
+### 64 91455b9f
+Termina el programa
+
+### 65 0610ad25
+sys.exit()
+
+### 66 b3abdd95
+Ruta de búsqueda de módulos
+
+### 67 084c5381
+## Crear tus propios módulos
+
+### 68 e7d4df6d
+### Paso 1: crea un archivo de módulo
+
+### 69 e2f0804e
+my_utils.py
+
+### 70 2afcd8b1
+Variable a nivel de módulo
+
+### 71 b256e142
+### Paso 2: impórtalo y úsalo
+
+### 72 6179d338
+main.py (en la misma carpeta)
+
+### 73 a1822887
+"Hello, Alice!"
+
+### 74 07ad5abb
+"1.0"
+
+### 75 293152c1
+### if __name__ == "__main__"
+
+### 76 19710066
+Esto permite que cierto código se ejecute solo cuando el archivo se ejecuta directamente:
+
+### 78 38b51bc0
+Esto se ejecuta solo si el archivo se ejecuta directamente
+
+### 79 0d9f02ea
+Al importarlo, solo están disponibles las funciones
+
+### 80 a18ac794
+Cuando ejecutas: python my_module.py
+
+### 81 80140f57
+Salida: Running module directly
+
+### 82 a92911e5
+Hello, Test!
+
+### 83 0c70b35d
+Cuando importas: import my_module
+
+### 84 904894a5
+¡Sin salida! Solo las funciones disponibles.
+
+### 85 a6c57a0a
+## Funciones útiles para los módulos
+
+### 86 08c2f086
+### dir(): lista el contenido de un módulo
+
+### 87 35c57df9
+Mira qué hay en el módulo
+
+### 88 56dc7978
+['__doc__', '__name__', 'acos', 'asin', 'atan', 'ceil',
+
+### 89 5b930601
+'cos', 'e', 'exp', 'floor', 'log', 'pi', 'pow', 'sin',
+
+### 90 f8f06956
+'sqrt', 'tan', ...]
+
+### 91 4e127cd6
+### help(): obtén la documentación
+
+### 92 1981a81e
+Ayuda sobre el módulo
+
+### 93 82e0bf5e
+Ayuda sobre una función concreta
+
+### 94 e55edc98
+## Ruta de búsqueda de módulos
+
+### 95 cdee6edd
+Python busca los módulos en lugares concretos:
+
+### 96 b992908f
+Orden habitual:
+
+### 97 fbe76b87
+1. La carpeta actual
+
+### 98 d3a5d75d
+2. La variable de entorno PYTHONPATH
+
+### 99 634949af
+3. Las carpetas de la biblioteca estándar
+
+### 100 d14b041b
+4. site-packages (módulos de terceros)
+
+### 101 3eb3dfc3
+## Paquetes
+
+### 102 8e44569e
+Los paquetes son carpetas que contienen módulos y un archivo especial `__init__.py`:
+
+### 103 96e3e50f
+Importa desde un paquete
+
+### 104 bc91d59e
+## Ejemplo práctico: un módulo de utilidades
+
+### 105 5031d0ea
+utils.py
+
+### 106 b9920eed
+Mantenlo sencillo
+
+### 107 16ac3c4b
+Prueba las funciones
+
+### 108 f1bdda93
+main.py
+
+### 110 ac11839a
+**Qué hacen aquí las herramientas de IA.** La IA sugiere paquetes para instalar y a veces nombra paquetes que no existen. Hay atacantes que publican paquetes falsos con esos nombres inventados.
+
+### 111 5008ce4e
+**Lo que necesitas saber para revisarlas.** La diferencia entre la biblioteca estándar y los paquetes de terceros, y cómo revisar un paquete en [pypi.org](https://pypi.org) antes de instalarlo con `pip install`.
+
+### 112 586e31d9
+**Pruébalo.** Pregúntale a una IA qué paquete usar para leer archivos de Excel. Busca primero cada sugerencia en pypi.org: ¿existe, quién lo mantiene y cuándo se actualizó por última vez? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 114 2c6c6e4d
+✅ **Módulos**: organizan el código en archivos reutilizables
+✅ **import**: carga módulos en tu programa
+✅ **Biblioteca estándar**: una enorme colección de módulos integrados
+✅ **Crear módulos**: cualquier archivo .py es un módulo
+✅ **`__name__ == "__main__"`**: código para ejecución directa
+✅ **Paquetes**: organizan módulos relacionados
+
+### 115 9c62facb
+**Siguiente:** ¡trabaja con archivos en la semana 9!

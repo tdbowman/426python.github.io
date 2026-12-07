@@ -1,0 +1,174 @@
+### 1 f89487a4
+# Ejercicios de la semana 1: interactivos
+
+### 2 dd7ec42f
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week01/exercises-interactive.ipynb)
+
+### 3 0ca0305e
+Haz estos ejercicios directamente en este cuaderno. Ejecuta las celdas de prueba para
+comprobar tus respuestas.
+
+### 4 80e6c37f
+**Puntos:** 85 con calificación automática + 15 revisados por el profesor (ejercicio 4) = **100**.
+El reto del final vale hasta 10 puntos extra.
+
+### 5 393638d5
+**Cuando termines:**
+1. Asegúrate de que cada celda de prueba muestre ✅ (el ejercicio 4 se revisa a mano)
+2. Ejecuta la celda de puntuación del final
+3. Descarga este cuaderno: `File > Download as > Notebook (.ipynb)`
+4. Cámbiale el nombre a `LastName_FirstName_Exc1.ipynb`
+5. Entrégalo en la tarea de Canvas **Exercise 1 — Variables & Naming**
+
+### 6 2914e7b3
+## Ejercicio 1: crea variables (20 puntos)
+
+### 7 dc137a8c
+Crea las siguientes variables con los valores indicados:
+- `first_name` con tu nombre (cadena)
+- `last_name` con tu apellido (cadena)
+- `age` con tu edad (entero)
+- `gpa` con un promedio de ejemplo (número de punto flotante, p. ej., 3.8)
+
+### 9 da7cdeeb
+CELDA DE PRUEBA: ejecútala para comprobar tu respuesta
+
+### 10 9906d30c
+## Ejercicio 2: nombres de variables (20 puntos)
+
+### 11 be77e8c9
+Corrige los siguientes nombres de variables para que sigan las convenciones de Python:
+- Usa snake_case
+- Que sean descriptivos
+- Sin espacios ni caracteres especiales
+
+### 12 58d3e234
+Crea variables con los nombres corregidos y asígnales los valores dados:
+- `2ndPlace` → debe ser `second_place = "Silver"`
+- `my-email` → debe ser `my_email = "student@example.com"`
+- `MAXSCORE` → debe ser `max_score = 100`
+
+### 14 dfd728f5
+Crea las tres variables con nombres correctos
+
+### 15 da7cdeeb
+CELDA DE PRUEBA: ejecútala para comprobar tu respuesta
+
+### 16 e47bd771
+## Ejercicio 3: sentencias print (25 puntos)
+
+### 17 f3f4dcc1
+Con las variables del ejercicio 1, crea un mensaje con formato:
+- Guarda el mensaje en una variable llamada `intro_message`
+- El mensaje debe decir: "My name is [first_name] [last_name], I am [age] years old, and my GPA is [gpa]."
+- Usa concatenación de cadenas o f-strings
+
+(La prueba comprueba ese texto en inglés, así que escríbelo tal cual.)
+
+### 19 5ad49548
+Imprime tu mensaje para verlo
+
+### 20 da7cdeeb
+CELDA DE PRUEBA: ejecútala para comprobar tu respuesta
+
+### 21 eeae5517
+## Ejercicio 4: comentarios (15 puntos, revisados por tu profesor)
+
+### 22 14b73672
+Agrega comentarios adecuados al siguiente código:
+- Agrega un comentario antes del código que explique qué hace
+- Agrega comentarios en línea para las líneas complicadas
+- Los comentarios deben aportar significado, no solo repetir el código
+
+### 23 de665ff1
+Este no tiene prueba automática. Estos 15 puntos se otorgan cuando tu profesor
+lee tus comentarios, así que la celda de puntuación del final no los incluye.
+
+### 24 a054e479
+TUS COMENTARIOS AQUÍ
+
+### 25 62d62926
+Los comentarios no tienen prueba automática: tu profesor revisa estos 15 puntos a mano.
+
+### 26 eaf51fb0
+Antes de entregar, comprueba que agregaste:
+
+### 27 dfc1f806
+1. Un comentario que explique qué hace el código en general
+
+### 28 f2e2128c
+2. Comentarios que expliquen los cálculos
+
+### 29 704097df
+3. Comentarios con significado (no solo "esto pone radius en 5")
+
+### 30 95ff1148
+## Ejercicio 5: practica con type() (20 puntos)
+
+### 31 f23c09e3
+Crea variables y comprueba sus tipos:
+1. Crea `student_id` con el valor 12345
+2. Crea `price` con el valor 19.99
+3. Crea `is_enrolled` con el valor True
+4. Crea `course_name` con el valor "Python Programming"
+5. Usa type() para comprobar el tipo de cada una
+
+### 33 03ecc785
+Comprueba los tipos (deja este código)
+
+### 34 da7cdeeb
+CELDA DE PRUEBA: ejecútala para comprobar tu respuesta
+
+### 35 d05a9f0c
+## Ejercicio de reto (10 puntos extra)
+
+### 36 7b178e49
+Crea un programa sencillo de "Mad Libs" (historias locas):
+1. Crea variables para: noun (sustantivo), verb (verbo), adjective (adjetivo), place (lugar)
+2. Combínalas en una oración divertida
+3. Guárdala en la variable `mad_lib_story`
+4. Imprime el resultado
+
+### 37 019065f5
+Ejemplo: "The [adjective] [noun] decided to [verb] at the [place]." (Puedes escribir tu historia en español.)
+
+### 39 da7cdeeb
+CELDA DE PRUEBA: ejecútala para comprobar tu respuesta
+
+### 40 9b796b96
+## 📊 Consulta tu puntuación
+
+### 41 7adae477
+Ejecuta esta celda para ver tu puntuación total:
+
+### 42 f28d9f3f
+Ejecuta todas las pruebas y calcula tu puntuación
+
+### 43 83deff5a
+Ejercicios 1, 2, 3 y 5
+
+### 44 10f6c9d6
+Ejercicio 4 (comentarios), revisado por tu profesor
+
+### 45 6385bc6d
+80 % de los puntos con calificación automática
+
+### 46 1971b504
+60 %
+
+### 47 f258bda8
+## Lista de verificación para la entrega
+
+### 48 284c7f95
+Antes de entregar, asegúrate de que:
+- [ ] Todas las celdas de prueba muestren ✅ (el ejercicio 4 no tiene prueba: se revisa a mano)
+- [ ] Agregaste comentarios con significado en el ejercicio 4
+- [ ] Ejecutaste la celda de puntuación
+- [ ] Tu puntuación automática sea de al menos 68/85 (80 %)
+- [ ] El archivo se llame: `LastName_FirstName_Exc1.ipynb`
+
+### 49 8d414442
+**Para descargarlo:** File > Download as > Notebook (.ipynb)
+
+### 50 2234cc1a
+**Entrégalo en:** la tarea de Canvas **Exercise 1 — Variables & Naming**

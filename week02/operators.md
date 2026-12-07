@@ -342,6 +342,15 @@ print(message)
 # Output: Hello, Alice! You are 25 years old and you live in Chicago.
 ```
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI writes calculations quickly, choosing between `/`, `//`, and `%` and converting types for you.
+
+**What you need to know to check them.** Division versus floor division, the remainder, operator precedence, and what happens when you add a string to a number.
+
+**Try it.** Ask an AI for code that splits a $100 fine evenly among 3 patrons. What happens to the leftover cent? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 Key concepts:

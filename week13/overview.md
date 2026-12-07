@@ -91,8 +91,8 @@ By the end of this week, you will be able to:
 This week focuses on building the foundation for your final capstone project
 ```
 
-- **No formal assignment** - Focus on learning robotics concepts
-- **Prepare for Week 14** - Start planning your capstone robot
+- **Robotics Capstone** - Assigned this week: finalise your project choice and design plan (due Friday of Week 15)
+- **Assignment 3** *(optional bonus)* - Due this week (from Week 12)
 - **Experiment** - Try different robot behaviors
 - **Weekly Discussion** - Share robot ideas
 
@@ -124,3 +124,8 @@ This is the core loop:
 ---
 
 Let's start with [Robotics Fundamentals](robotics-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI writes robot control loops. Safe stopping and handling missing sensor data are how you check code that moves things in the real world. This week's chapters end with an **AI check**.
+

@@ -1,0 +1,93 @@
+### 1 03ad6987
+# Recorrido guiado de la semana 3: limpiar una lista de nombres desordenada
+
+### 2 48f32ede
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week03/walkthrough.ipynb)
+
+### 3 742390e4
+**Tema:** métodos de cadenas, rebanado, f-strings, entrada del usuario
+
+### 4 7865287c
+Los datos llegan sucios. Los nombres vienen con espacios sueltos, mayúsculas inconsistentes y el apellido en el lugar equivocado. Este recorrido convierte una cadena fea en un registro limpio y con formato: la tarea más común en el trabajo real con datos.
+
+### 6 54756ee7
+## Paso 1: el desorden del que partimos
+
+### 7 45825faf
+Una línea, mal escrita por alguien con prisa.
+
+### 8 80b11d2f
+repr() muestra las comillas y los espacios; muy útil para depurar
+
+### 9 4e345b8e
+## Paso 2: strip() quita los espacios de los extremos
+
+### 10 fc5d97df
+Solo los de los extremos. Los espacios del medio se quedan.
+
+### 11 3780f587
+## Paso 3: split() divide una cadena en una lista
+
+### 12 b07bc6f8
+Dale un separador y te devuelve los pedazos.
+
+### 13 3fe8d61c
+## Paso 4: corrige las mayúsculas
+
+### 14 030ed081
+`.title()` pone en mayúscula la inicial de cada palabra. `.upper()` y `.lower()` hacen lo que su nombre dice.
+Ninguno cambia la cadena original: te devuelven una cadena *nueva*.
+
+### 15 784e9d07
+## Paso 5: el rebanado saca un pedazo según su posición
+
+### 16 a52d61cc
+`text[start:stop]`: `start` se incluye y `stop` no. Se empieza a contar en 0.
+
+### 17 fc2099ba
+el primer carácter
+
+### 18 36f44e88
+los tres primeros
+
+### 19 b8c6ed6d
+los cinco últimos
+
+### 20 c3a5c6e6
+## Paso 6: valida antes de confiar
+
+### 21 a5ff68d7
+`.isdigit()`, `.isalpha()` y la palabra clave `in` te permiten revisar un valor antes
+de usarlo. Nunca supongas que la entrada viene bien formada.
+
+### 22 34f061ca
+## Paso 7: pídele datos a una persona
+
+### 23 d5a57f8f
+`input()` se detiene y espera a que alguien escriba. *Siempre* devuelve una cadena, aunque
+la persona escriba un número: convertirla te toca a ti.
+
+### 24 501965ab
+La celda de abajo usa un valor fijo para que el cuaderno se ejecute de principio a fin. Cambia
+a la línea real con `input()` cuando quieras probarlo de forma interactiva.
+
+### 25 78842e7d
+entry = input("Patron name (surname, given): ")
+
+### 28 cde42d20
+Ahora cada paso es una función pequeña con nombre. Es un adelanto de la semana 4.
+
+### 29 94ab7695
+Semana 3: limpia el registro de un usuario
+
+### 32 5fec86fd
+**1.** Agrega una entrada sin coma. ¿Qué se rompe, y dónde? Corrige `clean_name` para que la maneje sin fallar.
+
+### 33 2eba25d5
+**2.** Escribe una función `sort_key(raw)` que devuelva solo el apellido en minúsculas y úsala con `sorted(messy_entries, key=...)`.
+
+### 34 2a44db4e
+**3.** Cambia `initials` para que maneje un segundo nombre: 'Ana Maria Reyes' debería dar 'A.M.R.'
+
+### 35 9d4cd022
+**4.** Quita el comentario de la línea real con `input()` del paso 7 y ejecuta el programa terminado con un nombre que escribas tú.

@@ -1,0 +1,96 @@
+### 1 02379f8f
+# Recorrido guiado de la semana 14: un robot que encuentra su camino
+
+### 2 5d67bb3d
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week14/walkthrough.ipynb)
+
+### 3 845219d1
+**Tema:** comportamiento autónomo, toma de decisiones, registro, estructura del proyecto
+
+### 4 f375ca7d
+El robot de la semana pasada giraba cuando chocaba con algo. Eso es un reflejo, no inteligencia. Esta semana recibe una meta, una estrategia para alcanzarla, un registro de por qué hizo lo que hizo y un resumen al final: la forma que debe tener la entrega de tu proyecto final.
+
+### 6 62276482
+## Paso 1: parte del mundo de la semana pasada
+
+### 7 767de1ed
+El mismo GridWorld, la misma idea. Construiremos encima el robot más listo.
+
+### 8 56a5870f
+## Paso 2: el reflejo no basta
+
+### 9 2df90d73
+Un robot que solo gira cuando está bloqueado puede dar vueltas para siempre. Míralo fallar: saber
+*por qué* falla una estrategia ingenua es el objetivo de este paso.
+
+### 10 d063cafd
+## Paso 3: dale una preferencia, avanzar hacia la meta
+
+### 11 1a858f84
+Puntúa cada opción según cuánto nos acerca. Esta es la semilla de todo
+algoritmo de búsqueda de rutas.
+
+### 12 fabeff50
+## Paso 4: elige el mejor movimiento permitido
+
+### 13 94fa5811
+Filtra lo que es posible y luego elige la opción con mejor puntuación. En caso de empate, prefiere mantener
+la orientación actual para que no titubee.
+
+### 14 e9017ea3
+## Paso 5: recuerda por dónde has pasado
+
+### 15 55266819
+Un robot codicioso se mete en callejones sin salida y oscila. Un conjunto `visited` deshace el
+empate y detiene el bucle.
+
+### 16 6ab68185
+## Paso 6: registra el razonamiento, no solo los movimientos
+
+### 17 5ca28ac3
+"Avanzó al este" te dice lo que pasó. "Avanzó al este: a 9 casillas de la meta, 2 "
+"opciones consideradas" te dice *por qué*. Tu ensayo de reflexión te lo agradecerá.
+
+### 20 86094bcc
+Un recorrido autónomo completo: percibir, pensar con una estrategia, actuar, registrar e informar.
+Es más o menos el alcance de un buen proyecto final; el tuyo debería agregar encima el tema de tu propio
+proyecto.
+
+### 21 bfbad5fb
+Semana 14: un robot autónomo con una meta
+
+### 22 b52b6445
+--- percibir -------------------------------------------------
+
+### 23 355422c5
+prefiere terreno nuevo
+
+### 24 3dd0f223
+luego, lo más cercano
+
+### 25 18c3ee0d
+luego, evita girar
+
+### 26 b175b4ff
+--- pensar + actuar ---------------------------------------
+
+### 27 b832b2e8
+--- informar -----------------------------------------------
+
+### 30 ce1587ff
+**1.** Mueve la meta a una esquina detrás de una pared. ¿Sigue llegando? Si no, ¿qué necesitaría recordar?
+
+### 31 8b7fdd1a
+**2.** Baja `battery` a 15 y vuelve a ejecutar. ¿El resumen informa del fallo con honestidad?
+
+### 32 81a9e36a
+**3.** Agrega un `sensor_range` para que el robot solo vea una casilla por delante: un problema mucho más difícil y más realista.
+
+### 33 69760002
+**4.** Cambia la puntuación de `options()` para que prefiera girar lo menos posible por encima de todo. Mira cómo cambia la forma de la ruta.
+
+### 34 cc43e7aa
+**5.** Este es el esqueleto de tu proyecto final. Cambia el nombre de `Navigator` para que coincida con el proyecto que elegiste y dale un comportamiento propio de ese tema.
+
+### 38 20851433
+Pruébalo tú 4

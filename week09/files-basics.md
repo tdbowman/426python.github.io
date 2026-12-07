@@ -2,6 +2,36 @@
 
 ## Opening and Reading Files
 
+```{tip}
+**Run the examples yourself.** The examples on this page read a few small files. Run this once (in a notebook, in Colab, or in a `.py` file) to create them in your current folder, then every example below works as written.
+```
+
+```python
+# Create the sample files used on this page
+import csv
+
+with open("data.txt", "w") as f:
+    f.write("First line of data\nSecond line of data\nThird line of data\n")
+
+with open("story.txt", "w") as f:
+    f.write("Once upon a time, a student opened a file.\nThe file was read, and the student was happy.\n")
+
+with open("document.txt", "w") as f:
+    f.write("Python makes working with files simple and readable.\n")
+
+with open("server.log", "w") as f:
+    f.write("INFO Server started\nERROR Disk almost full\nINFO User logged in\nERROR Connection lost\n")
+
+with open("students.csv", "w", newline="") as f:
+    csv.writer(f).writerows([["Name", "Age"], ["Alice", 20], ["Bob", 21], ["Chen", 19]])
+
+with open("grades.csv", "w", newline="") as f:
+    csv.writer(f).writerows([["Name", "Score"], ["Alice", 92], ["Bob", 85], ["Chen", 78]])
+
+print("Sample files created: data.txt, story.txt, document.txt, server.log, students.csv, grades.csv")
+```
+
+
 ### The Basic Way (Not Recommended)
 
 ```python
@@ -230,6 +260,15 @@ with open("report.txt", "w") as file:
     for name, score in grades.items():
         file.write(f"{name}: {score}\n")
     file.write(f"\nAverage: {average:.1f}\n")
+```
+
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI writes file-handling code that runs, often with mode `"w"` where `"a"` was needed, and without thinking about text encoding.
+
+**What you need to know to check them.** File modes (`"r"`, `"w"`, `"a"`), paths, `with`, and `encoding="utf-8"` for names with accents.
+
+**Try it.** Ask an AI for code that logs each checkout to a file. Run it twice. Is the first checkout still in the file? (Not for graded work; see the course's AI Use Policy.)
 ```
 
 ## Summary

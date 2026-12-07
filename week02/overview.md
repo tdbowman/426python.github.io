@@ -89,7 +89,7 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Exercise 2** - Variable data types and operations (assigned this week)
+- **Exercise 2** - Data Types and Operators (assigned this week)
 - **Intro Video** - Due this week (from Week 1)
 - **Exercise 1** - Due this week (from Week 1)
 - **Weekly Discussion** - Participate in the discussion forum
@@ -146,6 +146,10 @@ Week 1 introduced you to variables and basic naming. This week you'll learn:
 - Trying to concatenate strings with numbers directly
 - Case sensitivity: `myVar` ≠ `myvar` ≠ `MyVar`
 ```
+
+## 🤖 Foundations First: AI and This Week
+
+AI rarely makes syntax errors, but it makes logic errors. Reading error messages and understanding types and operators is how you catch them. This week's chapters end with an **AI check**.
 
 ## What's Next?
 

@@ -1,0 +1,141 @@
+
+
+### 1 9e36fa77
+# Planificación de rutas: búsqueda en anchura y A*
+
+### 2 d3180c96
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week14/path-planning.ipynb)
+
+### 3 833f7a4b
+**Tema:** planificar una ruta completa antes de moverse, colas, búsqueda en anchura, colas de prioridad, búsqueda A* y costos con peso
+
+### 4 6008fe36
+El robot del recorrido guiado decide paso a paso: mira a sus vecinos y elige el más cercano a la meta. Eso se llama una estrategia **voraz** (*greedy*), y puede meterse en callejones sin salida. Un robot más listo **planifica** primero la ruta completa y después la sigue. Este capítulo enseña los dos algoritmos de planificación que menciona el proyecto final:
+
+### 5 4a787447
+- La **búsqueda en anchura (BFS, por sus siglas en inglés)** siempre encuentra una de las rutas más cortas, porque explora hacia afuera por igual en todas las direcciones.
+- **A\*** ("A estrella") encuentra la misma ruta más corta explorando muchas menos casillas, porque apunta hacia la meta.
+
+### 6 df626356
+Los dos usan solo Python que ya conoces: listas, tuplas, conjuntos, diccionarios, bucles y funciones. Estudiantes de posgrado: el proyecto final de LIS 826 pide A\*, Dijkstra o algo similar; este capítulo te da los tres.
+
+### 7 a61d48af
+## Paso 1: el mundo
+
+### 8 4631ff09
+La misma cuadrícula del recorrido guiado: `0` es suelo libre y `1` es una pared. Las posiciones son tuplas `(fila, columna)`. `neighbours()` devuelve las casillas libres a un paso; todos los algoritmos de abajo se construyen sobre ella.
+
+### 9 b341cd56
+norte, este, sur, oeste
+
+### 10 dba18d08
+## Paso 2: búsqueda en anchura
+
+### 11 c4917957
+BFS mantiene una **frontera**: las casillas que ha encontrado pero cuyo alrededor todavía no ha mirado. Siempre expande la casilla que encontró *primero*, así que explora todo lo que está a 1 paso, luego todo lo que está a 2 pasos, y así sucesivamente, como una onda en el agua. La primera vez que la onda llega a la meta, ha encontrado una de las rutas más cortas.
+
+### 12 d252689d
+Dos piezas para llevar la cuenta:
+
+### 13 fab1b73e
+- `deque`, del módulo `collections`, es una lista de la que se sacan elementos del **principio** (`popleft()`) muy rápido, que es justo lo que necesita "lo más antiguo primero". Esto se llama una **cola**.
+- `came_from` es un diccionario que guarda, para cada casilla, la casilla desde la que llegamos a ella. También sirve como registro de "ya visto", y al final lo seguimos hacia atrás desde la meta para reconstruir la ruta.
+
+### 14 757f5575
+Lee el bucle `while` línea por línea: toma la casilla más antigua, para si es la meta y, si no, agrega cada vecino no visto al final de la cola y anota de dónde vino. Ese es todo el algoritmo.
+
+### 15 27ad40fc
+Si no se puede llegar a la meta, la frontera acaba vaciándose y `bfs` devuelve `None`. Un robot debe comprobarlo en lugar de fallar:
+
+### 16 bcf07835
+tapia la meta por arriba
+
+### 17 2e6b6f82
+... y por la izquierda
+
+### 18 bd631ca4
+## Paso 3: A\*, que apunta a la meta
+
+### 19 23e1e8c5
+BFS garantiza encontrar una ruta más corta, pero gasta esfuerzo explorando casillas que se *alejan* de la meta. A\* lo soluciona. Para cada casilla suma dos números:
+
+### 20 2e8dc6d5
+- **g**: los pasos ya dados desde el inicio (se conocen con exactitud)
+- **h**: una estimación de los pasos que faltan. En una cuadrícula sin diagonales, la **distancia de Manhattan** del recorrido guiado es una buena estimación, porque nunca se pasa (*nunca sobreestima*).
+
+### 21 d0600858
+A\* siempre expande la casilla con la **f = g + h** más pequeña, la más prometedora. Para encontrar la más pequeña rápidamente usa una **cola de prioridad** del módulo `heapq`: `heappush` agrega un elemento y `heappop` siempre saca el más pequeño. Los elementos son tuplas, y las tuplas se comparan por su primer elemento, así que ponemos `f` primero. Cuando dos casillas empatan en `f`, el segundo elemento, `h`, desempata a favor de la que está más cerca de la meta. El conjunto `closed` guarda las casillas ya expandidas, para saltarse una copia desactualizada que haya quedado en la cola.
+
+### 22 ee515cec
+(f, h, casilla)
+
+### 23 0e6674af
+una copia desactualizada; esta casilla ya se expandió
+
+### 24 b1b1ebc6
+## Paso 4: compáralos
+
+### 25 9f2f24e3
+La misma longitud de ruta, menos trabajo. La diferencia crece con el tamaño del mundo, así que probemos una sala abierta de 20 × 20 con una pared larga:
+
+### 26 fd48fc04
+una pared larga que cruza la sala
+
+### 27 ec2d8d97
+| | BFS | A\* |
+|---|---|---|
+| ¿Encuentra una ruta más corta? | Sí | Sí, si la estimación `h` nunca sobreestima |
+| ¿Usa la ubicación de la meta? | No | Sí |
+| Frontera | Cola (lo más antiguo primero) | Cola de prioridad (la f más pequeña primero) |
+| Mejor para | Mundos pequeños, "¿a qué distancia está todo?" | Llegar a una meta de forma eficiente |
+
+### 28 b848e8d2
+## Paso 5: cuando los pasos cuestan distinto (Dijkstra)
+
+### 29 6ef20552
+Hasta ahora cada paso cuesta 1. A los robots reales les importa algo más que la distancia: una alfombra gasta la batería más rápido, una rampa es lenta, un pasillo concurrido es arriesgado. Dale a cada casilla un **costo** y la ruta más corta puede dejar de ser la más barata.
+
+### 30 7cbb14d9
+El **algoritmo de Dijkstra** es A\* con `h = 0`: expande la casilla más barata hasta el momento, sin ninguna estimación sobre la meta. A\* con la distancia de Manhattan también sirve, siempre que cada paso cueste al menos 1. El único cambio real respecto de `a_star` es la línea que suma el costo: `best_g[current] + cost.get(nxt, 1)` en lugar de `best_g[current] + 1`:
+
+### 31 a509d2e8
+La misma cuadrícula, pero dos casillas de la fila de arriba son alfombra lenta (libres, pero entrar cuesta 5).
+
+### 32 53386d0f
+Los dos encuentran la ruta más barata, y A\* vuelve a explorar menos. Compárala con el mapa del paso 3: la ruta por la fila de arriba ahora cuesta 20, así que los dos planificadores cambian a una ruta por el centro de la cuadrícula que evita la alfombra. Aquí esa ruta resulta igual de corta; agranda la alfombra (Pruébalo tú, 3) y la ruta más barata tendrá más pasos.
+
+### 33 cb7ea143
+## Paso 6: conecta un planificador a tu robot
+
+### 34 140237f1
+Planificar y moverse son trabajos distintos. Planifica una vez, sigue la ruta un paso por ciclo y **vuelve a planificar** si algo cambia (se cierra una puerta, baja la batería, aparece un obstáculo nuevo). Registrar *por qué* el robot volvió a planificar es justo el tipo de registro de razonamiento que pide la reflexión del proyecto final.
+
+### 35 0a15b09a
+el mundo cambió mientras avanzábamos
+
+### 36 c9b4ae49
+alguien cierra una puerta en la ruta planificada
+
+### 38 723e7847
+**Qué hacen aquí las herramientas de IA.** Si le pides "A\* en Python", la IA produce en segundos una función que parece correcta, a menudo copiada de una versión de libro pensada para otro tipo de mapa.
+
+### 39 5aee850a
+**Qué necesitas saber para comprobarlas.** Qué guarda la frontera y en qué orden, si la estimación `h` puede sobreestimar (y entonces la ruta quizá no sea la más corta), y qué pasa cuando no hay ruta.
+
+### 40 dfceed96
+**Pruébalo.** Pídele a una IA A\* en una cuadrícula y ejecútalo con `BOXED_IN` del paso 2. ¿Devuelve algo sensato, se queda en un bucle infinito o falla? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 42 927f10bc
+**1.** Agrega movimientos en diagonal a `MOVES`. ¿Sigue siendo la distancia de Manhattan una estimación segura? (Pista: ¿puede un paso en diagonal reducirla en 2?) Prueba `max(abs(dr), abs(dc))` en su lugar.
+
+### 43 206ee2a7
+**2.** Haz que `bfs` y `a_star` devuelvan también el conjunto de casillas exploradas y pásalo a `show(..., explored=...)` para *ver* lo distinto que buscan.
+
+### 44 ca049412
+**3.** Agrega también alfombra en `(2, 3)` y `(3, 4)`. ¿Cuántos pasos tiene ahora la ruta más barata y cuánto cuesta?
+
+### 45 8a4dce87
+**4.** En `PlanningRobot`, agrega una batería que baje `COST.get(square, 1)` en cada paso. Vuelve a planificar hacia una estación de carga cuando quede poca batería.
+
+### 46 6a0e401c
+**5.** Cambia el `Navigator` voraz del recorrido guiado por `PlanningRobot` en tu proyecto final y escribe dos frases en tu reflexión sobre lo que cambió.

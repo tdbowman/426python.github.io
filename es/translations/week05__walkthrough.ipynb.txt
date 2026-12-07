@@ -1,0 +1,87 @@
+### 1 1287290b
+# Recorrido guiado de la semana 5: un informe del registro de lectura
+
+### 2 ddf6d4eb
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week05/walkthrough.ipynb)
+
+### 3 0403ccee
+**Tema:** bucles for, range, enumerate, while, break/continue, acumuladores
+
+### 4 28574dab
+Tienes un semestre de sesiones de lectura. Las vamos a recorrer, sumar, encontrar el mejor día y detenernos antes de tiempo cuando se alcance una meta: todos los patrones de bucles que vas a necesitar, en un solo conjunto de datos pequeño.
+
+### 6 69f2f92c
+## Paso 1: for recorre una colección
+
+### 7 f33a331e
+Sin contador que manejar, sin errores de uno de más o de menos. Python te entrega cada elemento por turno.
+
+### 8 9bb2ece7
+## Paso 2: un acumulador va reuniendo un resultado
+
+### 9 b0e651b0
+Empieza con un total vacío *fuera* del bucle y súmale *dentro*. Este patrón
+aparece en todas partes.
+
+### 10 c0523be5
+o: total += pages
+
+### 11 58a80ded
+## Paso 3: range() cuando necesitas números, no elementos
+
+### 12 de4854f8
+`range(7)` da 0,1,2,3,4,5,6. `range(1, 8)` da 1..7. El valor de parada
+nunca se incluye.
+
+### 13 3ee069b2
+inicio, fin, paso
+
+### 14 a27c143f
+## Paso 4: enumerate() cuando necesitas ambas cosas
+
+### 15 19850812
+Recurrir a `range(len(...))` para obtener un índice es mala señal. `enumerate` te da
+la posición y el elemento juntos.
+
+### 16 d6982f23
+## Paso 5: lleva la cuenta del mejor sobre la marcha
+
+### 17 b4d8b435
+Guarda un campeón provisional y reemplázalo cada vez que encuentres uno mejor.
+
+### 18 31703b91
+## Paso 6: break detiene antes de tiempo, continue se salta uno
+
+### 19 cf5f56af
+`break` sale del bucle por completo. `continue` salta al siguiente elemento.
+
+### 20 fbe3b5cb
+sáltate los días de descanso, no los cuentes
+
+### 21 3e7c70d0
+se ejecuta solo si el bucle no se interrumpió
+
+### 22 25578858
+## Paso 7: while repite hasta que cambia una condición
+
+### 23 1c260582
+Usa `while` cuando no sabes cuántas veces, solo cuándo parar. Asegúrate siempre
+de que algo dentro del bucle te acerque a la parada.
+
+### 26 6de6a939
+Una sola pasada por los datos responde cuatro preguntas a la vez.
+
+### 27 f2ee6900
+Semana 5: informe del registro de lectura
+
+### 30 439e6ef0
+**1.** Cambia `goal` a 1000 y vuelve a ejecutar. ¿El informe sigue teniendo sentido cuando la meta nunca se alcanza?
+
+### 31 75fc69a3
+**2.** Agrega un contador de la racha más larga: el mayor número de días seguidos con pages > 0.
+
+### 32 ee16cdb8
+**3.** Reescribe la gráfica de barras para que cada `#` represente 10 páginas en lugar de 5.
+
+### 33 572ed85b
+**4.** Usa un bucle `while` para calcular cuántos días más, al ritmo promedio, harían falta para llegar a 500 páginas.

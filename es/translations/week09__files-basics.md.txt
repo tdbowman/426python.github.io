@@ -1,0 +1,159 @@
+### 1 c45e603b
+# Trabajar con archivos en Python
+
+### 2 e2ecad50
+## Abrir y leer archivos
+
+### 3 376262f9
+**Ejecuta tú mismo los ejemplos.** Los ejemplos de esta página leen algunos archivos pequeños. Ejecuta esto una vez (en un cuaderno, en Colab o en un archivo `.py`) para crearlos en tu carpeta actual; así cada ejemplo de abajo funciona tal como está escrito.
+
+### 4 a5ebd0db
+Crea los archivos de ejemplo que usa esta página
+
+### 5 29d1ef27
+### La forma básica (no se recomienda)
+
+### 6 f11b8781
+Abre el archivo
+
+### 7 ac825de5
+Lee el contenido
+
+### 8 91428853
+¡HAY que cerrar el archivo!
+
+### 9 da0a1452
+### La mejor forma: la sentencia with
+
+### 10 375d7bcb
+El archivo se cierra solo al terminar
+
+### 11 f1349c9c
+¡Aquí el archivo ya está cerrado!
+
+### 12 d93c5045
+**¡Usa siempre `with open()` para trabajar con archivos!**
+Cierra los archivos automáticamente aunque ocurran errores.
+
+### 13 16acbf78
+## Modos de archivo
+
+### 14 88a48d31
+| Modo | Significado | ¿Lo crea si no existe? |
+|------|---------|---------------------|
+| `'r'` | Leer (predeterminado) | No: error si no existe |
+| `'w'` | Escribir (¡sobrescribe!) | Sí |
+| `'a'` | Agregar al final | Sí |
+| `'r+'` | Leer y escribir | No |
+| `'w+'` | Escribir y leer | Sí |
+| `'b'` | Modo binario | Se combina con otros: 'rb', 'wb' |
+
+### 15 ff33ed07
+## Leer archivos
+
+### 16 7483d481
+### read(): el archivo completo como cadena
+
+### 17 3442496b
+str
+
+### 18 2f9f4903
+### readline(): una línea a la vez
+
+### 19 ce405c63
+Primera línea
+
+### 20 b456a020
+Segunda línea
+
+### 21 cee1471f
+### readlines(): todas las líneas como lista
+
+### 22 38b62be4
+list
+
+### 23 1f38ad25
+Quita el \n
+
+### 24 f92cbe5f
+### La mejor forma: recorrerlo directamente
+
+### 25 86cea514
+## Escribir archivos
+
+### 26 5577dae1
+### Escribir en un archivo
+
+### 27 8ee76d64
+Escribe (¡sobrescribe el archivo!)
+
+### 28 b991fbdc
+### Agregar al final de un archivo
+
+### 29 02c9974e
+Agrega (añade al final)
+
+### 30 b46d0564
+### Escribir varias líneas
+
+### 31 a252d241
+## Archivos CSV
+
+### 32 0c537b69
+### Leer un CSV
+
+### 33 c310a575
+Sáltate el encabezado
+
+### 34 f1eb7093
+Procesa las filas
+
+### 35 e7ad335c
+row es una lista
+
+### 36 d9768464
+### Escribir un CSV
+
+### 37 1a01f247
+### CSV con diccionarios
+
+### 38 cffa2af0
+Lectura
+
+### 39 2dabb833
+Escritura
+
+### 40 1f825b6b
+## Manejo de errores
+
+### 42 c111ef60
+### Ejemplo 1: contador de palabras
+
+### 43 be88d779
+### Ejemplo 2: analizador de registros
+
+### 44 c633ecec
+### Ejemplo 3: informe de calificaciones
+
+### 45 c7b4c1f5
+Lee las calificaciones
+
+### 48 15b405bf
+Escribe el informe
+
+### 50 46bfb460
+**Qué hacen aquí las herramientas de IA.** La IA escribe código para manejar archivos que funciona, a menudo con el modo `"w"` donde hacía falta `"a"`, y sin pensar en la codificación del texto.
+
+### 51 653dfe40
+**Lo que necesitas saber para revisarlas.** Los modos de archivo (`"r"`, `"w"`, `"a"`), las rutas, `with` y `encoding="utf-8"` para los nombres con acentos.
+
+### 52 fefe83b0
+**Pruébalo.** Pídele a una IA código que registre cada préstamo en un archivo. Ejecútalo dos veces. ¿El primer préstamo sigue en el archivo? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 54 158a0ff1
+✅ **with open()**: úsalo siempre para que el archivo se cierre solo
+✅ **Modos**: 'r' leer, 'w' escribir (sobrescribe), 'a' agregar al final
+✅ **Lectura**: read(), readline(), readlines(), o recórrelo con un bucle
+✅ **Escritura**: write(), writelines()
+✅ **Módulo csv**: maneja archivos CSV con facilidad
+✅ **Manejo de errores**: usa try/except en las operaciones con archivos

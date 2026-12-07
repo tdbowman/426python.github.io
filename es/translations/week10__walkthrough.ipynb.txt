@@ -1,0 +1,87 @@
+### 1 a24bff54
+# Recorrido guiado de la semana 10: obtener datos en vivo
+
+### 2 248ccb32
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week10/walkthrough.ipynb)
+
+### 3 4656bf4f
+**Tema:** peticiones HTTP, trabajar con API, analizar JSON, manejo de errores
+
+### 4 e0010aff
+Hasta ahora, cada byte de datos lo escribías tú. Esta semana vienen de otra parte. Vamos a llamar a una API real, a leer el JSON que devuelve y, sobre todo, a escribir el código para que siga funcionando cuando la red no funcione.
+
+### 6 e5c602c4
+## Paso 1: una petición en tres líneas
+
+### 7 8ac24656
+`requests.get()` obtiene, `.status_code` informa cómo salió y `.json()` convierte
+el cuerpo en objetos de Python.
+
+### 8 f521617a
+Todo aquí usa **JSONPlaceholder**, una API gratuita de práctica sin clave ni
+registro.
+
+### 9 6b9701ef
+## Paso 2: datos de ejemplo, para que el cuaderno siempre funcione
+
+### 10 867fc0de
+Un hábito que vale la pena formar: guarda una pequeña copia local de lo que devuelve la API. Tu
+cuaderno seguirá funcionando en un tren, y podrás desarrollar sin bombardear el servidor
+de otra persona.
+
+### 11 5ac7e7a9
+## Paso 3: el JSON son diccionarios y listas
+
+### 12 5a474cdd
+Nada nuevo que aprender. Un objeto JSON es un `dict`, un arreglo JSON es una `list`, y
+todo lo de las semanas 6 y 7 se aplica.
+
+### 13 43a1bc90
+## Paso 4: mira antes de adivinar
+
+### 14 784f522e
+Cuando no conoces la forma de una respuesta, imprímela con indentación. Es la
+forma más rápida de entender una API desconocida.
+
+### 15 29247ff8
+## Paso 5: parámetros de consulta
+
+### 16 e41fe52d
+Deja que `requests` construya la URL a partir de un diccionario. Nunca pegues las cadenas
+de consulta a mano: la codificación te dará problemas.
+
+### 17 4040a50d
+## Paso 6: contar, exactamente como en la semana 7
+
+### 18 1247ddd8
+Los datos vinieron de internet. El análisis es el mismo patrón de diccionario que
+ya conoces.
+
+### 19 c785df63
+## Paso 7: sé un buen ciudadano
+
+### 20 7573f0c9
+Haz pausas entre llamadas dentro de un bucle, y guarda lo que obtienes para que volver a
+ejecutar tu análisis no vuelva a llamar al servidor.
+
+### 21 7d24a7e8
+en un bucle real: pausa entre peticiones
+
+### 24 290bcf13
+Obtén con un respaldo, resume, guarda. Ejecútalo con el wifi apagado: sigue
+funcionando, y te dice por qué.
+
+### 25 1f570688
+Semana 10: obtener, resumir, guardar
+
+### 28 aabb81c7
+**1.** Apaga el wifi y vuelve a ejecutar la celda terminada. Debe avisar que usa el respaldo y seguir adelante.
+
+### 29 c2de13e4
+**2.** Obtén `/users` en su lugar e imprime el nombre y la ciudad de cada usuario; recuerda que la ciudad está anidada dentro de `address`.
+
+### 30 d60682ee
+**3.** Agrega una llamada `get_json('/posts/999999')`. ¿Qué rama except la atrapa?
+
+### 31 3f368c25
+**4.** Escribe `comments_on(post_id)` usando `params={'postId': post_id}`.

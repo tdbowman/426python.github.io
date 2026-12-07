@@ -275,6 +275,15 @@ if age >= 18:
 ```
 </details>
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI almost always writes code with correct syntax, and it can explain any error message you paste into it.
+
+**What you need to know to check them.** How to read an error message yourself: the line number, the error type, and what indentation, colons, and quotes mean to Python.
+
+**Try it.** Pick one of the error examples on this page. Read the error message and fix it yourself first, then ask an AI to explain it. Did it find the same cause? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 Key syntax rules to remember:

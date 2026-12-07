@@ -1,0 +1,621 @@
+### 1 432743ee
+# Semana 14: Proyecto final de robótica
+
+### 3 1ea0c737
+¡Te damos la bienvenida a la semana 14, la culminación de tu recorrido con Python! Esta semana terminarás y presentarás el proyecto final del robot virtual, que demuestra todo lo que has aprendido.
+
+### 4 b47ae8ed
+## Mira: el proyecto final, juntarlo todo
+
+### 5 116f173a
+**Animación de la semana 14 (0:55).** Un pequeño programa de robot que usa cada bloque del curso. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
+
+### 7 47f39a88
+**Bloque 3: objetos**
+
+### 8 72bab722
+- Línea 1: un objeto Robot (semana 12) en el mundo de cuadrícula de la semana 13, con su propia fila, columna y orientación.
+
+### 9 fab0057d
+**Bloque 2: datos**
+
+### 10 84ab267d
+- Una lista (semana 6) registra por qué el robot hizo cada cosa. Cada entrada es una f-string (semana 3) con el número de paso.
+
+### 11 0c80919e
+**Bloques 1–2: lógica**
+
+### 12 48c8bf23
+- Un bucle for (semana 5) con decisiones if/else (semana 2): el ciclo de percibir, decidir y actuar de la semana 13.
+
+### 14 bbe2471c
+- Paso 0: despejado, así que avanza y anota el motivo.
+- Paso 1: despejado otra vez.
+- Paso 2: hay una estantería delante. Gira a la derecha y anota que estaba bloqueado.
+- Paso 3: avanza.
+- Paso 4: avanza hasta la meta. En el paso 5, `at_goal()` es True y el bucle se interrumpe.
+
+### 15 a75cead6
+**Bloque 3: archivos**
+
+### 16 597d1b5c
+- Por último, guarda el registro en un archivo (semana 9). `"\n".join()` pone cada motivo en su propia línea. Ahora cualquiera puede ver qué hizo el robot, y por qué.
+
+### 17 efd50512
+**Idea clave:** tu proyecto final es todas las semanas trabajando juntas. Los objetos guardan el estado del robot, los bucles y los if/else toman sus decisiones, las listas recuerdan el porqué y los archivos guardan un registro que puedes leer después. Un robot que se explica a sí mismo es más fácil de depurar y de confiar.
+
+### 19 b7438e01
+- Completar un proyecto integral de simulación robótica
+- Demostrar dominio de los conceptos del curso
+- Presentar tu trabajo de forma profesional
+- Reflexionar sobre tu recorrido de aprendizaje
+- Planificar tus próximos pasos en la programación
+
+### 20 4cf66b8c
+## Lectura: ¿a quién sirve tu código?
+
+### 21 9454973e
+Antes de terminar tu proyecto final, lee [¿A quién sirve tu código? Python, equidad y justicia](code-and-society.md). Usa el Python que ya conoces (cadenas, listas, diccionarios, sentencias `if` y archivos) para mostrar cómo los programas deciden quién encaja, esconden brechas detrás de los promedios y recuerdan más de lo que necesitan sobre las personas. Luego aplica su lista de comprobación a tu propio robot.
+
+### 22 09db697e
+## Proyecto final: el reto del robot virtual
+
+### 23 9fc8306a
+### Consigna del proyecto
+
+### 24 5adebff0
+> **Diseña e implementa un robot virtual controlado con Python que funcione en un entorno simulado y realice una tarea significativa usando principios de la programación, las estructuras de datos, la integración de sistemas y el comportamiento autónomo.**
+
+### 25 8c88d44e
+## 🤖 Opciones de proyecto
+
+### 26 bb831061
+Elige UNO de los siguientes tipos de proyecto:
+
+### 27 24008ae1
+### Opción 1: robot autónomo de biblioteca 📚 (¡ideal para estudiantes de LIS!)
+**Tarea:** recorrer una biblioteca, localizar libros y esquivar obstáculos
+
+### 28 c8d25d91
+**Funciones:**
+- Recorrer la cuadrícula del piso de la biblioteca
+- Encontrar libros en estanterías virtuales
+- Esquivar obstáculos (mesas, usuarios, paredes)
+- Responder a "consultas de búsqueda"
+- Registrar todas las acciones en un archivo
+- Volver a la base
+
+### 29 8db61dcd
+**Requisitos técnicos:**
+- Navegación en una cuadrícula
+- Un algoritmo de planificación de rutas
+- Detección de colisiones
+- Lectura y escritura de archivos para el registro
+- Función de búsqueda
+
+### 30 9fac8df1
+### Opción 2: navegador de respuesta a emergencias 🚑
+**Tarea:** encontrar las salidas en situaciones de emergencia
+
+### 31 6e26e3fe
+**Funciones:**
+- Recorrer el plano de un edificio
+- Encontrar el camino más corto a las salidas
+- Dar prioridad a las rutas de evacuación
+- Manejar caminos bloqueados
+- Tomar decisiones con restricciones
+- Informar continuamente de su estado
+
+### 32 681081c3
+**Requisitos técnicos:**
+- Un algoritmo de búsqueda de rutas
+- Un sistema de prioridades
+- Volver a planificar sobre la marcha
+- Informes de estado
+
+### 33 2dc68b54
+### Opción 3: robot de exploración guiado por IA 🧭
+**Tarea:** explorar un territorio desconocido y hacer su mapa
+
+### 34 27680345
+**Funciones:**
+- Exploración autónoma
+- Hacer el mapa de un entorno desconocido
+- Usar un algoritmo de decisión para elegir caminos
+- Adaptar su comportamiento según lo que encuentra
+- Aprender de la experiencia
+- Generar una visualización del mapa
+
+### 35 bc37e593
+**Requisitos técnicos:**
+- Una estrategia de exploración
+- Una estructura de datos para el mapa
+- Lógica de toma de decisiones
+- Visualización de datos
+
+### 36 55de5849
+### Opción 4: robot consciente de la ética 🧠
+**Tarea:** tomar decisiones teniendo en cuenta la ética
+
+### 37 c63c42f2
+**Funciones:**
+- Enfrentarse a dilemas éticos
+- Explicar el razonamiento de sus decisiones
+- Mostrar consideraciones de equidad
+- Registrar todas las decisiones y sus motivos
+- Manejar prioridades en conflicto
+- Informar sobre las compensaciones éticas
+
+### 38 6128aa9a
+**Requisitos técnicos:**
+- Un marco de decisión
+- Registro con el razonamiento
+- Un sistema de prioridades
+- Generación de explicaciones
+
+### 39 3d26337e
+## 📋 Requisitos técnicos
+
+### 40 2124b386
+### Pregrado (INF 426)
+
+### 41 fa7dab8f
+**Obligatorio:**
+- ✅ Navegación del robot que funcione (avanzar, girar, percibir)
+- ✅ Diseño con POO (la clase Robot y sus métodos)
+- ✅ Un entorno de cuadrícula
+- ✅ Detección y evasión de obstáculos
+- ✅ Comportamiento de búsqueda de la meta
+- ✅ Documentación del código (comentarios, docstrings)
+
+### 42 260dcf13
+**Opcional (para puntos extra):**
+- Lectura y escritura de archivos para el registro
+- Visualización de datos
+- Un componente de IA o aprendizaje automático
+- Búsqueda de rutas avanzada
+
+### 43 5536aea9
+### Posgrado (LIS 826)
+
+### 44 f7886c4c
+**Obligatorio (todos los requisitos de pregrado, más):**
+- ✅ Algoritmos avanzados (A*, Dijkstra o similares)
+- ✅ Persistencia de datos (guardar y cargar el estado del robot)
+- ✅ Manejo de errores completo
+- ✅ Documentación profesional
+- ✅ Análisis teórico en la reflexión
+
+### 45 412228f7
+**Opcional (para un trabajo excepcional):**
+- Integración de aprendizaje automático
+- Coordinación de varios robots
+- Visualización en tiempo real
+- Interfaz web
+
+### 46 7269e1ea
+## 📦 Entregables
+
+### 47 15e272bc
+### 1. Código en Python
+**Archivo:** `robot_capstone.py` (u organizado como paquete)
+
+### 48 b16d13b6
+**Debe incluir:**
+- Código bien organizado y legible
+- Diseño con POO (clases y métodos)
+- Docstrings completos
+- Comentarios en línea para la lógica compleja
+- Una función de prueba o demostración
+- Instrucciones de uso en el encabezado
+
+### 49 3a62bd9a
+**Lista de comprobación de la calidad del código:**
+- [ ] Sigue la guía de estilo PEP 8
+- [ ] Todas las funciones tienen docstrings
+- [ ] Las variables tienen nombres descriptivos
+- [ ] No hay números mágicos escritos a mano
+- [ ] Incluye manejo de errores
+- [ ] El código se ejecuta sin errores
+
+### 50 5c2bf322
+### 2. Video de demostración (2-3 minutos)
+**Archivo:** `demo_video.mp4` (o un enlace a YouTube/Vimeo)
+
+### 51 42954056
+**Debe mostrar:**
+- El robot en acción
+- Sus funciones principales
+- La resolución de problemas en acción
+- El proceso de toma de decisiones
+- Un breve recorrido por el código
+
+### 52 8273a40e
+**Consejos:**
+- Graba la pantalla mientras se ejecuta tu código
+- Agrega una narración que explique lo que pasa
+- Muestra 2-3 escenarios distintos
+- Que sea conciso y centrado
+
+### 53 71b28680
+### 3. Documentación en un README
+**Archivo:** `README.md`
+
+### 54 b584fbbd
+**Debe incluir:**
+- El título y la descripción del proyecto
+- ¿Qué problema resuelve el robot?
+- Cómo ejecutar el programa
+- Las dependencias necesarias
+- Un ejemplo de uso
+- Las funciones implementadas
+- Las limitaciones conocidas
+- Tu nombre y la fecha
+
+### 55 17761ac1
+**Hay una plantilla en el libro**
+
+### 56 fb41e3d0
+### 4. Ensayo de reflexión (2-3 páginas)
+**Archivo:** `reflection.pdf` o `.docx`
+
+### 57 95e0ecf0
+**Debe tratar:**
+
+### 58 8d1820cc
+**Para estudiantes de pregrado:**
+- ¿Qué aprendiste con este proyecto?
+- ¿Qué fue lo más difícil?
+- ¿Cómo resolviste los problemas?
+- ¿Cómo se relaciona con los conceptos del curso?
+- ¿Qué mejorarías con más tiempo?
+
+### 59 bac93ae6
+**Para estudiantes de posgrado (agrega):**
+- ¿Cómo se relaciona esto con las ciencias de la información?
+- ¿Cuáles son las implicaciones éticas?
+- ¿Cómo se podría aplicar en bibliotecas u otros entornos de información?
+- ¿Qué marcos teóricos se relacionan?
+
+### 60 c8a5142f
+## 🎯 Rúbrica de calificación
+
+### 61 34bc02d0
+| Categoría | Puntos pregrado | Puntos posgrado | Criterios |
+|----------|-----------|-------------|----------|
+| **Funcionalidad** | 30 | 25 | El robot funciona como se pretende |
+| **Diseño con POO** | 20 | 20 | Uso adecuado de clases y métodos |
+| **Conceptos de robótica** | 20 | 15 | Demuestra el ciclo de percibir, pensar y actuar |
+| **Calidad del código** | 10 | 15 | Código limpio y documentado |
+| **Documentación** | 10 | 10 | README y comentarios |
+| **Presentación** | 10 | 10 | Calidad del video de demostración |
+| **Reflexión** | - | 5 | Profundidad teórica (solo posgrado) |
+| **Total** | **100** | **100** | |
+
+### 62 e1dffb88
+**Puntos extra (+10 como máximo):**
+- Funciones excepcionales
+- Un enfoque creativo
+- Algoritmos avanzados
+- Una presentación sobresaliente
+- Un trabajo digno de publicarse
+
+### 63 af05ad6b
+## 📅 Calendario
+
+### 64 739a9d89
+### Las tareas de esta semana:
+
+### 65 2723f88b
+**Lunes y martes:**
+- Termina el diseño del robot
+- Completa la funcionalidad central
+- Haz pruebas a fondo
+
+### 66 10f1c123
+**Miércoles y jueves:**
+- Pule y agrega funciones
+- Crea la documentación
+- Graba el video de demostración
+
+### 67 d87e4b01
+**Viernes:**
+- Pruebas finales
+- Termina la reflexión
+- Entrega todos los archivos
+
+### 68 51a0861a
+**Día de las presentaciones:**
+- Demostración en vivo de 5 minutos
+- Preguntas y respuestas con la clase
+- ¡A celebrar! 🎉
+
+### 70 cd3b2a03
+### Estrategia de desarrollo
+1. **Empieza por lo básico**: primero haz que un robot sencillo se mueva
+2. **Prueba poco a poco**: no lo escribas todo de una vez
+3. **Haz commits a menudo**: usa Git para guardar versiones
+4. **Documenta sobre la marcha**: no lo dejes para el final
+5. **Pide ayuda**: usa las horas de consulta y los foros
+
+### 71 19103c97
+### Errores frecuentes que debes evitar
+❌ Intentar implementarlo todo de una vez
+❌ No probar los casos límite
+❌ Esperar hasta el último día
+❌ Olvidar la documentación
+❌ No manejar los errores
+❌ Hacer el código demasiado complejo
+
+### 72 69b2a1cb
+### Patrones que funcionan
+✅ Divide el proyecto en tareas pequeñas
+✅ Prueba cada componente por separado
+✅ Empieza sencillo y agrega funciones poco a poco
+✅ Pide comentarios pronto
+✅ Usa print para depurar
+✅ Mantén el código organizado y limpio
+
+### 73 fa712fc5
+## 🚀 Entrega
+
+### 74 ca23292f
+### Dónde entregar
+- Sube todos los archivos a Canvas
+- Fecha de entrega: CONSULTA CANVAS**
+
+### 75 7c9b2f8e
+### Lista de archivos
+- [ ] `robot_capstone.py` (tu código)
+- [ ] `demo_video.mp4` (o un enlace)
+- [ ] `README.md` (documentación)
+- [ ] `reflection.pdf` (o .docx)
+- [ ] Cualquier archivo adicional (mapas del mundo, datos, etc.)
+
+### 76 eda0999b
+### Cómo nombrar el archivo
+`Apellido_Nombre_RobotCapstone.zip`
+
+### 77 b1974fa6
+## 🎓 Solo para estudiantes de posgrado
+
+### 78 1ff34f75
+### Entregable adicional: análisis teórico
+
+### 79 7caefafb
+**Un complemento de 1 página que trate:**
+- La relación con la teoría de las ciencias de la información
+- Bibliografía pertinente (3 citas o más)
+- Consideraciones éticas propias del contexto de LIS
+- Posibles aplicaciones reales en bibliotecas
+
+### 80 8ae004e9
+## 🌟 Proyectos de ejemplo (para inspirarte)
+
+### 81 d7e91401
+### Sencillo pero completo
+- Un robot de biblioteca que recorre los pasillos
+- Usa la regla básica de la mano derecha
+- Registra todos sus movimientos
+- Encuentra libros por coordenadas
+
+### 82 f85cee05
+### Complejidad media
+- Un navegador de emergencias con búsqueda de rutas
+- Maneja obstáculos que cambian
+- Visualiza las rutas
+- Guarda las rutas en un archivo
+
+### 83 38c7823a
+### Avanzado
+- Un robot con IA que aprende las rutas óptimas
+- Coordinación de varios robots
+- Visualización web en tiempo real
+- Integración con una base de datos
+
+### 84 358bddbe
+## 📚 Recursos
+
+### 85 3b4fd31b
+### Del curso
+- Semana 12: conceptos de POO
+- Semana 13: fundamentos de la simulación robótica
+- Los conceptos de todas las semanas anteriores
+
+### 86 a186994a
+### Recursos externos
+- La documentación de Python
+- Stack Overflow
+- Horas de consulta (martes de 2:30 a 3:30 p. m.)
+- Foros de discusión
+
+### 87 3fe8ae0b
+## 🎉 Después de este curso
+
+### 88 7a601023
+### Ahora puedes:
+✅ Escribir programas completos en Python desde cero
+✅ Usar todas las estructuras de datos principales
+✅ Conectarte a bases de datos y API
+✅ Aplicar los principios de la POO
+✅ Construir sistemas autónomos
+✅ Depurar código complejo
+✅ Pensar de forma computacional
+
+### 89 1cb1c1fb
+### Próximos pasos:
+- **Python avanzado**: decoradores, generadores, async
+- **Ciencia de datos**: Pandas, NumPy, scikit-learn
+- **Desarrollo web**: Flask, Django
+- **IA y aprendizaje automático**: TensorFlow, PyTorch
+- **Contribuye al código abierto**
+
+### 90 e0e9afb4
+### Trayectorias profesionales:
+- Analista de datos
+- Desarrollador de software
+- Diseñador de sistemas de información
+- Bibliotecario digital
+- Especialista en automatización
+- Programador de investigación
+
+### 91 df2cabba
+## 🙏 ¡Gracias!
+
+### 92 3af7ed13
+Gracias por tu esfuerzo y tu dedicación este semestre. Programar es un camino, no un destino. ¡Sigue programando, sigue aprendiendo y sigue construyendo!
+
+### 93 734b09d8
+**¡Ahora eres un programador de Python que puede construir robots!** 🤖
+
+### 94 e780c4e5
+**¿Listo para construir?** ¡Repasa la [Semana 13: Fundamentos de la robótica](../week13/overview.md) si necesitas ayuda!
+
+### 95 db870c18
+**¿Preguntas?** ¡Ven a las horas de consulta o escribe en el foro de discusión!
+
+### 96 32e32ddc
+**¡Mucha suerte!** 🚀
+
+### 98 6dd273ef
+A estas alturas puedes leer, probar y cuestionar el código, lo haya escrito quien lo haya escrito. Esa es la habilidad que hace que las herramientas de IA para programar sean útiles en lugar de riesgosas.
+
+### 99 0ca0fe23
+## Lista de comprobación de la entrega final
+
+### 100 d41b398c
+Antes de entregar, comprueba que:
+- [ ] El código se ejecuta sin errores
+- [ ] Todas las funciones trabajan como se describe
+- [ ] La documentación está completa
+- [ ] El video de demostración es claro y conciso
+- [ ] La reflexión responde a todas las preguntas
+- [ ] Los archivos tienen el nombre correcto
+- [ ] Todo está en UN solo archivo zip
+- [ ] Lo entregaste en Canvas antes de la fecha límite
+
+### 101 606b2bd3
+**¡Ahora ve a construir un robot increíble!** 🎉
+
+### 42 d02103be
+**Opcional (para puntos extra):**
+- Lectura y escritura de archivos para el registro
+- Visualización de datos
+- Un componente de IA o aprendizaje automático
+- Búsqueda de rutas avanzada (consulta [Planificación de rutas](path-planning.ipynb))
+
+### 47 d58f18e5
+Puedes trabajar **sin compañero o con un compañero**. Si trabajas con un compañero, tu notebook debe indicar quién hizo cada paso y cuál fue tu propia contribución.
+
+### 48 6829d0a1
+### 1. Jupyter Notebook (tu código)
+**Archivo:** `LastName_FirstName_RoboticsCapstone.ipynb`
+
+### 49 2c677267
+**Debe incluir:**
+- Código bien organizado y legible
+- Diseño con POO (una clase `Robot` con métodos para moverse, percibir y decidir)
+- Un entorno de cuadrícula con obstáculos, detección de colisiones y búsqueda de la meta
+- Un ciclo percibir-pensar-actuar que funcione por sí solo
+- Docstrings y comentarios completos que expliquen el *porqué*
+- Celdas Markdown que expliquen tus decisiones de diseño y los problemas que encontraste
+- Una demostración del robot en acción (ejecuta todas las celdas de arriba abajo)
+
+### 50 e462fcdd
+**Lista de comprobación de la calidad del código:**
+- [ ] Sigue la guía de estilo PEP 8
+- [ ] Todas las funciones tienen docstrings
+- [ ] Las variables tienen nombres descriptivos
+- [ ] No hay números mágicos escritos a mano
+- [ ] Incluye manejo de errores
+- [ ] Todas las celdas se ejecutan sin errores, en orden
+
+### 51 5726a9ff
+Los estudiantes de posgrado necesitan un algoritmo de planificación como A* o Dijkstra. [Planificación de rutas: búsqueda en anchura y A*](path-planning.ipynb) enseña ambos y muestra cómo conectar un planificador a tu robot.
+
+### 52 78214571
+### 2. Puntos extra: video de demostración (2-3 minutos)
+**Archivo:** `demo_video.mp4` (o un enlace a YouTube o Vimeo). Opcional, con puntos extra.
+
+### 53 846819c1
+**Muestra:**
+- El robot en acción
+- Las características clave
+- La resolución de problemas en acción
+- El proceso de toma de decisiones
+- Un breve recorrido por el código
+
+### 55 5fe3cf9d
+### 3. Documentación README
+**Dónde:** una celda Markdown al principio de tu notebook, o un archivo `README.md` aparte
+
+### 58 915854c6
+### 4. Reflexión
+**Archivo:** `reflection.pdf` o `.docx` (breve; estudiantes de posgrado: 2-3 páginas)
+
+### 66 0e142dc6
+| Cuándo | Qué |
+|---|---|
+| Semana 13 | Define qué proyecto harás y tu plan de diseño |
+| Semana 14 (clase del lunes) | Funcionalidad básica terminada; **demostración de 5 minutos en clase** (en el aula o por Zoom) y preguntas. Última sesión de clase. |
+| Semana 15, miércoles | Pruebas finales; termina tu reflexión |
+| Semana 15, viernes | **Entrega del proyecto final**: notebook y reflexión (más el video de demostración opcional) |
+
+### 67 1605989e
+Las fechas exactas están en Canvas.
+
+### 73 6919edc0
+### Dónde entregar
+- Sube tus archivos a la actividad del proyecto final en Canvas
+- Fecha de entrega: viernes de la semana 15 (consulta la fecha en Canvas)
+
+### 74 a8009df1
+### Lista de archivos
+- [ ] `LastName_FirstName_RoboticsCapstone.ipynb` (tu código, tus explicaciones y el README)
+- [ ] `reflection.pdf` (o .docx)
+- [ ] Opcional, con puntos extra: `demo_video.mp4` (o un enlace)
+- [ ] Cualquier archivo adicional que necesite tu notebook (mapas del mundo, datos, etc.)
+
+### 83 0d5d4c7f
+### Del curso
+- Semana 12: conceptos de POO
+- Semana 13: fundamentos de simulación robótica
+- Semana 14: [Planificación de rutas: BFS y A*](path-planning.ipynb)
+- Los conceptos de todas las semanas anteriores
+
+### 84 f58e8fd0
+### Recursos externos
+- La documentación de Python
+- Stack Overflow
+- Horas de consulta (lunes de 2:30 a 3:30 p. m. por Zoom)
+- Foros de discusión
+
+### 87 1f3167ca
+### Próximos pasos:
+- **Python avanzado**: decoradores, generadores, async
+- **Ciencia de datos**: más Pandas y NumPy, scikit-learn
+- **Desarrollo web**: Flask, Django
+- **IA y aprendizaje automático**: TensorFlow, PyTorch
+- **Contribuye al código abierto**
+
+### 98 342d9aa2
+Antes de entregar, comprueba que:
+- [ ] El código se ejecuta sin errores
+- [ ] Todas las características funcionan como las describes
+- [ ] La documentación está completa
+- [ ] La reflexión responde a todas las preguntas
+- [ ] Los archivos tienen el nombre correcto
+- [ ] Si trabajaste con un compañero, indicas las contribuciones de cada uno
+- [ ] (Puntos extra) El video de demostración es claro y conciso
+- [ ] Lo entregaste en Canvas antes de la fecha límite
+
+### 19 c6cb208b
+- Completar un proyecto integral de simulación robótica
+- Demostrar dominio de los conceptos del curso
+- Planificar rutas con búsqueda en anchura y A* (obligatorio en LIS 826)
+- Presentar tu trabajo de forma profesional
+- Reflexionar sobre tu recorrido de aprendizaje
+- Planificar tus próximos pasos en la programación
+
+### 22 deee4477
+**También esta semana:** [Planificación de rutas: búsqueda en anchura y A*](path-planning.ipynb) muestra cómo planificar una ruta completa antes de moverse y cómo conectar un planificador a tu robot. Los estudiantes de posgrado lo necesitan para el proyecto final.

@@ -1,0 +1,164 @@
+### 1 30da8aa2
+# Semana 3: Variables y tipos de datos (avanzado)
+
+### 3 63a5f151
+¡Te damos la bienvenida a la semana 3! Esta semana profundizamos en el trabajo con cadenas, aprendemos a obtener datos del usuario y dominamos las conversiones de tipos. Te apoyarás en la base de las semanas 1-2 para crear programas más interactivos.
+
+### 4 4c23b4fa
+## Mira: la entrada siempre es una cadena
+
+### 5 0ae95e46
+**Animación de la semana 3 (1:02).** Obtener datos del usuario y convertirlos antes de hacer cuentas. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
+
+### 7 9b192e79
+**Pregúntale al usuario**
+
+### 8 c75d6ff0
+- `input()` muestra un mensaje, espera a que el usuario escriba y devuelve lo que escribió. Preguntemos cuántos días lleva vencido un libro.
+- El usuario escribe 3. Pero mira la memoria: '3' entre comillas, de tipo str. `input()` siempre devuelve texto, aunque escribas un número.
+
+### 9 8101c3b5
+**Haz la cuenta**
+
+### 10 dba76763
+- La multa es de 25 centavos por día, así que multiplicamos.
+- Python se detiene: '3' es texto, no el número 3. (Texto por un número entero lo repite: `'3' * 2` es '33'. Texto por 0.25 es un error.)
+
+### 11 8d4810f9
+**Conviértelo**
+
+### 12 cf63cf56
+- La solución: envuelve `input()` en `int()`. `int()` convierte el texto '3' en el número entero 3.
+- Se escribe lo mismo, pero ahora la memoria guarda 3 sin comillas: un int.
+- Ahora la cuenta funciona: 3 * 0.25 es 0.75.
+
+### 13 98512f58
+**Muestra el resultado**
+
+### 14 d91e7cf6
+- Una f-string empieza con una f antes de las comillas. Cada `{name}` dentro de ella se rellena con el valor de esa variable.
+- `{fee}` se convierte en 0.75, y el usuario ve su multa por retraso.
+
+### 15 bf49b0f7
+**Idea clave:** todo lo que te da `input()` es una cadena. Aunque el usuario escriba un número, recibes texto. Conviértelo con `int()` o `float()` antes de hacer cuentas con él.
+
+### 18 527856d8
+- Usar métodos de cadenas avanzados para manipular texto
+- Obtener la entrada del usuario con la función `input()`
+- Validar y convertir la entrada del usuario
+- Dar formato a las cadenas de varias maneras
+- Trabajar con caracteres de escape
+- Rebanar y manipular cadenas de forma eficiente
+- Combinar varios conceptos para resolver problemas
+
+### 20 6c776d01
+1. **Métodos de cadenas**
+   - `.upper()`, `.lower()`, `.title()`, `.capitalize()`
+   - `.strip()`, `.lstrip()`, `.rstrip()`
+   - `.replace()`, `.find()`, `.count()`
+   - `.split()` y `.join()`
+   - `.startswith()` y `.endswith()`
+
+### 21 c52117ee
+2. **Entrada del usuario**
+   - Usar `input()` para obtener datos de los usuarios
+   - Entender que toda entrada es una cadena
+   - Convertir la entrada a otros tipos de datos
+   - Validar la entrada del usuario
+   - Manejar los errores de entrada comunes
+
+### 22 6efd7696
+3. **Formato de cadenas**
+   - F-strings (literales de cadena con formato)
+   - El método `.format()`
+   - Repaso de la concatenación de cadenas
+   - Formato de números (decimales, porcentajes)
+
+### 23 a9e4ead2
+4. **Caracteres de escape**
+   - Salto de línea `\n`
+   - Tabulación `\t`
+   - Barra invertida `\\`
+   - Comillas dentro de las cadenas
+
+### 24 fbcd3111
+5. **Rebanado de cadenas**
+   - Acceder a caracteres individuales
+   - Rebanar subcadenas
+   - Índices negativos
+   - Valores de paso en el rebanado
+
+### 27 09739be7
+- **Ejercicio 2**: se entrega esta semana (de la semana 2)
+- **Discusión semanal**: participa en el foro
+
+### 29 f1f5648e
+**Obligatoria:**
+- Mastrodomenico, R. (2022): capítulo 12
+
+### 30 33f29104
+**Recomendadas (en inglés):**
+- [Python String Methods](https://www.w3schools.com/python/python_ref_string.asp)
+- [Python Input Function](https://www.geeksforgeeks.org/taking-input-in-python/)
+- [F-Strings Guide](https://realpython.com/python-f-strings/)
+
+### 32 421f1b6c
+**¡Toda la entrada de los usuarios es una CADENA!** Aunque alguien escriba "42", Python lo recibe como la cadena "42", no como el entero 42. Si necesitas un número, tienes que convertirla.
+
+### 33 1e5654b2
+### Por qué importa manipular cadenas
+
+### 34 211b6394
+En la programación del mundo real:
+- La entrada del usuario necesita limpieza (quitar espacios, corregir mayúsculas)
+- Los datos de archivos o bases de datos a menudo necesitan formato
+- Construir mensajes e informes requiere manipular cadenas
+- La validación garantiza la calidad de los datos
+
+### 36 2a271037
+La **semana 2** presentó los tipos de datos y las operaciones básicas.
+La **semana 3** se centra en:
+- **Programas interactivos**: obtener datos de los usuarios
+- **El poder de las cadenas**: manipular texto con eficacia
+- **Validación real**: comprobar que la entrada tenga sentido
+- **Formato profesional**: hacer que la salida se vea bien
+
+### 38 ea0aa8aa
+1. **Practica con `input()`**: haz que todos tus programas sean interactivos
+2. **Experimenta con los métodos de cadenas**: prueba a encadenar varios métodos
+3. **Valida siempre la entrada**: revisa tipos y valores
+4. **Usa f-strings**: son la forma moderna y limpia de dar formato
+5. **Prueba los casos límite**: ¿y si el usuario no escribe nada? ¿O escribe el tipo equivocado?
+
+### 40 6c5a9c5b
+**Cuidado con:**
+- Olvidar convertir a número lo que devuelve `input()`
+- No manejar las cadenas vacías que escribe el usuario
+- Confundir las posiciones de los índices de una cadena (recuerda: ¡empiezan en 0!)
+- Olvidar que las cadenas son inmutables (no se pueden cambiar en su lugar)
+- No validar la entrada del usuario antes de usarla
+
+### 41 7f433e59
+## Aplicaciones en el mundo real
+
+### 42 173e36d8
+Los conceptos de esta semana hacen funcionar:
+- **Formularios web**: validan el registro de usuarios
+- **Limpieza de datos**: preparan datos desordenados para el análisis
+- **Chatbots**: procesan los mensajes de los usuarios
+- **Informes**: dan un formato profesional a la salida
+- **Procesamiento de archivos**: leen y limpian archivos de texto
+
+### 44 ce2ac6d6
+La IA limpia texto con una cadena de métodos. Saber qué le hace cada método a los nombres reales es la forma de detectar lo que rompe. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 46 644958a6
+Después de la semana 3 pasarás a la semana 4, donde aprenderás sobre las **funciones**: cómo organizar el código en bloques reutilizables que hacen los programas más potentes y fáciles de mantener.
+
+### 47 d847289d
+¡Empecemos con los [Métodos de cadenas](string-methods.md)!
+
+### 27 d9595120
+- **Ejercicio 3**: cadenas y formato (se asigna esta semana y se entrega en la semana 5)
+- **Ejercicio 2**: se entrega esta semana (de la semana 2)
+- **Discusión semanal**: participa en el foro

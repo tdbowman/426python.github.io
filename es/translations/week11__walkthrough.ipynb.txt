@@ -1,0 +1,87 @@
+### 1 94f098db
+# Recorrido guiado de la semana 11: entra JSON, sale una base de datos
+
+### 2 95a36afa
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week11/walkthrough.ipynb)
+
+### 3 67a00818
+**Tema:** analizar y generar JSON, consultas SQL desde Python
+
+### 4 f1fa33b6
+Dos formas de guardar datos: un archivo JSON y una base de datos. Iremos de una a la otra y de vuelta, ejecutando SQL real desde Python. Usamos SQLite porque viene con Python; el mismo código funciona con PostgreSQL con unos pocos cambios pequeños (paso 8).
+
+### 6 d9bea043
+## Paso 1: JSON, una cadena de un lado y Python del otro
+
+### 7 1124d5a0
+`dumps`/`loads` trabajan con cadenas. `dump`/`load` (sin *s*) trabajan con archivos. Esa
+`s` es la única diferencia, y confunde a todo el mundo alguna vez.
+
+### 8 94d1fc78
+## Paso 2: JSON hacia y desde un archivo
+
+### 9 9d03f823
+`indent=2` lo hace legible para una persona. Quítalo para que ocupe menos.
+
+### 10 af2ae1d8
+## Paso 3: conéctate a una base de datos
+
+### 11 aaa6a37d
+Una conexión y luego un cursor. El cursor es con lo que ejecutas las sentencias.
+
+### 12 9100cc9f
+## Paso 4: crea una tabla
+
+### 13 f67a3b31
+SQL es un lenguaje propio. Python solo transporta la cadena.
+
+### 14 9d51cedc
+## Paso 5: inserta con marcadores, nunca con f-strings
+
+### 15 dde199c2
+Los signos `?` no son una preferencia de estilo. Construir SQL con formato de cadenas es
+como ocurre la inyección de SQL; los marcadores permiten que el controlador escape los valores de forma segura.
+
+### 16 d7340c02
+## Paso 6: vuelve a consultarlo
+
+### 17 b541b4d4
+`fetchall()` da todas las filas y `fetchone()` da la siguiente. Las filas vuelven como
+tuplas.
+
+### 18 a8ad803f
+## Paso 7: filtrar y agregar en SQL
+
+### 19 ed8290a3
+Deja que la base de datos haga el trabajo. Es mucho mejor en esto que un bucle de Python
+que recorre todo.
+
+### 20 9573b956
+## Paso 8: el mismo código con PostgreSQL
+
+### 21 b714ef74
+Cambia el import, la línea de conexión y los marcadores (`%s` en lugar de `?`);
+la API del cursor es la misma. Eso es lo que te da el estándar DB-API. Para la
+versión completa con PostgreSQL, consulta [Conectar Python con PostgreSQL](postgres-python.ipynb).
+
+### 24 e647dcf7
+Entra un archivo JSON, sale una base de datos, se consulta y vuelve a salir un resumen en JSON. Cierra la
+conexión cuando termines con ella.
+
+### 25 32c13322
+Semana 11: de JSON a SQL y de vuelta
+
+### 26 68f1d905
+las filas se comportan como diccionarios
+
+### 29 c3cf5f90
+**1.** Agrega una sentencia `UPDATE books SET loans = loans + 1 WHERE title = ?` y vuelve a consultar para confirmar que se aplicó.
+
+### 30 31a26f37
+**2.** Escribe una consulta del promedio de `loans` agrupado por década; `GROUP BY year / 10` te ayuda a empezar.
+
+### 31 b9b1a103
+**3.** Intenta construir una consulta con una f-string y un título que contenga un apóstrofo. Mira cómo se rompe y luego corrígela con un marcador.
+
+### 32 54653495
+**4.** Vuelve a ejecutar dos veces la celda terminada. ¿Por qué importa `DROP TABLE IF EXISTS`?

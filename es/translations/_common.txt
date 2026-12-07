@@ -1,0 +1,143 @@
+### 1 79371b04
+Comprobación de IA
+
+### 2 2c497ddd
+## Pruébalo tú
+
+### 3 1f95fcff
+## Objetivos de aprendizaje
+
+### 4 a18997d0
+Versión en texto de la animación
+
+### 5 b93cea79
+## 🤖 Primero los fundamentos: la IA y esta semana
+
+### 6 0ade3de4
+## Descripción general
+
+### 7 0eb9b039
+Pruébalo tú 3
+
+### 8 503ba010
+Pruébalo tú 1
+
+### 9 1d0f9a70
+Pruébalo tú 2
+
+### 10 2ee12632
+## El programa terminado
+
+### 11 c2eec529
+Todo lo anterior, en un solo lugar. Esta es la versión que vale la pena guardar.
+
+### 12 b5b7bdde
+Ejecuta las celdas en orden. Cada paso agrega una idea al programa, y la última
+sección lo junta todo. Cambia cosas y vuelve a ejecutar: para eso sirve un
+cuaderno.
+
+### 13 9c116a84
+Usa las celdas vacías de abajo. No llevan calificación: aquí es donde de verdad
+se aprende.
+
+### 14 cf146c40
+## Resumen
+
+### 15 3b0fcdca
+## Temas
+
+### 16 255e0b61
+## Lecturas
+
+### 17 20d212d0
+## Tareas de esta semana
+
+### 18 0427601a
+Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
+
+### 19 b1e75de2
+Al terminar esta semana, podrás:
+
+### 20 5bbb24c0
+## Conceptos clave
+
+### 21 7e59b323
+## Ejemplos prácticos
+
+### 22 8b9fd89b
+## Consejos para tener éxito
+
+### 23 f3c8c95c
+Salida:
+
+### 24 377f415d
+Úsalo
+
+### 25 eadfe485
+## 💡 Consejos para tener éxito
+
+### 26 de2a6f64
+## 🎯 Habilidades que vas a consolidar
+
+### 27 13451fb8
+## 🌟 Por qué importa este bloque
+
+### 28 718efe39
+## 📊 Estructura del bloque
+
+### 30 832cf1f1
+## 📅 Temas por semana
+
+### 31 efce5e92
+## 📚 Lo que vas a aprender
+
+### 32 6ca40f09
+**Ejecútalo**
+
+### 33 61287bae
+### Estrategia semana a semana
+
+### 34 2dda6f30
+## 🎯 Temas del bloque
+
+### 35 f65d257c
+## 📝 Tareas de este bloque
+
+### 36 1c4cedf2
+## ¿Qué sigue?
+
+### 37 cbfc14b3
+Ejercicio de práctica
+
+### 38 ce7dda96
+## ¡Pruébalo tú!
+
+### 39 e7475fc9
+**Fíjate** en que mi variable se llama 'foo'. Esta variable se crea y su valor se guarda en la memoria de Python *exactamente* como se escribe. Esta variable es **distinta** de una variable llamada 'Foo' o de una llamada 'FoO'. Es muy importante que lo recuerdes. Siempre debes nombrar las variables de acuerdo con la función que cumplen. Además, debes ser constante en tu formato de nombres; por ejemplo, si tienes una variable llamada 'firstName', estás usando camelCase y debes mantenerlo en todo tu código, nombrando las demás variables también en camelCase. Si empiezas con 'first_name', usa guiones bajos en todo tu código. ¡Solo sé constante!
+
+### 40 fa7b05b0
+TU CÓDIGO AQUÍ
+
+### 41 8a8115e1
+## Errores comunes que debes evitar
+
+### 42 1b5beb15
+## ¿Qué cambia esta semana?
+
+### 43 433f4509
+**Salida:**
+
+### 44 8e9ae238
+## 📊 Puntuación final
+
+### 45 984816fd
+PRUEBA
+
+### 46 28ffe97a
+EJECUTA ESTA CELDA PRIMERO: define la función auxiliar que usan las celdas de prueba.
+
+### 47 1c75a03d
+## Lo que vas a construir
+
+### 48 13795e58
+Calcula las estadísticas

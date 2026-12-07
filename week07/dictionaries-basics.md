@@ -485,6 +485,15 @@ print(by_major)
 # {"CS": ["Alice", "Charlie"], "Math": ["Bob", "Diana"]}
 ```
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI combines and updates dictionaries in one line.
+
+**What you need to know to check them.** Keys are unique, so merging two dictionaries silently replaces values; `.get()` with a default avoids `KeyError`.
+
+**Try it.** Ask an AI to combine two dictionaries of checkouts per branch. Does it add the counts together, or does one dictionary overwrite the other? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **Dictionaries** - Key-value pairs for associative data  

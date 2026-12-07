@@ -1,4 +1,4 @@
-# Week 9: Files
+# Week 9: Files & Data Analysis
 
 ## Overview
 
@@ -48,6 +48,8 @@ Welcome to Week 9! File handling lets your programs read and write data, making 
 - Work with CSV files
 - Process text files line by line
 - Handle file errors gracefully
+- Load, clean, and analyze a dataset with pandas and NumPy
+- Write up an analysis: what you did, what you found, and what you're unsure about
 
 ## Topics Covered
 
@@ -78,14 +80,20 @@ Welcome to Week 9! File handling lets your programs read and write data, making 
    - Configuration files
    - Reports
 
+6. **Pandas and NumPy** ([Analyzing Data with Pandas and NumPy](pandas-numpy.ipynb))
+   - Loading a CSV into a DataFrame
+   - Finding missing values, duplicates, and inconsistent labels
+   - Cleaning, and recording each decision
+   - Statistics with NumPy, `groupby`, and filtering
+
 ## Assignments This Week
 
 ```{note}
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
+- **Assignment 2** - Keep working. This week's chapter [Analyzing Data with Pandas and NumPy](pandas-numpy.ipynb) teaches everything it asks for: loading, cleaning, analyzing, and writing up a dataset.
 - **Weekly Discussion** - Participate in forum
-
 
 ## Readings
 
@@ -101,3 +109,8 @@ All assignments are due by 11:59 PM on the specified date in Canvas
 ---
 
 Let's start with [File Operations](files-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI file code runs, but can overwrite your data. File modes, paths, and encodings are how you make sure it does what you meant. This week's chapters end with an **AI check**.
+

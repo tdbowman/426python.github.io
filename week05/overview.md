@@ -88,8 +88,8 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Exercise 4** - Loop the Loop (assigned this week)
-- **Exercise 3** - Due this week
+- **Exercise 4** - Loops (assigned this week; due Monday of Week 6)
+- **Exercise 3** - Due this week (from Week 3)
 - **Weekly Discussion** - Participate in forum
 
 ## Readings
@@ -143,3 +143,8 @@ This week you'll create programs that:
 ---
 
 Let's start with [For Loops](for-loops.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI writes loops instantly, including off-by-one errors and loops that never stop. Tracing a loop by hand is how you catch them. This week's chapters end with an **AI check**.
+

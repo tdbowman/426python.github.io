@@ -1,0 +1,205 @@
+### 1 b7b67390
+# Introducción a la programación en Python
+
+### 2 5bdca426
+**Curso: INF 426 / LIS 826**
+**Profesor: Dr. Timothy D. Bowman**
+
+### 3 cd6180df
+## ¡Bienvenida y bienvenido!
+
+### 4 53f5c245
+¡Te damos la bienvenida a Introducción a la programación en Python! Este libro de texto en línea se creó especialmente para estudiantes con poca o ninguna experiencia en programación. Seas estudiante de licenciatura o de posgrado, este recurso te guiará por los fundamentos de la programación en Python, **¡y termina con un emocionante proyecto final de simulación robótica!**
+
+### 5 085c5943
+¡Nuevo: estructura de aprendizaje por bloques!
+
+### 6 645f92d5
+Este curso está organizado en **4 bloques temáticos** en lugar de temas semanales aislados. Cada bloque se apoya en el anterior y forma un hilo claro que va de los fundamentos a las aplicaciones reales, incluido un **proyecto final de simulación robótica** en el que construyes un robot virtual.
+
+### 7 0fbfcab0
+## 📚 Estructura del curso: 4 bloques
+
+### 8 220591f0
+### [Bloque 1: Pensamiento computacional y fundamentos](block01/overview.md)
+**Semanas 1-4 | Pregunta central:** *¿Cómo le decimos a una computadora que piense?*
+
+### 9 6b4c401c
+Aprende los fundamentos de la programación: variables, funciones, control de flujo y cómo pensar como programador.
+
+### 10 7cefa021
+**Temas:** Variables • Tipos de datos • Cadenas • Funciones • Condicionales
+
+### 11 e5c56a7e
+### [Bloque 2: Estructuras de datos y cómputo](block02/overview.md)
+**Semanas 5-7 | Pregunta central:** *¿Cómo manejan e interpretan la información los programas?*
+
+### 12 16eed9cc
+Trabaja con datos reales usando las potentes estructuras de datos de Python y aprende a procesar información a gran escala.
+
+### 13 f3a42447
+**Temas:** Bucles • Listas • Tuplas • Diccionarios • **Examen parcial**
+
+### 14 e54b45fa
+### [Bloque 3: Sistemas, API, IA y pensamiento en objetos](block03/overview.md)
+**Semanas 8-12 | Pregunta central:** *¿Cómo interactúan los programas con otros sistemas?*
+
+### 15 e17e1d50
+Conéctate a sistemas externos, trabaja con bases de datos y API, y comprende la programación orientada a objetos.
+
+### 16 64c6a18d
+**Temas:** Módulos • Archivos • API • JSON • Bases de datos • POO
+
+### 17 0c8ddbc8
+### [Bloque 4: Python + robótica (proyecto final)](block04/overview.md) 🤖
+**Semanas 13-15 | Pregunta central:** *¿Cómo perciben, deciden y actúan los sistemas de software?*
+
+### 18 8147be25
+Construye un robot virtual que navega, toma decisiones y cumple tareas, **¡sin necesidad de hardware físico!**
+
+### 19 0854d8d8
+**Temas:** Diseño orientado a objetos • **Simulación robótica** • Navegación autónoma • Proyecto final
+
+### 20 3ef8d5d9
+## 🎯 Objetivos del curso
+
+### 21 97e93e5b
+Al terminar este curso, podrás:
+
+### 22 2579def9
+- **Pensar computacionalmente**: dividir los problemas en pasos lógicos
+- **Escribir programas en Python**: desde scripts sencillos hasta sistemas complejos
+- **Trabajar con datos**: procesar, analizar y guardar información
+- **Integrar sistemas**: conectarte a bases de datos y API
+- **Construir sistemas autónomos**: crear un robot virtual que piensa y actúa
+- **Depurar y mejorar código**: encontrar y corregir problemas de forma sistemática
+
+### 23 d0f8bcad
+## ✨ Características principales
+
+### 24 cdc32832
+### 🌟 Ejercicios interactivos con calificación automática
+**¡Se acabó esperar la calificación!** Este libro incluye ejercicios interactivos que:
+- ✅ Te dan **retroalimentación inmediata** mientras trabajas
+- ✅ **Califican automáticamente** tus respuestas: ves tu puntuación al instante
+- ✅ Te permiten **trabajar directamente en el navegador**
+- ✅ Se pueden **descargar y entregar** como archivos `.ipynb`
+- ✅ No requieren **calificación manual** del profesor
+
+### 25 369d4ea3
+Disponibles en las semanas 1-3, ¡y vienen más!
+
+### 26 915fb71e
+### 🤖 Simulación robótica (¡sin hardware!)
+Aprende conceptos reales de robótica mediante simulación por software:
+- Navegación de un robot virtual
+- Simulación de sensores
+- Algoritmos de toma de decisiones
+- Comportamiento autónomo
+- Aplicaciones en el mundo real
+
+### 27 e2bfa90b
+### 📊 Enfoque en el mundo real
+Cada bloque se conecta con aplicaciones prácticas:
+- Flujos de procesamiento de datos
+- API web y bases de datos
+- Sistemas de información
+- Automatización e IA
+
+### 28 43878b9b
+## 📖 Cómo usar este libro de texto
+
+### 29 7304483f
+### Estructura de cada bloque
+Cada bloque tiene:
+- **Descripción del bloque**: los temas y preguntas generales
+- **Temas semanales**: lecciones y habilidades específicas
+- **Tareas**: práctica y proyectos
+- **Habilidades progresivas**: cada semana se apoya en la anterior
+
+### 30 465fe418
+### Estructura de cada semana
+Cada semana incluye:
+- **Descripción general**: objetivos de aprendizaje y temas
+- **Lecciones**: explicaciones detalladas con ejemplos de código
+- **Cuadernos interactivos**: cuadernos de Jupyter con los que puedes experimentar
+- **Ejercicios**: problemas de práctica (¡muchos con calificación automática!)
+
+### 31 887e4425
+### Ruta de aprendizaje
+
+### 32 67e5d4c9
+## 🚀 Lo que necesitas instalar
+
+### 33 dff072e7
+Antes de empezar el Bloque 1, asegúrate de tener:
+
+### 34 c642db89
+1. **Anaconda**: descárgalo e instálalo desde [anaconda.com](https://www.anaconda.com/)
+2. **Cuenta de GitHub**: crea una cuenta gratuita en [github.com](https://github.com/)
+3. **Materiales del curso**: disponibles en Canvas
+
+### 35 420bd114
+## 🤖 Primero los fundamentos: Python e IA
+
+### 36 4bd3ba2d
+Los asistentes de IA ya pueden escribir Python por ti: Gemini en Google Colab, Copilot en VS Code y herramientas de chat como ChatGPT y Claude. Son rápidos, fluidos y a menudo se equivocan de maneras que solo nota quien entiende el código: un bucle que se salta un elemento, un cálculo que pierde un centavo, un método de cadenas que estropea un nombre, una consulta a la base de datos expuesta a la inyección de SQL.
+
+### 37 0fe1aa67
+Por eso este libro enseña primero los fundamentos. Tienes que entender la programación para aprovechar al máximo las herramientas de programación con IA, y para saber cuándo no confiar en ellas. Los capítulos terminan con una **comprobación de IA** (*AI check*): qué hacen las herramientas de IA con el tema del capítulo, qué necesitas saber para revisar su trabajo y un breve ejercicio para probar. Consulta la política de uso de IA del curso para saber qué está permitido en los trabajos calificados.
+
+### 38 419df13b
+## 🆘 Cómo obtener ayuda
+
+### 39 21a0766b
+Si necesitas ayuda:
+
+### 40 75dbf74f
+- **Repasa las secciones del libro**: aquí está la mayoría de las respuestas
+- **Haz los ejercicios**: la práctica hace al maestro
+- **Revisa los foros de discusión**: aprende de tus compañeros
+- **Ven a las horas de consulta**: martes de 2:30 a 3:30 p. m.
+- **Escríbele al profesor**: tbowman@dom.edu
+
+### 41 97bd6c51
+## 🎓 Para estudiantes de posgrado (LIS 826)
+
+### 42 5f2446f3
+Los estudiantes de posgrado tienen requisitos adicionales:
+- Análisis teórico más profundo
+- Proyectos más complejos
+- Reflexiones críticas sobre la IA, la ética y la automatización
+- Conexiones con la teoría de las ciencias de la información
+
+### 43 b06b6f0f
+Busca las secciones **Posgrado (LIS 826)** a lo largo del libro.
+
+### 44 738c18a2
+## 🌟 Lo que hace especial a este curso
+
+### 45 7c9b0a82
+**Aprendizaje progresivo:** cada bloque se apoya de forma natural en el anterior
+**Organización temática:** ves cómo se conectan los conceptos
+**Aplicaciones reales:** todo se conecta con un uso práctico
+**Proyecto final:** construyes algo impresionante
+**Sin hardware:** un curso completo de robótica en software
+**Ejercicios con calificación automática:** retroalimentación inmediata, sin esperas
+
+### 46 b901c3d5
+## 🚀 ¿Lista o listo para empezar?
+
+### 47 6b309de1
+Empieza tu recorrido con el [Bloque 1: Pensamiento computacional y fundamentos](block01/overview.md)
+
+### 48 44be3f42
+o ve directamente a la [Semana 1: Introducción al curso](week01/overview.md)
+
+### 49 9264ff04
+**¡Aprendamos a programar y a construir algunos robots!** 🤖
+
+### 40 b209dfc2
+- **Repasa las secciones del libro**: ahí están la mayoría de las respuestas
+- **Haz los ejercicios**: la práctica hace al maestro
+- **Revisa los foros de discusión**: aprende de tus compañeros
+- **Ve a las horas de consulta**: lunes de 2:30 a 3:30 p. m. por Zoom
+- **Escribe al profesor**: tbowman@dom.edu

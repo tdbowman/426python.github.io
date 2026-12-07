@@ -91,7 +91,6 @@ All assignments are due by 11:59 PM on the specified date in Canvas
 - **Assignment 2** - Due this week
 - **Weekly Discussion** - Participate in forum
 
-
 ## Readings
 
 **Required:**
@@ -403,6 +402,10 @@ db.add_student("Alice", 20, 95.5)
 students = db.get_all_students()
 db.export_to_json("students.json")
 ```
+
+## 🤖 Foundations First: AI and This Week
+
+AI database code often builds SQL with f-strings. Parameterized queries are how you keep a program safe from SQL injection. This week's chapters end with an **AI check**.
 
 ## Summary
 

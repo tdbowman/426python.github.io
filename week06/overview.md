@@ -91,7 +91,8 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Exercise 4** - Due this week
+- **Exercise 4** - Due Monday (from Week 5)
+- **Assignment 1** - Due Friday of this week (Data Processing with Functions)
 - **Weekly Discussion** - Participate in forum
 
 ## Readings
@@ -151,3 +152,8 @@ This week you'll create programs that:
 ---
 
 Let's start with [Lists Fundamentals](lists-basics.md)!
+
+## 🤖 Foundations First: AI and This Week
+
+AI list code usually works. Knowing the difference between a copy and a second name for a list is how you catch the times it doesn't. This week's chapters end with an **AI check**.
+

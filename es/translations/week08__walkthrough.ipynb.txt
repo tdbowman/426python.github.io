@@ -1,0 +1,87 @@
+### 1 5de8f92c
+# Recorrido guiado de la semana 8: dividir un programa en módulos
+
+### 2 a865d6ae
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week08/walkthrough.ipynb)
+
+### 3 b617d93c
+**Tema:** importar módulos, la biblioteca estándar, escribir tus propios módulos
+
+### 4 5b55be7a
+Hasta ahora, cada programa vivía en un solo lugar. Los proyectos reales no. Vamos a tomar prestadas herramientas de la biblioteca estándar de Python y luego a escribir nuestro propio archivo de módulo e importarlo: el momento en que tu código se vuelve reutilizable entre proyectos en lugar de quedar atrapado en un cuaderno.
+
+### 6 f5118f8d
+## Paso 1: import trae un módulo completo
+
+### 7 55942361
+`import math` te da el módulo; accedes a lo que tiene dentro con un punto.
+
+### 8 4c5932b5
+## Paso 2: from ... import toma nombres concretos
+
+### 9 7b7a4300
+Es más corto de escribir, pero pierdes la etiqueta que dice de dónde viene. Úsalo
+cuando el nombre no se preste a confusión.
+
+### 10 58bca038
+## Paso 3: los alias acortan los nombres largos
+
+### 11 9a163906
+`as` cambia el nombre al importar. Algunos alias son convenciones casi universales: verás
+`import pandas as pd` por todas partes.
+
+### 12 7857a4d3
+la misma semilla -> los mismos números "aleatorios" en cada ejecución
+
+### 13 b85499ef
+## Paso 4: tres módulos de la biblioteca estándar que conviene conocer ya
+
+### 14 dbb707fb
+`datetime` para las fechas, `random` para tomar muestras, `statistics` para los resúmenes. Ninguno
+hay que instalarlo: vienen con Python.
+
+### 15 489b6ced
+## Paso 5: escribe tu propio módulo
+
+### 16 0d49e29f
+Un módulo es simplemente un archivo `.py`. La instrucción mágica `%%writefile` al principio de una celda
+guarda el contenido de esa celda en el disco en lugar de ejecutarlo.
+
+### 17 1b152d4c
+## Paso 6: importa tu propio módulo
+
+### 18 b5c0fbd5
+La misma sintaxis que con cualquier otro. Python busca primero en la carpeta actual.
+
+### 19 4fa4369a
+## Paso 7: editar un módulo que ya importaste
+
+### 20 e1d9a2eb
+Python guarda los módulos en caché. Si cambias `fines.py` y vuelves a importar, no pasa nada:
+necesitas `importlib.reload`, o simplemente reiniciar el kernel.
+
+### 21 33f9dfd9
+## Paso 8: módulos de terceros
+
+### 22 dd508379
+Todo lo que no está en la biblioteca estándar hay que instalarlo primero, normalmente con
+`pip`. `pandas` es el que encontrarás en la Tarea 2.
+
+### 25 c678d199
+Ahora el programa son dos archivos: un módulo que conoce las reglas y un script que
+las usa. Cambia la política de multas en un solo lugar y todo lo demás la sigue.
+
+### 26 b7c87ca6
+Semana 8: un script que se apoya en módulos
+
+### 29 fe0781c9
+**1.** Agrega una función `renewal_date(due, days=21)` a `fines.py`, recarga el módulo y úsala en el informe.
+
+### 30 ffb51282
+**2.** Cambia `DAILY_RATE` en `fines.py` a 0.10, recarga y vuelve a ejecutar. Una edición, toda una política nueva.
+
+### 31 d3fcc7de
+**3.** Cambia `rng.seed(426)` por otro número. Los datos cambian, pero el programa no.
+
+### 32 0306e103
+**4.** Usa `dir(fines)` y `help(fines)` para examinar tu propio módulo desde fuera.

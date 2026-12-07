@@ -16,12 +16,11 @@ If I feel like a majority of you haven't mastered some portion of the material, 
 
 ## Course Format
 
-This is a **hybrid course** which means:
+This is a **hyflex course**, which means:
 
-- **Online components** - Video lectures, readings, exercises
-- **In-person meetings** - Four face-to-face sessions (or Zoom)
-  - Meeting times: Saturdays 10:30 AM - 1:30 PM
-  - Location: Main Campus, Crown Library, Crown 302
+- **Weekly class meetings** - Mondays, 5:30-8:00 PM, in Crown 302 (Main Campus, Crown Library) **or** live on Zoom; every session is recorded
+- **Online components** - This textbook, video animations, readings, exercises
+- **Office hours** - Mondays, 2:30-3:30 PM, on Zoom
 
 ## Course Materials
 
@@ -51,11 +50,12 @@ All course materials will be available in our Canvas site:
 
 | Assignment Type | Percentage | Details |
 |----------------|------------|---------|
-| Engagement/Professionalism | 8% | Class participation and activities |
-| Personal Reflections | 10% | 5 reflections throughout semester |
-| Programming Exercises | 15% | 5 smaller coding assignments |
-| Programming Assignments | 42% | 3 major projects |
-| Group Project | 25% | Collaborative final project |
+| Engagement/Professionalism | 10% | Class (in the room or on Zoom), weekly discussion, professional communication |
+| Programming Exercises | 20% | 5 exercises, 4% each |
+| Programming Assignments 1 and 2 | 30% | 15% each |
+| Midterm Assessment | 15% | 90 minutes, online and proctored in Canvas; covers Weeks 1-6 |
+| Robotics Capstone Project | 25% | Alone or with one partner |
+| Assignment 3 | Bonus | Optional; bonus depends on how much you complete |
 | **TOTAL** | **100%** | |
 
 ### Grading Scale

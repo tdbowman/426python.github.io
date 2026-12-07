@@ -353,6 +353,15 @@ if utils.validate_email("test@example.com"):
     print("Valid email!")
 ```
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI suggests packages to install, and sometimes names packages that don't exist. Attackers publish fake packages with those invented names.
+
+**What you need to know to check them.** The difference between the standard library and third-party packages, and how to check a package on [pypi.org](https://pypi.org) before you `pip install` it.
+
+**Try it.** Ask an AI which package to use to read Excel files. Look each suggestion up on pypi.org first: does it exist, who maintains it, and when was it last updated? (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **Modules** - Organize code into reusable files  

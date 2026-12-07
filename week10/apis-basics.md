@@ -385,6 +385,15 @@ These need no key and are safe to experiment with:
 The Open Library API is worth a look for anyone in an information program — it returns real bibliographic records, which is the same kind of structured metadata you'll meet in cataloging work.
 ```
 
+```{admonition} AI check
+:class: tip
+**What AI tools do here.** AI writes API code confidently, sometimes with endpoints or JSON fields that don't exist, and often with the API key typed right into the code.
+
+**What you need to know to check them.** How to read API documentation, how to inspect the JSON you actually get back, and where keys belong (environment variables, not code).
+
+**Try it.** Ask an AI for code that gets the current temperature from Open-Meteo. Check its URL and field names against the response you get, and check where it would put a key. (Not for graded work; see the course's AI Use Policy.)
+```
+
 ## Summary
 
 ✅ **API** — a program you can ask for data over the internet  

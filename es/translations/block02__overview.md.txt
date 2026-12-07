@@ -1,0 +1,281 @@
+### 1 aff8351b
+# Bloque 2: Estructuras de datos y cómputo con sentido
+
+### 2 b00d7e13
+**Duración:** semanas 5-7
+**Pregunta central:** *¿Cómo manejan e interpretan la información los programas?*
+
+### 4 6c9cc6fe
+Este bloque pasa de "cómo escribir código" a "cómo trabajar con datos". Aprenderás a organizar, guardar y procesar información con las potentes estructuras de datos de Python.
+
+### 5 7e9f036c
+Los datos están en todas partes: en archivos, bases de datos, API y en lo que escriben los usuarios. El Bloque 2 te enseña a estructurar, manipular y sacar sentido de los datos, que es la base de la programación en el mundo real.
+
+### 7 002011bd
+### Competencias centrales
+- **Trabajar con datos reales**: no solo con ejemplos de juguete
+- **Reconocer patrones**: ver la estructura de la información
+- **Lógica basada en datos**: tomar decisiones a partir de los datos
+- **Elegir las estructuras adecuadas**: ¿listas, tuplas o diccionarios?
+- **Organizar programas complejos**: varios archivos y módulos
+
+### 8 1d39ed77
+### Habilidades técnicas
+✅ Bucles (for y while)
+✅ Listas y métodos de listas
+✅ Tuplas e inmutabilidad
+✅ Diccionarios y pares clave-valor
+✅ Estructuras de datos anidadas
+✅ Importar y crear módulos
+✅ Lectura y escritura de archivos
+
+### 10 2dc51d44
+### [Semana 5: Bucles](../week05/overview.md)
+- Bucles for con `range()` y `enumerate()`
+- Bucles while para repetir según una condición
+- Control de bucles (`break`, `continue`, `else`)
+- Bucles anidados
+- Patrones comunes (acumulador, búsqueda, filtro)
+
+### 11 89bbbe03
+**Concepto clave:** los bucles automatizan la repetición, y en eso las computadoras son excelentes
+
+### 12 feac05e8
+### [Semana 6: Listas y tuplas](../week06/overview.md)
+- Crear y manipular listas
+- Métodos de listas (`append`, `insert`, `remove`, `pop`, `sort`)
+- Listas por comprensión
+- Las tuplas y cuándo usarlas
+- Elegir entre listas y tuplas
+
+### 13 1734cbc8
+**Concepto clave:** las listas son mutables (se pueden cambiar) y las tuplas son inmutables (fijas)
+
+### 14 977073bb
+### [Semana 7: Diccionarios](../week07/overview.md)
+- Pares clave-valor y operaciones con diccionarios
+- Métodos de diccionarios (`.get()`, `.keys()`, `.values()`, `.items()`)
+- Diccionarios anidados
+- Diccionarios por comprensión
+- Combinar diccionarios con listas
+- **EXAMEN PARCIAL** (abarca los bloques 1-2)
+
+### 15 77f8357f
+**Concepto clave:** los diccionarios conectan información relacionada mediante claves con significado
+
+### 17 288acccd
+### Ejercicios interactivos
+- **Ejercicio 4**: bucle tras bucle
+- **Ejercicio 5**: a fondo con los diccionarios
+
+### 18 ae9eac38
+### Tareas de programación
+- **Tarea 2**
+  - Aplica las estructuras de datos a problemas reales
+  - Trabaja con archivos y datos estructurados
+
+### 19 dac58c46
+### Proyectos
+- **Idea del proyecto en grupo**
+  - Propón un proyecto basado en datos
+  - Forma equipos y planifica el enfoque
+
+### 20 1e451045
+### Evaluaciones
+- **EXAMEN PARCIAL**
+  - Abarca los bloques 1-2 (semanas 1-6)
+  - Fundamentos de programación
+  - Estructuras de datos y bucles
+
+### 22 466c3e5c
+Al terminar el Bloque 2, podrás:
+
+### 23 21fab375
+### Trabajar con datos reales
+- Leer datos de distintas fuentes
+- Limpiar y validar datos
+- Transformar datos de un formato a otro
+- Extraer conclusiones de información estructurada
+
+### 24 3570b657
+### Reconocer patrones
+- Identificar estructuras que se repiten
+- Diseñar bucles para distintas situaciones
+- Elegir las estructuras de datos adecuadas
+- Optimizar la organización de los datos
+
+### 25 da9c4857
+### Lógica basada en datos
+- Tomar decisiones a partir de los datos
+- Filtrar y buscar en colecciones
+- Agregar y resumir información
+- Conectar datos relacionados de forma significativa
+
+### 27 9b50e043
+**El Bloque 2 hace útiles tus programas.** Las aplicaciones reales procesan datos:
+
+### 28 2380b133
+### Ejemplos del mundo real
+- Las **aplicaciones web** guardan los datos de los usuarios en diccionarios
+- La **ciencia de datos** analiza listas de mediciones
+- Las **API** devuelven JSON (que se corresponde con los diccionarios de Python)
+- Las **bases de datos** organizan los datos en formatos estructurados
+
+### 29 0e3739d4
+### Sobre la base del Bloque 1
+Ya tienes la base (Bloque 1). El Bloque 2 te da las herramientas para:
+- Guardar colecciones de información (listas, tuplas, diccionarios)
+- Procesar datos a gran escala (bucles)
+- Organizar programas complejos (módulos)
+
+### 30 8be7538c
+### Preparación para el Bloque 3
+El Bloque 3 se conecta con sistemas externos. Vas a necesitar:
+- Analizar datos JSON (¡usa diccionarios!)
+- Consultar bases de datos (¡devuelven listas de registros!)
+- Procesar las respuestas de las API (¡recorres los resultados con bucles!)
+
+### 33 6de8e06d
+**Semana 5:** domina los bucles antes de seguir; todo los usa
+**Semana 6:** practica los métodos de listas hasta que te salgan solos
+**Semana 7:** prepárate para el parcial repasando los bloques 1-2
+
+### 34 9c7f4e75
+### Hábitos de estudio
+1. **Trabaja con datos reales**: descarga archivos CSV, procesa archivos de texto
+2. **Dibuja diagramas**: visualiza las estructuras de datos en papel
+3. **Practica la elección de estructuras**: ¿cuándo usar lista, diccionario o tupla?
+4. **Construye miniproyectos**: calculadora de calificaciones, lista de contactos, lista de tareas
+5. **Prepárate para el parcial**: repasa todos los ejercicios de las semanas 1-6
+
+### 35 17870475
+### Patrones comunes que debes dominar
+
+### 36 a5f6e289
+**Patrón acumulador** (contar/sumar):
+
+### 37 602746c2
+**Patrón de búsqueda** (encontrar elementos):
+
+### 38 e96eba77
+**Patrón de filtro** (seleccionar elementos):
+
+### 39 2597b9be
+**Patrón de diccionario** (agrupar):
+
+### 40 c8b11e3a
+## 🎓 Guía de preparación para el parcial
+
+### 41 a83cae74
+### Temas que abarca (semanas 1-6)
+
+### 42 a36f6119
+**Semanas 1-2:** fundamentos
+- Variables, tipos de datos, operadores
+- Condicionales (if/elif/else)
+- Manipulación de cadenas
+
+### 43 0104f6be
+**Semanas 3-4:** funciones
+- Definición y llamada de funciones
+- Parámetros y valores de retorno
+- Alcance y documentación
+
+### 44 9918f2bd
+**Semanas 5-6:** estructuras de datos
+- Bucles (for y while)
+- Listas y tuplas
+- Métodos y operaciones de listas
+
+### 45 0493f2cc
+### Cómo prepararte
+1. **Repasa todos los ejercicios**: asegúrate de poder resolverlos
+2. **Practica escribir funciones**: es una tarea común del examen
+3. **Domina los bucles**: debes poder escribirlos desde cero
+4. **Comprende las estructuras de datos**: sabe cuándo usar cada tipo
+5. **Resuelve problemas anteriores**: identifica los patrones de las preguntas
+
+### 46 8fc7645e
+### Recursos de estudio
+- Ejercicios del libro (¡con calificación automática!)
+- Tareas de programación
+- Ejemplos de las discusiones semanales
+- Horas de consulta del profesor
+
+### 47 de939495
+## 🚀 Para empezar
+
+### 48 138983a1
+**Continúa desde el Bloque 1:** [Semana 5: Bucles](../week05/overview.md)
+
+### 49 5f871339
+**O repasa:** [Bloque 1: Fundamentos](../block01/overview.md)
+
+### 51 7fd57d99
+**Recuerda:** las estructuras de datos no son solo sintaxis: son formas de pensar la información. Elegir la estructura correcta lo facilita todo.
+
+### 52 f6caeed9
+**¿Lista o listo para trabajar con datos?** ¡Vamos! 📊
+
+### 14 23b91065
+### [Semana 7: diccionarios](../week07/overview.md)
+- Pares clave-valor y operaciones con diccionarios
+- Métodos de los diccionarios (`.get()`, `.keys()`, `.values()`, `.items()`)
+- Diccionarios anidados
+- Comprensiones de diccionarios
+- Combinar diccionarios con listas
+- **EXAMEN PARCIAL** (abarca las semanas 1-6)
+
+### 17 38650031
+### Ejercicios interactivos
+- **Ejercicio 4**: bucles (semana 5)
+- **Ejercicio 5**: diccionarios (se asigna en la semana 7 y se entrega en la semana 8)
+
+### 18 d71b99ae
+### Tareas de programación
+- **Tarea 1**: procesamiento de datos con funciones (se entrega en la semana 6)
+
+### 19 bb2728dc
+### Evaluaciones
+- **EXAMEN PARCIAL** (semana 7)
+  - 90 minutos, en línea y supervisado en Canvas
+  - Abarca las semanas 1-6
+  - Fundamentos de programación, funciones, bucles, listas y tuplas
+
+### 32 f0aab367
+**Semana 5:** domina los bucles antes de seguir; todo los usa  
+**Semana 6:** practica los métodos de las listas hasta que te salgan solos  
+**Semana 7:** haz el examen parcial (semanas 1-6) y luego empieza con los diccionarios  
+
+### 41 ba50d1c9
+**Semanas 1-3:** fundamentos
+- Variables, tipos de datos, operadores
+- Métodos de cadenas, entrada y formato
+
+### 42 1bf77342
+**Semana 4:** lógica y funciones
+- Condicionales (if/elif/else)
+- Definir y llamar funciones
+- Parámetros, valores de retorno y docstrings
+
+### 43 8994edaf
+**Semanas 5-6:** bucles y estructuras de datos
+- Bucles (for y while)
+- Listas y tuplas
+- Métodos y operaciones de las listas
+
+### 45 49fabee2
+### Recursos de estudio
+- Ejercicios del libro (¡con calificación automática!)
+- Los ejercicios 1-4 y la tarea 1
+- Ejemplos de las discusiones semanales
+- Horas de consulta del profesor
+
+### 17 86f55723
+### Ejercicios interactivos
+- **Ejercicio 4**: bucles (se asigna en la semana 5 y se entrega el lunes de la semana 6)
+- **Ejercicio 5**: diccionarios (se asigna en la semana 7 y se entrega en la semana 8)
+
+### 18 efa33f19
+### Tareas de programación
+- **Tarea 1**: procesamiento de datos con funciones (se entrega el viernes de la semana 6)

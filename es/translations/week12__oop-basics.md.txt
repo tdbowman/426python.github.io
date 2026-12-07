@@ -1,0 +1,331 @@
+### 1 ea40ca57
+# Programación orientada a objetos en Python
+
+### 2 626b3f32
+## ¿Por qué clases?
+
+### 3 35b27ae5
+Imagina que llevas el registro de los libros de una biblioteca pequeña. Con lo que sabes hasta ahora, quizá recurras a listas paralelas:
+
+### 4 cb079d6d
+¿Quién escribió el segundo libro?
+
+### 5 c993a6ed
+Esto funciona hasta que deja de funcionar. Ordena una lista y las demás ya no coinciden. Inserta un libro en medio y tienes que acordarte de insertarlo en las cuatro. Agrega un quinto atributo y cada función que toca un libro necesita otro parámetro.
+
+### 6 02fe9847
+El problema es que los datos de un libro quedaron repartidos en cuatro lugares. Una **clase** te permite mantenerlos juntos:
+
+### 7 95d4471c
+Herbert
+
+### 8 d325a701
+Ahora un libro es una sola cosa. No puede desincronizarse consigo mismo.
+
+### 9 b0f26212
+Una **clase** es el plano. Un **objeto** (o *instancia*) es algo construido a partir de ese plano. `Book` es la clase; `dune` es un objeto.
+
+### 10 b3f8ec1d
+## Tu primera clase
+
+### 11 b8902d1f
+Buddy says Woof!
+
+### 12 a7b80c73
+Maisie says Woof!
+
+### 13 24571938
+Tres cosas en las que fijarte:
+
+### 14 40859ea7
+- `class Dog:`: por convención, los nombres de clase usan `CapitalCase` (mayúscula inicial en cada palabra)
+- `__init__` se ejecuta automáticamente cuando escribes `Dog(...)`
+- El primer parámetro de todo método es `self`
+
+### 15 15335207
+## `__init__` y `self`
+
+### 16 a51b5b32
+`__init__` es el **constructor**. Python lo llama por ti en el momento en que se crea un objeto, y su trabajo es preparar el estado inicial del objeto.
+
+### 17 1026b072
+cada estudiante nuevo empieza en cero
+
+### 18 932dc8f9
+imprime "Creating a student record for Ana"
+
+### 19 068d7618
+`self` es el objeto sobre el que se llamó el método. Cuando escribes `s.name`, Python pasa `s` como `self` tras bambalinas. Por eso escribes `def bark(self)` con un parámetro, pero llamas a `buddy.bark()` sin ninguno.
+
+### 20 f6586da6
+Asignar `self.name = name` guarda el valor **en el objeto**. Un simple `name = name` dentro de un método crea una variable local que desaparece cuando el método termina: uno de los errores más comunes de quien empieza con la POO.
+
+### 21 ada500ed
+### Valores predeterminados
+
+### 22 f5a035c0
+program y credits usan los valores predeterminados
+
+### 23 af3f6f10
+Undeclared
+
+### 24 7f171788
+## Atributos de instancia frente a atributos de clase
+
+### 25 80b9e940
+Un **atributo de instancia** pertenece a un objeto. Un **atributo de clase** lo comparten todos los objetos de esa clase.
+
+### 26 94e22b90
+atributo de clase: compartido
+
+### 27 f8a7a002
+atributo de instancia: uno por objeto
+
+### 28 639c43e3
+Canis familiaris
+
+### 29 fb6880af
+Canis familiaris: el mismo valor, una sola copia
+
+### 30 1e264b9b
+Buddy
+
+### 31 b22850ef
+Maisie: valores distintos
+
+### 32 b3042e71
+Los atributos de clase sirven para constantes y para contadores:
+
+### 33 811bd3ee
+cuántos robots existen
+
+### 34 e9a23cf1
+fíjate: Robot.count, no self.count
+
+### 35 f0215d56
+Nunca uses un valor mutable (una lista o un diccionario) como atributo de clase, salvo que quieras compartirlo. `history = []` a nivel de clase les da a *todos* los objetos la misma lista, y agregar algo desde un objeto lo cambia para todos. Pon el estado mutable en `__init__`: `self.history = []`.
+
+### 36 b05ea5f2
+## Métodos
+
+### 37 639fa701
+Un **método** es una función que vive en una clase y conoce el objeto sobre el que se llamó.
+
+### 38 0b70b6f8
+Los métodos pueden llamar a otros métodos del mismo objeto a través de `self`:
+
+### 39 46ea76e5
+3x4 rectangle, area 12
+
+### 40 3827adeb
+## `__str__`: objetos que se pueden imprimir
+
+### 41 b1c7cfed
+De forma predeterminada, imprimir un objeto te da algo inútil:
+
+### 42 893c68ee
+<__main__.Book object at 0x104f2e910>
+
+### 43 1b5b7072
+`__str__` le dice a Python cómo convertir tu objeto en texto legible:
+
+### 44 113fbc3b
+'Dune' by Herbert (1965)
+
+### 45 89879c90
+Reading 'Dune' by Herbert (1965)
+
+### 46 bcbec742
+Escribe un `__str__` para cada clase que crees. Toma treinta segundos y facilita muchísimo la depuración: cada `print()` empieza a decirte algo útil.
+
+### 47 b6d21399
+## Otros métodos especiales
+
+### 48 f0c6e641
+Los métodos con doble guion bajo en el nombre conectan tu clase con la sintaxis integrada de Python.
+
+### 49 279a4c96
+2      : gracias a __len__
+
+### 50 65c3ef6a
+True   : gracias a __contains__
+
+### 51 b2f2bdc4
+Study Mix (2 songs)
+
+### 52 fd75684f
+| Método | Permite |
+|--------|---------|
+| `__str__` | `print(obj)`, `str(obj)`, f-strings |
+| `__repr__` | Cómo se muestra el objeto en el intérprete y dentro de las listas |
+| `__len__` | `len(obj)` |
+| `__eq__` | `obj1 == obj2` |
+| `__contains__` | `item in obj` |
+| `__getitem__` | `obj[0]` |
+
+### 53 07eaf246
+## Herencia
+
+### 54 6b80bed7
+La herencia permite que una clase parta de otra clase y cambie solo lo que es distinto.
+
+### 55 5548ae4f
+días
+
+### 56 c547e9eb
+los DVD se prestan por una semana, no por tres
+
+### 57 0e4e863d
+`DVD` y `ReferenceBook` nunca definen `__init__` ni `__str__`: los heredan. Cada una **sobrescribe** solo el método que cambia.
+
+### 58 2309a5b6
+Esto es el **polimorfismo**: el bucle de arriba llama a `item.check_out()` sin saber ni importarle de qué clase es cada elemento. Cada objeto aporta su propio comportamiento.
+
+### 59 ae2c40e2
+### `super()`: ampliar en lugar de reemplazar
+
+### 60 3c6b7aa3
+Cuando una clase hija necesita todo lo que hace la clase padre *más* algo extra, llama a `super()`:
+
+### 61 f0f934e9
+ejecuta primero la preparación del padre
+
+### 62 5de4a32f
+y luego agrega lo nuestro
+
+### 63 74055aa2
+Tesla Model 3 — 272 mile range
+
+### 64 6593c7dd
+Tesla: atributo heredado
+
+### 65 60b3342f
+Si una clase hija define `__init__` y olvida llamar a `super().__init__(...)`, los atributos del padre nunca se crean, y más adelante obtienes un `AttributeError`, lejos de la causa real.
+
+### 66 a687f1dd
+## Encapsulamiento
+
+### 67 97d1e453
+Encapsular significa ocultar el interior de un objeto para que el código de fuera no pueda dejarlo en un estado no válido.
+
+### 68 a75bd2a4
+Python no tiene atributos realmente privados. En cambio, hay una convención: **un guion bajo al principio significa "interno, no lo toques".**
+
+### 69 0c78a097
+interno por convención
+
+### 70 725dce6a
+### Propiedades
+
+### 71 a2089465
+Una `@property` te permite ejecutar código cuando se lee o se escribe un atributo, sin dejar de usar la sintaxis normal de atributos:
+
+### 72 0e4dadd8
+20        : llama al getter
+
+### 73 7d65116c
+68.0      : calculado
+
+### 74 f3004d66
+llama al setter, que valida
+
+### 75 d6e4fb04
+77.0      : coherente automáticamente
+
+### 76 a3c58099
+ValueError: Below absolute zero
+
+### 77 ae951a5e
+La recompensa: `fahrenheit` nunca puede contradecir a `celsius`, porque no se guarda por separado.
+
+### 78 fd4dc891
+## Composición: objetos dentro de objetos
+
+### 79 10bf38eb
+La herencia dice que un DVD **es un** material de la biblioteca. La composición dice que una biblioteca **tiene** materiales. La mayoría de los diseños reales necesitan más composición que herencia.
+
+### 80 252d64af
+una lista de objetos LibraryItem
+
+### 81 df47fdd3
+Cuando dudes entre las dos, dilo en voz alta. "Un DVD **es un** material de la biblioteca": herencia. "Una biblioteca **tiene** materiales": composición. Si ninguna de las dos oraciones suena bien, probablemente quieras una función sencilla.
+
+### 82 a14b520b
+## Diseñar una clase
+
+### 83 eed921e9
+Antes de escribir `class`, responde cuatro preguntas:
+
+### 84 9edc1245
+1. **¿Qué es esta cosa?** Un sustantivo. `Book`, `Robot`, `Playlist`; no `BookManagerHelper`.
+2. **¿Qué sabe?** Eso se convierte en los atributos que se ponen en `__init__`.
+3. **¿Qué puede hacer?** Eso se convierte en los métodos.
+4. **¿Qué debe cumplirse siempre?** Un saldo nunca es negativo; una temperatura nunca está por debajo del cero absoluto. Hazlo cumplir en el setter o en el método.
+
+### 85 c14f9e53
+Si una clase solo tiene datos y ningún comportamiento, quizá te sirva mejor un diccionario. Si solo tiene comportamiento y ningún dato, quizá te sirva mejor una función. Las clases valen la pena cuando los datos y el comportamiento van juntos.
+
+### 86 4f0cb2d8
+## Ejemplo práctico: una búsqueda en el catálogo
+
+### 87 ae142d9d
+Todo lo anterior, en un programa pequeño:
+
+### 89 148d2520
+Catalog holds 3 records
+
+Herbert, Frank (1965). Dune.
+Carson, Rachel (1962). Silent Spring.
+
+### 90 a1ab747c
+## Mirando hacia adelante: tu robot es un objeto
+
+### 91 edf13947
+El Bloque 4 te pide construir un robot virtual. Todo lo de esta página es lo que lo hace posible:
+
+### 92 380f2e90
+lo que sabe: su posición
+
+### 93 a40e3e65
+y su propio historial
+
+### 94 1609219e
+lo que puede hacer
+
+### 95 55b11a17
+Robot at (1, 1) facing east
+
+### 96 fb6da26a
+Un robot es un objeto de manual: tiene un estado que cambia con el tiempo, un comportamiento que depende de ese estado y una tarea que sería un tormento escribir con variables sueltas.
+
+### 97 615b241f
+## Errores comunes
+
+### 98 e3174049
+| Error | Síntoma | Solución |
+|---------|---------|-----|
+| Olvidar `self` al definir un método | `TypeError: takes 0 positional arguments but 1 was given` | `def method(self):` |
+| Escribir `name = name` en lugar de `self.name = name` | El atributo no existe después | Asígnalo a `self` |
+| Atributo de clase mutable (`items = []`) | Todos los objetos comparten una lista | Ponlo en `__init__` |
+| `__init__` de la clase hija sin `super().__init__()` | `AttributeError` en los atributos heredados | Llama primero a `super()` |
+| Sin `__str__` | `<object at 0x7f...>` al imprimir | Agrega `__str__` |
+| Heredar cuando querías composición | Jerarquías incómodas y profundas | Di en voz alta "es un" o "tiene un" |
+
+### 100 5c6fee88
+**Qué hacen aquí las herramientas de IA.** La IA genera clases rápidamente, a veces jerarquías elaboradas donde bastaría un diccionario y una función.
+
+### 101 602e2245
+**Lo que necesitas saber para revisarlas.** Cuándo ayuda una clase, qué hacen `self` y `__init__`, y la trampa del argumento predeterminado mutable (`def __init__(self, books=[])`).
+
+### 102 36ffac61
+**Pruébalo.** Pídele a una IA una clase `Patron` que guarde una lista de libros prestados. Crea dos usuarios y préstale un libro a uno. ¿El otro usuario también lo "tiene"? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 104 1628f086
+✅ **Clase**: un plano; **objeto**: algo construido a partir de él
+✅ **`__init__`**: se ejecuta al crear el objeto y prepara su estado inicial
+✅ **`self`**: el objeto sobre el que se llamó el método
+✅ **Atributos de instancia frente a atributos de clase**: uno por objeto o compartidos
+✅ **`__str__`**: hace que tus objetos se puedan imprimir
+✅ **Herencia + `super()`**: reutiliza al padre y sobrescribe lo que cambia
+✅ **Propiedades**: validan al asignar y calculan al leer
+✅ **Composición**: "tiene un" suele ser más acertado que "es un"

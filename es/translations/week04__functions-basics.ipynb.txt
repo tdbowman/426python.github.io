@@ -1,0 +1,261 @@
+### 1 14f7814e
+# Funciones
+
+### 2 dbd1c936
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week04/functions-basics.ipynb)
+
+### 3 ce2efae6
+Abajo repasamos las funciones. Pero empecemos por los conceptos y la sintaxis importantes que hemos aprendido hasta ahora...
+
+### 4 e1b69899
+# -- Primero, repasamos --
+
+### 5 652bf1d2
+## Scripts (código)
+
+### 6 1326a545
+Primero, hablemos de lo que creas cuando escribes desde unas pocas hasta muchas líneas de código. Estás creando un programa, o script, que cumplirá una o varias tareas.
+
+### 7 97d746bb
+- El código siempre debe seguir las pautas de PEP8.
+- Usa los comentarios de forma adecuada. Incluye siempre algunos comentarios.
+- NO escribas líneas de código de más de 79 caracteres, ¡comentarios incluidos!
+
+### 8 0d549462
+- Incluye siempre el shebang en la primera línea del código:   _#!/usr/bin/env python_
+- Incluye siempre la declaración UTF-8 en la segunda línea del código:  _\# -*- coding: utf-8 -*-_
+- Agrega siempre, al principio del script y después del shebang y la declaración UTF-8, la información adecuada: autor, fecha y propósito del script
+- Pon siempre los módulos o bibliotecas que importas al principio del código
+- Pon siempre las variables estáticas (constantes) al principio del código, después de los imports
+- Pon siempre las funciones definidas por el usuario al principio del código, después de las variables estáticas
+
+### 9 f4c5d9be
+Siempre conviene ser __CONSTANTE__ al escribir tus programas. Si eres constante, no te costará saber qué hace algo aunque lleves un año sin mirar tu código. Además, ayuda a las personas con quienes compartes tu código a trabajar con el script. Lo que estamos haciendo es crear una plantilla que siempre podremos usar. Los metadatos del comentario al principio del script son importantes. Claro que esto es solo un ejemplo: no SIEMPRE vas a querer o necesitar la variable PI, el módulo datetime o la sencilla función addition()...
+
+### 10 67bfa90d
+... por ejemplo:
+
+### 11 210e90dc
+-*- coding: utf-8 -*-
+
+### 12 7c68df0b
+MÓDULOS/BIBLIOTECAS/CLASES IMPORTADOS #
+
+### 13 9006b83e
+VARIABLES ESTÁTICAS (constantes) al principio del código, después de los comentarios, el shebang y la declaración UTF-8 #
+
+### 14 d4064756
+FUNCIONES DEFINIDAS POR EL USUARIO #
+
+### 15 409288c7
+Aquí usamos los parámetros que recibe la función
+
+### 16 64fb4828
+los SUMAMOS y DEVOLVEMOS el valor.
+
+### 17 aec7a4ab
+CÓDIGO BÁSICO A CONTINUACIÓN... #
+
+### 18 c50197ee
+## Variables
+
+### 19 222c682b
+Si quiero comprobar que mi nueva variable 'foo' tiene el valor "Timothy", puedo usar la función print() para imprimirla o escribir el nombre de la variable y se me muestra la salida. En la consola iPython de Spyder, ¡también puedo mirar la pestaña VARIABLE EXPLORER! No lo olvides.
+
+### 21 b675a4a1
+## Entrada
+
+### 22 80739140
+Recordarás que puedes obtener datos de quienes usan tu código con la función integrada input(). ¡Recuerda que todo lo que recibes de input() es una CADENA! Así que, si esperas un entero, un float o un valor booleano, tendrás que convertir los datos o hacer comprobaciones para asegurarte de que lo que recibes del usuario es realmente lo que esperas.
+
+### 23 1c33507a
+Piensa en los formularios web y en las comprobaciones que deben hacerse para asegurar que el usuario da la información correcta. Por ejemplo, si un formulario web pide un código postal, el script que procesa la entrada debe comprobar que lo escrito tenga cierto formato (por ejemplo, un código postal básico de EE. UU. son 5 dígitos).
+
+### 24 363554e7
+## Tipos de datos básicos
+
+### 25 caa71892
+### Enteros
+
+### 26 3dbc88d4
+En Python no hay límite para la longitud de un entero. Solo recuerda que un entero es un número sin parte decimal. El entero de Python es de tipo `<class 'int'>`
+
+### 27 21baf025
+### Números de punto flotante
+
+### 28 8c7206fd
+Un número de punto flotante es un número con punto decimal. Puedes usar notación científica con el carácter 'e' o 'E' seguido de un entero positivo o negativo. El float de Python es de tipo `<class 'float'>`
+
+### 29 a688188a
+### Booleanos
+
+### 30 891ce8d8
+Los objetos de tipo booleano solo pueden tener uno de dos valores: `True` o `False`. El booleano de Python es de tipo `<class 'bool'>`
+
+### 31 23b3a2a4
+### Cadenas
+
+### 32 09812458
+Las cadenas son simplemente secuencias de caracteres. No hay límite para la longitud de una cadena. Una cadena también puede estar vacía, como `''`. Los literales de cadena se escriben con comillas simples o dobles; uses las que uses, ¡sé constante! La cadena de Python es de tipo `<class 'str'>`. Ten en cuenta que existen secuencias de escape que impiden que Python interprete un carácter como parte del código ejecutable. Consulta: https://realpython.com/python-data-types/#escape-sequences-in-strings (en inglés)
+
+### 33 0f9fbf1d
+### Conversión (obligar a Python)
+
+### 34 b736f027
+En Python puedes convertir tipos de datos, y es muy útil. Como dijimos arriba sobre input(), todo lo que escribe el usuario se trata como una cadena. Por eso quizá necesites convertir algo como un código postal en un entero si quieres hacerle alguna prueba para asegurarte de que es válido.
+
+### 35 fa79fffb
+Puedes usar str(), int(), float() y otros tipos (que todavía no hemos visto).
+
+### 36 8065ceef
+# Lógica básica
+
+### 37 4f1cc4e2
+## if else
+
+### 38 d8cc6c7b
+- Con if/else le pides a Python que evalúe una afirmación concreta para ver si es VERDADERA (TRUE)
+    - Si la afirmación es TRUE, se ejecuta el código indentado
+    - Si la afirmación es FALSE, se salta ese código y se ejecuta el código del 'else'
+
+### 39 08e85647
+"mayor que 30" es la afirmación que comprobamos aquí
+
+### 40 fa935599
+## if elif else
+
+### 41 f9c3d641
+Podemos comprobar varias afirmaciones agregando 'elif' entre nuestro 'if' y nuestro 'else'.
+
+### 42 cab7f767
+¿tienen estas variables el MISMO valor (==)?
+
+### 43 14f7814e
+# Funciones
+
+### 44 434a54be
+### ¿Qué es una función en Python?
+
+### 45 85cc6e1d
+Una función es simplemente un conjunto de instrucciones que se puede ejecutar *fácilmente* muchas veces en tu código. Cuando hablamos de funciones en la programación con Python, queremos pensar en qué podemos reutilizar en nuestro código y qué nos resulta útil. Podemos definir nuestros propios módulos, que no son más que definiciones de las funciones que hemos creado. Esto es **sumamente** útil, porque significa que no tenemos que *reinventar la rueda* (como se dice) cada vez que queremos hacer algo parecido. Piensa que las funciones integradas en el núcleo de Python son lo mismo: conjuntos de código que podemos reutilizar una y otra vez. Queremos [modularidad](https://es.wikipedia.org/wiki/Programaci%C3%B3n_modular) en nuestro código.
+
+### 46 5e2d9788
+### Funciones definidas por el usuario
+
+### 47 59519564
+A estas alturas ya deberías saber cómo definir una función propia. La sintaxis es fácil de recordar y muy directa.
+
+### 48 d2aba2f2
+######################################################################################################
+
+### 49 97bddae2
+Una función nueva llamada 'hello' sin parámetros; usamos 'def' y luego el nombre de la función,
+
+### 50 774fd82b
+seguido de paréntesis de apertura y cierre y dos puntos. Luego indentamos todas las instrucciones que queremos
+
+### 51 586852a1
+incluir en la función.
+
+### 52 0b56603c
+En este ejemplo la función no requiere argumentos (ni parámetros)
+
+### 53 a2961d28
+porque no hay nada dentro de los paréntesis.
+
+### 55 641ded78
+ejecuta la función
+
+### 56 485b382c
+separador
+
+### 57 e296f02f
+Una función con un argumento 'num'
+
+### 59 0e37009d
+Una función con un argumento 'num' y un -->> valor predeterminado
+
+### 60 dbeaa52c
+usa el valor predeterminado
+
+### 62 5e0ff40d
+Una función con dos argumentos, ambos con valores predeterminados
+
+### 64 7ba4cfbb
+## Docstrings en las funciones definidas por el usuario
+
+### 65 33ae8cd3
+Fíjate en los docstrings """ ... """ justo después de definir nuestras funciones arriba. Son formas de escribir docstrings para nuestras funciones. No me importa qué estilo uses para escribirlos, pero quiero que seas constante (como en todo lo que hacemos).
+
+### 66 5ae84cb8
+#### ¿Por qué usamos docstrings en nuestras funciones?
+
+### 67 8e7fd5fc
+Ponemos docstrings en nuestras funciones para:
+
+### 68 953e85bb
+1. Documentar lo que hacemos
+2. Permitir que cualquiera que use nuestra función en su código vea rápidamente qué espera y qué devuelve
+
+### 69 65c47648
+#### Mira los resultados de abajo:
+Cuando uso la función integrada help(), muestra el docstring que escribí dentro de mi función add_two_nums(). ¡Esto es muy útil para quienes programan!
+
+### 71 807e4eb1
+**Qué hacen aquí las herramientas de IA.** La IA escribe funciones completas a partir de una descripción de una línea.
+
+### 72 72aff9d2
+**Lo que necesitas saber para revisarlas.** Los parámetros, los valores de retorno frente a imprimir, los valores predeterminados y probar casos límite como una lista vacía o el cero.
+
+### 73 f7eb24ed
+**Pruébalo.** Pídele a una IA una función que promedie una lista de calificaciones. Llámala con una lista vacía. ¿Qué pasa, y qué debería pasar? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 70 b4eea8ca
+## Crear datos de prueba con `random`
+
+### 71 99ff8a28
+Es más fácil confiar en una función cuando puedes darle muchos datos. Escribir 30 números a mano es lento y aburrido, así que los programas suelen *generar* los datos de prueba. El módulo `random` que viene con Python hace exactamente eso. (La tarea 1 te pide generar así una lista de temperaturas).
+
+### 72 74691740
+`import random` carga el módulo. Aprenderás mucho más sobre los módulos en la semana 8; por ahora, `random.` seguido del nombre de una función es todo lo que necesitas:
+
+### 73 3f6d0888
+| Función | Qué te da |
+|---|---|
+| `random.randint(a, b)` | Un número entero de `a` a `b`, **incluido** `b` |
+| `random.uniform(a, b)` | Un número decimal entre `a` y `b` |
+| `random.choices(options, k=n)` | Una lista de `n` elecciones de `options` (se pueden repetir) |
+| `random.seed(n)` | Hace que los números "aleatorios" sean los mismos cada vez que ejecutas la celda |
+
+### 74 ec0c2757
+los mismos números en cada ejecución, así tus resultados se pueden repetir
+
+### 75 d8eddf45
+como tirar un dado
+
+### 76 597c7b3f
+### Una lista completa de una vez
+
+### 77 171633b0
+`random.choices()` construye una lista en una sola línea. `range(-10, 41)` significa todos los números enteros de -10 a 40, y `k=30` pide 30 de ellos:
+
+### 78 996e78d3
+¿Quieres decimales en lugar de enteros? Esta línea usa una *comprensión de listas* y un bucle `for`, que aprenderás bien en las semanas 5 y 6. Por ahora puedes copiar el patrón: llama a `random.uniform()` 30 veces y redondea cada resultado a un decimal.
+
+### 79 386ba07c
+### Prueba tu función con datos que puedas comprobar a mano
+
+### 80 4c6203a5
+Los datos aleatorios sirven para *ejercitar* una función, pero con solo mirar no sabes si la respuesta es correcta. Así que prueba primero con una lista pequeña cuya respuesta ya conoces, y después ejecútala con la lista aleatoria.
+
+### 81 4f0fd6c5
+1. Una lista cuya respuesta conocemos
+
+### 82 1b1f5fbb
+se espera: 3 readings, from 3 to 7
+
+### 83 331600a5
+2. Después, los datos generados
+
+### 84 2c11261b
+Si tu resultado cambia cada vez que ejecutas el notebook, comprueba que `random.seed()` se ejecute **antes** de la línea que crea la lista. Sin semilla, quien califica (o tú mismo, la semana que viene) obtiene números distintos cada vez.

@@ -1,0 +1,160 @@
+### 1 09b579dd
+# Semana 6: Listas y tuplas
+
+### 3 39fc1b34
+¡Te damos la bienvenida a la semana 6! Las listas y las tuplas son estructuras de datos fundamentales de Python. Te permiten guardar colecciones de datos y trabajar con ellas de forma eficiente.
+
+### 4 42d22406
+## Mira: listas y tuplas
+
+### 5 3c778e39
+**Animación de la semana 6 (1:16).** Colecciones que puedes cambiar y colecciones que no. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
+
+### 7 459650b1
+**Las listas cambian**
+
+### 8 a528eedc
+- Una lista guarda elementos en orden, entre corchetes.
+- Ahora titles se refiere a una lista de dos cadenas.
+- Las listas son mutables: puedes cambiarlas después de crearlas. `.append()` agrega un elemento al final.
+- La misma lista, ahora con tres elementos.
+
+### 9 b2f88421
+**Ordénala**
+
+### 10 da08e4f8
+- Ordenemos los títulos y guardemos el resultado en ranked.
+- titles ya está ordenada, ¡pero ranked vale None! `.sort()` cambia la lista en su lugar y devuelve None.
+- Es la misma trampa que print frente a return en la semana 4: si no hay valor de retorno, hay None.
+- `sorted()` es distinto: deja intacta la original y devuelve una lista nueva ordenada.
+- Ahora ranked guarda la copia ordenada, y titles conserva su orden original.
+
+### 11 630e4d39
+**Las tuplas no cambian**
+
+### 12 c34cc433
+- Una tupla usa paréntesis. Las tuplas son inmutables: una vez creadas, no pueden cambiar. Sirven para un registro fijo, como el nombre y el código postal de una sucursal.
+- Leerlas funciona igual que con una lista. Los índices empiezan en 0, así que `branch[0]` es el primer elemento.
+- ¿Pero qué pasa si intentamos cambiar un elemento?
+- Python se niega. Para eso sirve una tupla: el registro se queda exactamente como se creó.
+
+### 13 3cb7c5bc
+**Idea clave:** las listas son mutables; las tuplas, inmutables. Cambia una lista en su lugar con métodos como `.append()` y `.sort()`, que devuelven None. Usa `sorted()` para obtener una lista nueva, y una tupla para un registro que no debe cambiar.
+
+### 16 df3b5d73
+- Crear y manipular listas
+- Usar los métodos de listas (append, insert, remove, pop, etc.)
+- Rebanar listas para extraer partes
+- Ordenar e invertir listas
+- Comprender cuándo las listas son mutables
+- Crear y usar tuplas
+- Saber cuándo usar tuplas o listas
+- Combinar listas y tuplas con bucles
+- Usar listas por comprensión (introducción)
+
+### 18 9434ac02
+1. **Lo básico de las listas**
+   - Crear listas
+   - Acceder a los elementos (índices)
+   - Rebanar listas
+   - Mutabilidad de las listas
+
+### 19 093fc05b
+2. **Métodos de listas**
+   - Agregar: `append()`, `insert()`, `extend()`
+   - Quitar: `remove()`, `pop()`, `clear()`
+   - Organizar: `sort()`, `reverse()`
+   - Buscar: `index()`, `count()`
+
+### 20 9a1fe16a
+3. **Trabajar con listas**
+   - Recorrer listas con bucles
+   - Listas por comprensión
+   - Listas anidadas
+   - Copiar listas (copia superficial frente a copia profunda)
+
+### 21 658d52e7
+4. **Tuplas**
+   - Crear tuplas
+   - Inmutabilidad de las tuplas
+   - Desempaquetado de tuplas
+   - Cuándo usar tuplas o listas
+
+### 22 c58e2767
+5. **Aplicaciones prácticas**
+   - Guardar datos relacionados
+   - Procesar colecciones
+   - Manejar datos ordenados
+   - Devolver varios valores desde una función
+
+### 25 a9e31da5
+- **Ejercicio 4**: se entrega esta semana
+- **Discusión semanal**: participa en el foro
+
+### 27 3d0052df
+**Obligatorias:**
+- Mastrodomenico, R. (2022): capítulos 7 y 8
+   - Parker: capítulo 3
+   - Speight: capítulo 8
+   - Repasa los materiales del curso
+
+### 28 7f6333f2
+**Recomendadas (en inglés):**
+- [W3Schools - Python Lists](https://www.w3schools.com/python/python_lists.asp)
+- [W3Schools - Python Tuples](https://www.w3schools.com/python/python_tuples.asp)
+- [Real Python - Lists and Tuples](https://realpython.com/python-lists-tuples/)
+
+### 30 a9ffed74
+**Las listas son mutables** (se pueden cambiar).
+**Las tuplas son inmutables** (no se pueden cambiar).
+
+### 31 8025a86b
+Usa listas cuando necesites modificar los datos.
+Usa tuplas cuando los datos no deban cambiar.
+
+### 32 4134ac64
+### Listas frente a tuplas
+
+### 33 a3013353
+**Listas:**
+- Mutables: puedes agregar, quitar y cambiar elementos
+- Corchetes: `[1, 2, 3]`
+- Ocupan más memoria y son algo más lentas
+- Úsalas para colecciones que cambian
+
+### 34 1fc52b9e
+**Tuplas:**
+- Inmutables: no se pueden cambiar después de crearlas
+- Paréntesis: `(1, 2, 3)`
+- Ocupan menos memoria y son algo más rápidas
+- Úsalas para datos fijos, valores de retorno de funciones y claves de diccionario
+
+### 36 310cbdc3
+Esta semana crearás programas que:
+- Manejan listas de compras
+- Procesan calificaciones de estudiantes
+- Organizan colecciones de datos
+- Llevan un inventario
+- Analizan secuencias
+
+### 38 d3fb55b0
+1. **Practica con los índices**: ¡recuerda que empiezan en 0!
+2. **Prueba los métodos**: experimenta con cada método de listas
+3. **Usa bucles**: las listas y los bucles funcionan muy bien juntos
+4. **Comprende la mutabilidad**: sabe cuándo los cambios afectan a la original
+5. **Elige con cuidado**: escoge listas o tuplas según lo que necesites
+
+### 39 1e76bd48
+¡Empecemos con [Lo básico de las listas](lists-basics.md)!
+
+### 41 80bc4d37
+El código de listas que escribe la IA suele funcionar. Saber la diferencia entre una copia y un segundo nombre para la misma lista es la forma de detectar las veces en que no funciona. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 25 8800397b
+- **Tarea 1**: se entrega esta semana (procesamiento de datos con funciones)
+- **Discusión semanal**: participa en el foro
+
+### 25 3b63f797
+- **Ejercicio 4**: se entrega el lunes (de la semana 5)
+- **Tarea 1**: se entrega el viernes de esta semana (procesamiento de datos con funciones)
+- **Discusión semanal**: participa en el foro

@@ -59,7 +59,7 @@ Data is everywhere—in files, databases, APIs, and user input. Block 2 teaches 
 - Nested dictionaries
 - Dictionary comprehensions
 - Combining dictionaries with lists
-- **MIDTERM EXAM** (covers Blocks 1-2)
+- **MIDTERM EXAM** (covers Weeks 1-6)
 
 **Key Concept:** Dictionaries connect related information using meaningful keys
 
@@ -68,24 +68,17 @@ Data is everywhere—in files, databases, APIs, and user input. Block 2 teaches 
 ## 📝 Assignments in This Block
 
 ### Interactive Exercises
-- **Exercise 4** - Loop the Loop
-- **Exercise 5** - Dictionary Delve 
+- **Exercise 4** - Loops (assigned Week 5, due Monday of Week 6)
+- **Exercise 5** - Dictionaries (assigned Week 7, due Week 8)
 
 ### Programming Assignments
-- **Assignment 2**
-  - Apply data structures to real problems
-  - Work with files and structured data
-
-### Projects
-- **Group Project Idea** 
-  - Propose a data-driven project
-  - Form teams and plan approach
+- **Assignment 1** - Data Processing with Functions (due Friday of Week 6)
 
 ### Assessments
-- **MIDTERM EXAM** 
-  - Covers Blocks 1-2 (Weeks 1-6)
-  - Programming fundamentals
-  - Data structures and loops
+- **MIDTERM EXAM** (Week 7)
+  - 90 minutes, online and proctored in Canvas
+  - Covers Weeks 1-6
+  - Programming fundamentals, functions, loops, lists and tuples
 
 ---
 
@@ -143,7 +136,7 @@ Block 3 connects to external systems. You'll need to:
 
 **Week 5:** Master loops before moving on—everything uses them  
 **Week 6:** Practice list methods until they're second nature  
-**Week 7:** Prepare for midterm by reviewing Blocks 1-2  
+**Week 7:** Take the midterm (Weeks 1-6), then start dictionaries  
 
 ### Study Habits
 1. **Work with real data** - Download CSV files, process text files
@@ -189,17 +182,16 @@ for item in items:
 
 ### Topics Covered (Weeks 1-6)
 
-**Week 1-2:** Foundations
+**Weeks 1-3:** Foundations
 - Variables, data types, operators
+- String methods, input, and formatting
+
+**Week 4:** Logic and Functions
 - Conditionals (if/elif/else)
-- String manipulation
-
-**Week 3-4:** Functions
 - Function definition and calls
-- Parameters and returns
-- Scope and documentation
+- Parameters, returns, and docstrings
 
-**Week 5-6:** Data Structures
+**Weeks 5-6:** Loops and Data Structures
 - Loops (for and while)
 - Lists and tuples
 - List methods and operations
@@ -213,7 +205,7 @@ for item in items:
 
 ### Study Resources
 - Textbook exercises (with auto-grading!)
-- Programming assignments
+- Exercises 1-4 and Assignment 1
 - Weekly discussion examples
 - Instructor office hours
 

@@ -84,10 +84,11 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
-- **Install Anaconda** - Complete before first class
-- **Create GitHub Account** - Submit username to Canvas
-- **Intro Video** - Record and post a brief introduction
-- **Exercise 1** - Basic variables and print statements
+- **Intro Survey** - Due this week
+- **Intro Video** - Record and post a brief introduction (due Week 2)
+- **Exercise 1** - Variables and Naming (due Week 2)
+- **Set up your tools** - Anaconda (Jupyter Notebook), VS Code, or Google Colab before Week 2
+- **GitHub account** - Create a free account at github.com (listed under Required Materials in the syllabus)
 - **Weekly Discussion** - Participate in the discussion forum
 
 ## Readings
@@ -100,6 +101,10 @@ All assignments are due by 11:59 PM on the specified date in Canvas
 **Recommended:**
 - [Real Python: Jupyter Notebook Introduction](https://realpython.com/jupyter-notebook-introduction/)
 - [PEP 8 Style Guide](https://www.python.org/dev/peps/pep-0008/)
+
+## 🤖 Foundations First: AI and This Week
+
+AI assistants are built into Jupyter, Colab, and VS Code. Knowing how cells and variables work is how you tell whether their code will run, and why. This week's chapters end with an **AI check**.
 
 ## What's Next?
 

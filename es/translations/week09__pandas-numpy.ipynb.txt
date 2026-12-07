@@ -1,0 +1,192 @@
+
+
+### 1 1061eba2
+# Análisis de datos con Pandas y NumPy
+
+### 2 9264677d
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week09/pandas-numpy.ipynb)
+
+### 3 8fb4b904
+**Tema:** cargar un CSV en un DataFrame, encontrar y corregir datos desordenados, estadística con NumPy y redactar lo que encontraste
+
+### 4 af42a16e
+El módulo `csv` lee un archivo fila por fila, y los bucles los escribes tú. **pandas** lee el archivo completo en una tabla llamada **DataFrame** y te da cientos de herramientas listas para usar con ella. **NumPy** es la biblioteca de cálculo numérico sobre la que está construido pandas. Juntos son la forma en que se hace la mayor parte del análisis de datos en Python, y son lo que te pide usar la tarea 2.
+
+### 5 d7737b0d
+Este capítulo sigue el camino que recorre todo análisis real:
+
+### 6 68466218
+1. **Cargar** los datos y mirarlos.
+2. **Encontrar** lo que está mal (los datos reales siempre llegan con problemas).
+3. **Limpiarlos** y anotar cada decisión.
+4. **Analizarlos** con NumPy y pandas.
+5. **Informar** de lo que encontraste y de aquello de lo que no estás seguro.
+
+### 7 8923b4db
+pandas y NumPy vienen con Anaconda y ya están instalados en Google Colab. Ejecuta las celdas en orden.
+
+### 8 a90353b9
+## Paso 0: crear un archivo de ejemplo desordenado
+
+### 9 99fd801a
+Para que este notebook funcione en cualquier lugar, la celda siguiente **crea** un CSV de registros de circulación de una biblioteca: una fila por título, con su sucursal, formato, año de publicación y préstamos de este año. A propósito, incluye los tipos de problemas que tienen los archivos reales:
+
+### 10 9d9a2ab5
+- nombres de sucursal escritos de forma inconsistente (`Main`, `main `, `MAIN`)
+- números guardados como texto, incluidos `n/a` y celdas vacías
+- valores que faltan
+- algunas filas duplicadas
+
+### 11 cb175cd4
+En la tarea 2 usarás tu propio conjunto de datos; en ese caso, sáltate este paso.
+
+### 12 40e5f597
+tres filas duplicadas
+
+### 13 2345ecf6
+## Paso 1: cargar los datos y mirarlos
+
+### 14 d8195e69
+`pd.read_csv()` lee el archivo completo en un DataFrame. Antes de hacer cualquier otra cosa, **mira**: ¿qué tamaño tiene, cuáles son las columnas y qué tipo le dio pandas a cada una?
+
+### 15 20c936e8
+| Herramienta | Qué te dice |
+|---|---|
+| `df.head()` | Las cinco primeras filas |
+| `df.shape` | (filas, columnas) |
+| `df.info()` | El tipo de cada columna y cuántos valores tiene |
+| `df.describe()` | Cantidad, media, mínimo, máximo y más para las columnas numéricas |
+
+### 16 b2410340
+Lee `info()` con atención. `checkouts` debería ser un número, pero pandas lo guardó como texto (`object` o `str`), porque algunas celdas dicen `n/a` o tienen espacios. `year` llegó como decimal (`float64`), porque un valor que falta obliga a pandas a usar un tipo que pueda guardar "nada" (`NaN`). Son pistas, no errores: te dicen qué tienes que limpiar.
+
+### 17 b13de76a
+## Paso 2: encontrar los problemas
+
+### 18 af6c5c9d
+Tres preguntas que hay que hacerle a todo conjunto de datos:
+
+### 19 7338c846
+1. ¿Qué falta?
+
+### 20 99c3795b
+2. ¿Hay filas duplicadas exactas?
+
+### 21 b5062582
+3. ¿Son coherentes las etiquetas de las categorías?
+
+### 22 cd1d9f34
+`value_counts()` deja ver enseguida el problema de las sucursales: una biblioteca, tres formas de escribirla. Si ahora agruparas por sucursal, "Main" quedaría dividida en tres y todos los totales estarían mal.
+
+### 23 91ce683f
+## Paso 3: limpiar y anotar cada decisión
+
+### 24 49af23bf
+Trabaja sobre una copia, para que el original siga disponible para comparar. Cada paso de abajo corrige un problema, y el comentario dice **por qué**. Ese hábito es lo que la tarea 2 quiere decir con "explica en tus comentarios qué estaba mal y qué hiciste al respecto".
+
+### 25 ac6cb5f8
+Duplicados: el mismo item_id aparece dos veces, así que las filas de más son errores de copia.
+
+### 26 a937e373
+Nombres de sucursal: quita los espacios sobrantes y usa una sola forma de mayúsculas.
+
+### 27 fc402777
+Préstamos: convierte el texto en números. errors="coerce" convierte todo lo que
+
+### 28 a3e7ab0d
+no sea un número ("n/a", vacío) en NaN en lugar de fallar.
+
+### 29 3a65445a
+### Valores que faltan: ¿eliminarlos o rellenarlos?
+
+### 30 e84f0d0f
+No hay una respuesta correcta automática. Depende de lo que signifique el valor que falta:
+
+### 31 ede592a3
+- **Elimina la fila** (`dropna`) cuando el valor es esencial para tu pregunta y no puedes saberlo. Aquí, un título con préstamos desconocidos no puede contar para los totales de préstamos.
+- **Rellénalo** (`fillna`) solo cuando puedas justificar el valor. Rellenar los préstamos que faltan con 0 afirmaría que esos ejemplares nunca se prestaron, y eso no lo sabemos.
+- **Déjalo** cuando la columna no forma parte de tu pregunta. Que falte `year` no afecta a los préstamos por sucursal.
+
+### 32 75085347
+Elijas lo que elijas, **infórmalo**: cuántas filas eliminaste y por qué.
+
+### 33 9964e2db
+## Paso 4: analizar con NumPy y pandas
+
+### 34 339416b8
+Las funciones de NumPy trabajan con una columna entera de una vez, sin bucle. `.to_numpy()` le pasa una columna a NumPy como un arreglo (*array*):
+
+### 35 3a50d0e0
+La **media** y la **mediana** responden de forma distinta a "¿qué es lo típico?". Cuando unos pocos ejemplares se prestan mucho más que el resto, la media sube y la mediana es el resumen más justo. La **desviación estándar** dice cuánto se dispersan los valores.
+
+### 36 db5f8a81
+### Hazles preguntas a los grupos
+
+### 37 f63df3d5
+`groupby` divide la tabla según una columna y resume cada grupo. Es el movimiento que encuentra las diferencias que oculta un solo promedio (el capítulo de la semana 14, *¿A quién sirve tu código?*, muestra por qué importa).
+
+### 38 2665d3ae
+### Filtrar con una condición
+
+### 39 889a0872
+Una comparación sobre una columna da `True`/`False` para cada fila (una **máscara booleana**). Ponla dentro de `[ ]` para quedarte solo con las filas `True`:
+
+### 40 428fde92
+### ¿Circulan menos los títulos más antiguos?
+
+### 41 2e1ced74
+`np.corrcoef` da la **correlación** entre dos columnas: cerca de 1 significa que suben juntas, cerca de -1 que una baja cuando la otra sube, y cerca de 0 que no hay una relación en línea recta. Para esta pregunta hay que dejar fuera las filas sin año:
+
+### 42 47e46939
+Con datos de ejemplo aleatorios, espera una correlación cercana a 0. Con datos reales, recuerda que correlación no es causa: los títulos más nuevos pueden circular más porque se exhiben más, no por ser más nuevos.
+
+### 43 98c7c39b
+## Paso 5: informar de lo que encontraste
+
+### 44 430481ef
+La última celda de un análisis es texto, no código. Un lector que nunca haya visto los datos debería poder seguirlo. Usa cuatro partes breves:
+
+### 45 4baa102a
+1. **Qué miré.** El conjunto de datos, de dónde salió y cuántas filas tiene.
+2. **Qué hice.** Cada paso de limpieza y cuántas filas afectó.
+3. **Qué encontré.** Dos o tres hallazgos, cada uno con su número.
+4. **De qué no estoy seguro.** Datos que faltan, grupos pequeños, cosas que los datos no pueden decirte.
+
+### 46 3a192b17
+Aquí tienes un ejemplo, escrito a partir de los resultados de arriba (el informe impreso queda en inglés). Fíjate en que da números y en que es honesto sobre los límites.
+
+### 47 2df6eabd
+## Usar tus propios datos
+
+### 48 12e3e14a
+`pd.read_csv()` lee algo más que archivos locales:
+
+### 49 dffa3a4e
+- **Un archivo junto a tu notebook:** `pd.read_csv("myfile.csv")`
+- **Un archivo en la web:** `pd.read_csv("https://...csv")` (el enlace debe llevar al CSV sin formato)
+- **En Google Colab:** súbelo con el icono de la carpeta de la izquierda y luego léelo por su nombre
+- **Excel:** `pd.read_excel("file.xlsx")`
+
+### 50 a550aa60
+Si el archivo no se carga o el texto se ve con caracteres raros, prueba `encoding="latin-1"`, o `sep=";"` en archivos que usan punto y coma.
+
+### 52 ec25bf9f
+**Qué hacen aquí las herramientas de IA.** Si le pides que "limpie estos datos", la IA escribe código de pandas que se ejecuta sin errores: rellena los valores que faltan con la media o con cero, elimina filas y sigue adelante.
+
+### 53 d6842adf
+**Qué necesitas saber para comprobarlas.** Qué filas se eliminaron y cuántas, si un valor rellenado es honesto y si un resumen oculta diferencias entre grupos.
+
+### 54 3e37c647
+**Pruébalo.** Pídele a una IA que limpie el `circulation.csv` de ejemplo. ¿Su código dice cuántas filas eliminó y por qué? ¿Rellenó con 0 los préstamos que faltan? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 56 5ed64a5c
+**1.** Agrupa por `branch` y por `format` a la vez (`groupby(["branch", "format"])`). ¿Qué combinación tiene el promedio de préstamos más alto?
+
+### 57 274d7a20
+**2.** En lugar de eliminar las filas con préstamos desconocidos, rellénalas con la mediana. ¿Cuánto cambia la media general? ¿Qué opción defenderías en un informe?
+
+### 58 94604ffa
+**3.** Agrega una columna `decade` con `(clean["year"] // 10) * 10` y calcula el promedio de préstamos por década.
+
+### 59 8f94493b
+**4.** Busca un CSV de al menos 100 filas sobre un tema que te importe (data.gov, el Chicago Data Portal o tu lugar de trabajo). Cárgalo y aplica las tres comprobaciones del paso 2. ¿Qué hay que limpiar?

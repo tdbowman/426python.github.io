@@ -45,12 +45,13 @@ Modern software doesn't exist in isolation—it connects to databases, APIs, clo
 
 **Key Concept:** Modules organize code and enable reuse
 
-### [Week 9: Files](../week09/overview.md)
+### [Week 9: Files & Data Analysis](../week09/overview.md)
 - Opening, reading, and writing files
 - File modes (`r`, `w`, `a`)
 - The `with` statement
 - CSV file processing
 - Error handling for file operations
+- Analyzing data with pandas and NumPy (for Assignment 2)
 
 **Key Concept:** Files persist data beyond program execution
 
@@ -103,14 +104,14 @@ class Robot:
 ## 📝 Assignments in This Block
 
 ### Programming Assignments
-- **Assignment 2**
-  - Work with files and structured data
-  - Apply modules and organization
+- **Assignment 2: Analyzing Data with Pandas and NumPy** (assigned Week 8, due Week 11)
+  - Load a dataset of at least 100 rows, clean it, analyze it, and write up what you found
+  - Taught in [Analyzing Data with Pandas and NumPy](../week09/pandas-numpy.ipynb) (Week 9)
 
-- **Assignment 3** *(bonus this semester)*
-  - Work with APIs or databases
-  - Integrate external data sources
-  - Build a complete data pipeline
+- **Assignment 3: Building a Simple AI Model** *(optional, for bonus points; assigned Week 12, due Week 13)*
+  - Build a small retrieval-augmented generation (RAG) system over at least ten of your own documents
+  - Evaluate it honestly and report your methodology
+  - Walked through in the optional chapter [Retrieval-Augmented Generation, Step by Step](../week12/rag-step-by-step.ipynb)
 
 ### Personal Reflections
 - **Reflection #2** - AI and automation
@@ -276,7 +277,7 @@ class Robot:
 ```
 Block 3: Systems, APIs, AI & Object Thinking
 ├── Week 8: Modules
-├── Week 9: Files
+├── Week 9: Files & Data Analysis
 ├── Week 10: Internet Data & APIs
 ├── Week 11: JSON, SQL & PostgreSQL
 └── Week 12: Object-Oriented Programming

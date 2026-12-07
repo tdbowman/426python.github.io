@@ -90,6 +90,7 @@ By the end of this week, you will be able to:
 All assignments are due by 11:59 PM on the specified date in Canvas
 ```
 
+- **Exercise 3** - Strings and Formatting (assigned this week; due Week 5)
 - **Exercise 2** - Due this week (from Week 2)
 - **Weekly Discussion** - Participate in forum
 
@@ -153,6 +154,10 @@ This week's concepts power:
 - **Chatbots** - processing user messages
 - **Reports** - formatting output professionally
 - **File processing** - reading and cleaning text files
+
+## 🤖 Foundations First: AI and This Week
+
+AI cleans text with a chain of string methods. Knowing what each method does to real names is how you spot what it breaks. This week's chapters end with an **AI check**.
 
 ## What's Next?
 

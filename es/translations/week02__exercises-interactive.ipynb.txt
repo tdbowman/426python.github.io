@@ -1,0 +1,182 @@
+### 1 82170b29
+# Ejercicios de la semana 2: interactivos
+
+### 2 234f90b7
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week02/exercises-interactive.ipynb)
+
+### 3 8bedf682
+Haz estos ejercicios sobre sintaxis, tipos de datos, operadores y condicionales.
+
+### 4 3bc70ef3
+**Puntos:** 90 con calificación automática, más hasta 10 puntos extra por los dos retos.
+
+### 5 e048f13b
+**Cuando termines:**
+1. Asegúrate de que todas las pruebas pasen (muestren ✅)
+2. Ejecuta la celda de puntuación del final
+3. Descarga: `File > Download as > Notebook (.ipynb)`
+4. Cámbiale el nombre a: `LastName_FirstName_Exc2.ipynb`
+5. Entrégalo en la tarea de Canvas **Exercise 2 — Data Types & Operators**
+
+### 6 a15c7364
+## Parte 1: explora los tipos de datos (15 puntos)
+
+### 7 33c83e4b
+Crea variables y explora sus tipos:
+1. Crea `student_count` = 25 (int)
+2. Crea `average_grade` = 87.5 (float)
+3. Crea `course_code` = "LIS826" (str)
+4. Crea `is_online` = True (bool)
+5. Usa `type()` para comprobarlos (el código está abajo)
+
+### 9 a22f8a27
+CELDA DE PRUEBA
+
+### 10 1659e736
+## Parte 2: operaciones matemáticas (20 puntos)
+
+### 11 bae61c4c
+Resuelve estos cálculos:
+1. `total_cost` = 45.99 + 23.50 + 67.25
+2. `discounted_price` = 99.99 * 0.85 (15 % de descuento)
+3. `remainder` = 17 % 5 (módulo)
+4. `power` = 2 ** 8 (2 a la octava potencia)
+5. `average` = (85 + 92 + 78 + 90 + 88) / 5
+
+### 13 a22f8a27
+CELDA DE PRUEBA
+
+### 14 317fa183
+## Parte 3: manipulación de cadenas (20 puntos)
+
+### 15 53bbd9fe
+Crea y manipula cadenas:
+1. `first` = "Python"
+2. `second` = "Programming"
+3. `combined` = first + " " + second (concatenación)
+4. `repeated` = "Code" * 3 (repetición)
+5. `greeting` = f"Welcome to {first} {second}!" (f-string)
+
+### 17 a22f8a27
+CELDA DE PRUEBA
+
+### 18 19c43987
+## Parte 4: conversión de tipos (20 puntos)
+
+### 19 5765ef99
+Convierte entre tipos:
+1. `num_str` = "42" → conviértelo en `num_int` (int)
+2. `price_str` = "19.99" → conviértelo en `price_float` (float)
+3. `count` = 100 → conviértelo en `count_str` (cadena)
+4. `value` = 0 → conviértelo en `value_bool` (booleano, con bool())
+
+### 21 a22f8a27
+CELDA DE PRUEBA
+
+### 22 49e377f0
+## Parte 5: lógica condicional (15 puntos)
+
+### 23 90055c8c
+### 5a: revisa la calificación (8 puntos)
+
+### 24 ad30efef
+Escribe una **función** llamada `grade_for(score)` que use `if` / `elif` / `else`
+y **devuelva** una de estas cadenas:
+
+### 25 c313e30b
+| Puntuación | Devuelve |
+|---|---|
+| 90 o más | `"Excellent!"` |
+| de 80 a 89 | `"Good job!"` |
+| de 70 a 79 | `"Passing"` |
+| menos de 70 | `"Needs improvement"` |
+
+### 26 086a34a0
+Escribirla como función permite que la celda de prueba la llame con varias puntuaciones
+distintas, incluidos los valores límite 90, 80 y 70, y no solo con una.
+
+### 28 a3a3a1ee
+Escribe tus sentencias if / elif / else y devuelve la cadena correcta
+
+### 29 b00898fb
+Pruébala
+
+### 30 a22f8a27
+CELDA DE PRUEBA
+
+### 31 83653c11
+### 5b: par o impar (7 puntos)
+
+### 32 b883d1f4
+Escribe una **función** llamada `parity_of(number)` que use el operador módulo (`%`)
+y **devuelva** la cadena `"even"` (par) o `"odd"` (impar).
+
+### 34 8f6b41ad
+Usa el operador módulo (%) y devuelve "even" o "odd"
+
+### 35 b00898fb
+Pruébala
+
+### 36 a22f8a27
+CELDA DE PRUEBA
+
+### 37 4c821105
+## Reto 1: convertidor de temperatura (5 puntos extra)
+
+### 38 cb8377c0
+Crea un convertidor de temperatura:
+- Empieza con `celsius = 25`
+- Convierte a Fahrenheit: `fahrenheit = celsius * 9/5 + 32`
+- Crea el mensaje: `temp_message` = "25°C is 77.0°F"
+
+### 40 a22f8a27
+CELDA DE PRUEBA
+
+### 41 c29a0079
+## Reto 2: carrito de compras (5 puntos extra)
+
+### 42 7e849e26
+Calcula el total de un carrito de compras:
+- `item1_price` = 29.99
+- `item2_price` = 15.50
+- `item3_price` = 8.25
+- Calcula `subtotal`
+- Calcula `tax` (el 7 % del subtotal)
+- Calcula `total`
+- Crea un mensaje con formato que muestre todos los valores
+
+### 44 a22f8a27
+CELDA DE PRUEBA
+
+### 45 9b796b96
+## 📊 Consulta tu puntuación
+
+### 46 dfe65326
+Calcula tu puntuación
+
+### 47 1abf575b
+NOTA: estos nombres a propósito no son `score` ni `total`: esos pertenecen a
+
+### 48 4264d1c8
+tus respuestas de la parte 5 y del reto 2, y sobrescribirlos aquí haría que
+
+### 49 6022b142
+las pruebas calificaran lo que no es.
+
+### 50 5366a741
+80 %
+
+### 51 1971b504
+60 %
+
+### 52 f258bda8
+## Lista de verificación para la entrega
+
+### 53 594825e4
+- [ ] Todas las partes muestran ✅ en las pruebas
+- [ ] La puntuación es de al menos 72/90 (80 %)
+- [ ] Cambiaste el nombre del archivo a: `LastName_FirstName_Exc2.ipynb`
+- [ ] Lo descargaste como archivo .ipynb
+
+### 54 9744e148
+**Entrégalo en:** la tarea de Canvas **Exercise 2 — Data Types & Operators**
