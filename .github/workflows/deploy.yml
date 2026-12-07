@@ -28,12 +28,27 @@ jobs:
           BASE_URL: /426python.github.io
         run: myst build --html
 
+      # Spanish edition: es/ is generated from the English pages plus
+      # es/translations (python3 scripts/i18n.py build) and built as its own
+      # MyST site under /es/.
+      - name: Build the Spanish edition
+        env:
+          BASE_URL: /426python.github.io/es
+        run: |
+          python3 scripts/i18n.py build
+          python3 scripts/i18n.py status | tail -1
+          cd es && myst build --html
+          cp -r _build/html ../_build/html/es
+
       # Weekly code animations (rendered with Remotion in a separate project).
       # MyST only publishes files that pages reference, and its own video
       # embed has no play/pause controls, so each video gets a small player
       # page in videos/ that the week overviews show in an iframe.
       - name: Add weekly animation videos
         run: cp -r videos _build/html/videos
+
+      - name: Add the English/Spanish page switch
+        run: python3 scripts/add_language_switch.py _build/html
 
       # GoatCounter page-view counting (no cookies, no personal data).
       # MyST has no built-in GoatCounter option, so this step adds the

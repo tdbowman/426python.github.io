@@ -7,9 +7,16 @@ project:
   # keywords: []
   # authors: []
   # github:
+  exclude:
+    - es/**
+    - _to_delete/**
+    - scripts/**
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
 site:
   template: book-theme
   options:
     favicon: favicon.ico
     logo: assets/logo.png
+  nav:
+    - title: Español
+      url: https://tdbowman.github.io/426python.github.io/es/
