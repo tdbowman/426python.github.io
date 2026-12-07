@@ -49,6 +49,7 @@ Al terminar esta semana, podrás:
 - Escribir docstrings para las funciones
 - Usar valores predeterminados en los parámetros
 - Crear funciones que llaman a otras funciones
+- Generar datos de prueba con el módulo `random`
 
 ## Temas
 

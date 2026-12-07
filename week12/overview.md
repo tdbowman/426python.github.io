@@ -44,6 +44,7 @@ Welcome to Week 12! Object-Oriented Programming (OOP) is a powerful programming 
 - Implement inheritance
 - Use encapsulation principles
 - Apply OOP to real problems
+- *(Optional, for Assignment 3)* Explain how retrieval-augmented generation (RAG) works and build a small RAG system
 
 ## Topics Covered
 
@@ -74,6 +75,11 @@ Welcome to Week 12! Object-Oriented Programming (OOP) is a powerful programming 
    - Private attributes
    - Getter and setter methods
    - Property decorators
+
+6. **Optional: Retrieval-Augmented Generation** ([RAG, Step by Step](rag-step-by-step.ipynb))
+   - Chunking documents and turning text into vectors
+   - Similarity search and building a prompt
+   - Evaluating retrieval honestly; LangChain, Chroma, and HuggingFace
 
 ## Assignments This Week
 

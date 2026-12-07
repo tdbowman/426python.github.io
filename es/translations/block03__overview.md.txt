@@ -294,3 +294,12 @@ En el Bloque 3 es donde el trabajo de posgrado se diferencia:
   - Construye un pequeño sistema de generación aumentada por recuperación (RAG) con al menos diez documentos tuyos
   - Evalúalo con honestidad e informa de tu metodología
   - Se explica paso a paso en el capítulo opcional [Generación aumentada por recuperación, paso a paso](../week12/rag-step-by-step.ipynb)
+
+### 12 013b61f2
+### [Semana 9: archivos y análisis de datos](../week09/overview.md)
+- Abrir, leer y escribir archivos
+- Modos de archivo (`r`, `w`, `a`)
+- La sentencia `with`
+- Procesamiento de archivos CSV
+- Manejo de errores en las operaciones con archivos
+- Análisis de datos con pandas y NumPy (para la tarea 2)

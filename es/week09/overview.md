@@ -1,4 +1,4 @@
-# Semana 9: Archivos
+# Semana 9: archivos y análisis de datos
 
 ## Descripción general
 
@@ -48,6 +48,8 @@
 - Trabajar con archivos CSV
 - Procesar archivos de texto línea por línea
 - Manejar con elegancia los errores de archivos
+- Cargar, limpiar y analizar un conjunto de datos con pandas y NumPy
+- Redactar un análisis: qué hiciste, qué encontraste y de qué no estás seguro
 
 ## Temas
 
@@ -77,6 +79,12 @@
    - Procesamiento de datos
    - Archivos de configuración
    - Informes
+
+6. **Pandas y NumPy** ([Análisis de datos con Pandas y NumPy](pandas-numpy.ipynb))
+   - Cargar un CSV en un DataFrame
+   - Encontrar valores que faltan, duplicados y etiquetas inconsistentes
+   - Limpiar y anotar cada decisión
+   - Estadística con NumPy, `groupby` y filtros
 
 ## Tareas de esta semana
 

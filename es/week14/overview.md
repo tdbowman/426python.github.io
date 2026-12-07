@@ -45,6 +45,7 @@
 
 - Completar un proyecto integral de simulación robótica
 - Demostrar dominio de los conceptos del curso
+- Planificar rutas con búsqueda en anchura y A* (obligatorio en LIS 826)
 - Presentar tu trabajo de forma profesional
 - Reflexionar sobre tu recorrido de aprendizaje
 - Planificar tus próximos pasos en la programación
@@ -52,6 +53,8 @@
 ## Lectura: ¿a quién sirve tu código?
 
 Antes de terminar tu proyecto final, lee [¿A quién sirve tu código? Python, equidad y justicia](code-and-society.md). Usa el Python que ya conoces (cadenas, listas, diccionarios, sentencias `if` y archivos) para mostrar cómo los programas deciden quién encaja, esconden brechas detrás de los promedios y recuerdan más de lo que necesitan sobre las personas. Luego aplica su lista de comprobación a tu propio robot.
+
+**También esta semana:** [Planificación de rutas: búsqueda en anchura y A*](path-planning.ipynb) muestra cómo planificar una ruta completa antes de moverse y cómo conectar un planificador a tu robot. Los estudiantes de posgrado lo necesitan para el proyecto final.
 
 ## Proyecto final: el reto del robot virtual
 

@@ -138,3 +138,13 @@ La IA escribe funciones completas a partir de una sola oración. Los parámetros
 ### 25 b91d5d7c
 - **Tarea 1**: procesamiento de datos con funciones (se asigna esta semana y se entrega el viernes de la semana 6). La nueva sección *Crear datos de prueba con `random`* del capítulo de esta semana muestra cómo generar la lista de temperaturas que pide.
 - **Discusión semanal**: participa en el foro
+
+### 16 3f843e99
+- Definir y llamar funciones
+- Usar parámetros y argumentos
+- Devolver valores desde las funciones
+- Comprender el alcance (variables locales frente a globales)
+- Escribir docstrings para las funciones
+- Usar valores predeterminados en los parámetros
+- Crear funciones que llaman a otras funciones
+- Generar datos de prueba con el módulo `random`

@@ -45,12 +45,13 @@ El software moderno no existe aislado: se conecta a bases de datos, API, servici
 
 **Concepto clave:** los módulos organizan el código y permiten reutilizarlo
 
-### [Semana 9: Archivos](../week09/overview.md)
+### [Semana 9: archivos y análisis de datos](../week09/overview.md)
 - Abrir, leer y escribir archivos
 - Modos de archivo (`r`, `w`, `a`)
 - La sentencia `with`
 - Procesamiento de archivos CSV
 - Manejo de errores en las operaciones con archivos
+- Análisis de datos con pandas y NumPy (para la tarea 2)
 
 **Concepto clave:** los archivos conservan los datos después de que el programa termina
 
@@ -276,7 +277,7 @@ class Robot:
 ```
 Block 3: Systems, APIs, AI & Object Thinking
 ├── Week 8: Modules
-├── Week 9: Files
+├── Week 9: Files & Data Analysis
 ├── Week 10: Internet Data & APIs
 ├── Week 11: JSON, SQL & PostgreSQL
 └── Week 12: Object-Oriented Programming

@@ -184,3 +184,19 @@ La IA genera clases rápidamente, a veces más de las que necesitas. Saber para 
 ### 24 1becdef7
 - **Tarea 3** *(opcional, con puntos extra)*: construir un modelo de IA sencillo (se asigna esta semana y se entrega en la semana 13). El capítulo opcional [Generación aumentada por recuperación, paso a paso](rag-step-by-step.ipynb) te guía por ella.
 - **Discusión semanal**: participa en el foro
+
+### 15 705803a6
+- Comprender los conceptos de la POO (clases, objetos, herencia)
+- Crear clases y objetos
+- Usar atributos y métodos
+- Comprender `__init__` y `self`
+- Implementar la herencia
+- Usar los principios del encapsulamiento
+- Aplicar la POO a problemas reales
+- *(Opcional, para la tarea 3)* Explicar cómo funciona la generación aumentada por recuperación (RAG) y construir un pequeño sistema RAG
+
+### 22 2d81a94e
+6. **Opcional: generación aumentada por recuperación** ([RAG, paso a paso](rag-step-by-step.ipynb))
+   - Dividir documentos en fragmentos y convertir el texto en vectores
+   - Búsqueda por similitud y construcción de un prompt
+   - Evaluar la recuperación con honestidad; LangChain, Chroma y HuggingFace

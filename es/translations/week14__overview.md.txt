@@ -608,3 +608,14 @@ Antes de entregar, comprueba que:
 - [ ] Si trabajaste con un compañero, indicas las contribuciones de cada uno
 - [ ] (Puntos extra) El video de demostración es claro y conciso
 - [ ] Lo entregaste en Canvas antes de la fecha límite
+
+### 19 c6cb208b
+- Completar un proyecto integral de simulación robótica
+- Demostrar dominio de los conceptos del curso
+- Planificar rutas con búsqueda en anchura y A* (obligatorio en LIS 826)
+- Presentar tu trabajo de forma profesional
+- Reflexionar sobre tu recorrido de aprendizaje
+- Planificar tus próximos pasos en la programación
+
+### 22 deee4477
+**También esta semana:** [Planificación de rutas: búsqueda en anchura y A*](path-planning.ipynb) muestra cómo planificar una ruta completa antes de moverse y cómo conectar un planificador a tu robot. Los estudiantes de posgrado lo necesitan para el proyecto final.

@@ -44,6 +44,7 @@
 - Implementar la herencia
 - Usar los principios del encapsulamiento
 - Aplicar la POO a problemas reales
+- *(Opcional, para la tarea 3)* Explicar cómo funciona la generación aumentada por recuperación (RAG) y construir un pequeño sistema RAG
 
 ## Temas
 
@@ -74,6 +75,11 @@
    - Atributos privados
    - Métodos getter y setter
    - Decoradores de propiedades
+
+6. **Opcional: generación aumentada por recuperación** ([RAG, paso a paso](rag-step-by-step.ipynb))
+   - Dividir documentos en fragmentos y convertir el texto en vectores
+   - Búsqueda por similitud y construcción de un prompt
+   - Evaluar la recuperación con honestidad; LangChain, Chroma y HuggingFace
 
 ## Tareas de esta semana
 

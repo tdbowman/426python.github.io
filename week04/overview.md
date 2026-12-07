@@ -49,6 +49,7 @@ By the end of this week, you will be able to:
 - Write function docstrings
 - Use default parameter values
 - Create functions that call other functions
+- Generate test data with the `random` module
 
 ## Topics Covered
 

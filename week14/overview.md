@@ -45,6 +45,7 @@ Welcome to Week 14 - the culmination of your Python journey! This week you'll co
 
 - Complete a comprehensive robotics simulation project
 - Demonstrate mastery of course concepts
+- Plan routes with breadth-first search and A* (required for LIS 826)
 - Present your work professionally
 - Reflect on your learning journey
 - Plan next steps in programming
@@ -52,6 +53,8 @@ Welcome to Week 14 - the culmination of your Python journey! This week you'll co
 ## Reading: Who Does Your Code Serve?
 
 Before you finish your capstone, read [Who Does Your Code Serve? Python, Equity, and Justice](code-and-society.md). It uses the Python you already know (strings, lists, dictionaries, `if` statements, and files) to show how programs decide who fits, hide gaps behind averages, and remember more about people than they need to. Then apply its checklist to your own robot.
+
+**Also this week:** [Path Planning: Breadth-First Search and A*](path-planning.ipynb) shows how to plan a whole route before moving, and how to plug a planner into your robot. Graduate students need it for the capstone.
 
 ## Capstone Project: Virtual Robot Challenge
 

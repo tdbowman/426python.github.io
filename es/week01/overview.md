@@ -88,6 +88,7 @@ Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indi
 - **Video de presentación**: graba y publica una breve presentación (se entrega en la semana 2)
 - **Ejercicio 1**: variables y nombres (se entrega en la semana 2)
 - **Prepara tus herramientas**: Anaconda (Jupyter Notebook), VS Code o Google Colab antes de la semana 2
+- **Cuenta de GitHub**: crea una cuenta gratuita en github.com (aparece en los materiales obligatorios del programa del curso)
 - **Discusión semanal**: participa en el foro de discusión
 
 ## Lecturas

@@ -45,12 +45,13 @@ Modern software doesn't exist in isolation—it connects to databases, APIs, clo
 
 **Key Concept:** Modules organize code and enable reuse
 
-### [Week 9: Files](../week09/overview.md)
+### [Week 9: Files & Data Analysis](../week09/overview.md)
 - Opening, reading, and writing files
 - File modes (`r`, `w`, `a`)
 - The `with` statement
 - CSV file processing
 - Error handling for file operations
+- Analyzing data with pandas and NumPy (for Assignment 2)
 
 **Key Concept:** Files persist data beyond program execution
 
@@ -276,7 +277,7 @@ class Robot:
 ```
 Block 3: Systems, APIs, AI & Object Thinking
 ├── Week 8: Modules
-├── Week 9: Files
+├── Week 9: Files & Data Analysis
 ├── Week 10: Internet Data & APIs
 ├── Week 11: JSON, SQL & PostgreSQL
 └── Week 12: Object-Oriented Programming

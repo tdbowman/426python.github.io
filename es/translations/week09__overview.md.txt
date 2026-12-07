@@ -106,3 +106,23 @@ El código de archivos que escribe la IA funciona, pero puede sobrescribir tus d
 ### 26 963c0353
 - **Tarea 2**: sigue trabajando. El capítulo de esta semana, [Análisis de datos con Pandas y NumPy](pandas-numpy.ipynb), enseña todo lo que pide: cargar, limpiar, analizar y redactar un informe sobre un conjunto de datos.
 - **Discusión semanal**: participa en el foro
+
+### 1 61f96ec2
+# Semana 9: archivos y análisis de datos
+
+### 17 02354eaf
+- Abrir, leer, escribir y cerrar archivos
+- Usar administradores de contexto (la sentencia `with`)
+- Manejar distintos modos de archivo
+- Trabajar con archivos CSV
+- Procesar archivos de texto línea por línea
+- Manejar con elegancia los errores de archivos
+- Cargar, limpiar y analizar un conjunto de datos con pandas y NumPy
+- Redactar un análisis: qué hiciste, qué encontraste y de qué no estás seguro
+
+### 24 c441f20c
+6. **Pandas y NumPy** ([Análisis de datos con Pandas y NumPy](pandas-numpy.ipynb))
+   - Cargar un CSV en un DataFrame
+   - Encontrar valores que faltan, duplicados y etiquetas inconsistentes
+   - Limpiar y anotar cada decisión
+   - Estadística con NumPy, `groupby` y filtros
