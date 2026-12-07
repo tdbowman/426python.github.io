@@ -83,6 +83,7 @@ chapters:
           - file: week13/walkthrough.ipynb
       - file: week14/overview.md
         sections:
+          - file: week14/code-and-society.md
           - file: week14/walkthrough.ipynb
   - file: wrap-up.md
   - file: glossary.md

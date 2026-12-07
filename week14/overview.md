@@ -49,6 +49,10 @@ Welcome to Week 14 - the culmination of your Python journey! This week you'll co
 - Reflect on your learning journey
 - Plan next steps in programming
 
+## Reading: Who Does Your Code Serve?
+
+Before you finish your capstone, read [Who Does Your Code Serve? Python, Equity, and Justice](code-and-society.md). It uses the Python you already know (strings, lists, dictionaries, `if` statements, and files) to show how programs decide who fits, hide gaps behind averages, and remember more about people than they need to. Then apply its checklist to your own robot.
+
 ## Capstone Project: Virtual Robot Challenge
 
 ### Project Prompt
