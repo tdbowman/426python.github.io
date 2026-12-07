@@ -1,0 +1,507 @@
+### 1 13faef9b
+# Conectar Python con PostgreSQL
+
+### 2 b7477fd3
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week11/postgres-python.ipynb)
+
+### 3 984c7dc8
+**Tema:** bases de datos desde Python con psycopg (versión 3) y SQLAlchemy
+
+### 4 9865f635
+Hasta ahora nuestros datos han vivido en variables, archivos CSV y el JSON que sacamos de una API. Eso está muy bien hasta que los datos crecen, los comparten muchas personas o deben sobrevivir después de que el programa termine. Ese es el trabajo de una **base de datos relacional**.
+
+### 5 513e388e
+PostgreSQL es una base de datos relacional gratuita y de uso industrial que usan bibliotecas, archivos, universidades y empresas de todos los tamaños. Python puede hablar con ella, lo que significa que todo lo que hemos aprendido (bucles, funciones, diccionarios, pandas) ahora puede trabajar con datos que viven en una base de datos real.
+
+### 6 c02ac02a
+**En este cuaderno vas a:**
+
+### 7 dfa868a0
+1. Conectarte a PostgreSQL con **psycopg** (la versión 3, el controlador actual de PostgreSQL para Python)
+2. Crear una tabla `books` y cargar un pequeño catálogo
+3. Ejecutar las cuatro operaciones **CRUD**: crear, leer, actualizar, eliminar (*Create, Read, Update, Delete*)
+4. Usar **marcadores de posición** para que tus consultas estén a salvo de la inyección de SQL
+5. Manejar errores con transacciones, `commit()` y `rollback()`
+6. Conectarte de una segunda forma con **SQLAlchemy** y pasarle los resultados de las consultas directamente a pandas
+
+### 8 8dfaecab
+## Parte 0: preparación
+
+### 9 27577a3c
+Este cuaderno funciona en dos lugares:
+
+### 10 582cf03f
+- **En tu propia computadora** (VS Code o Jupyter) con PostgreSQL instalado. Haz los pasos únicos de abajo. Tus tablas se quedan en tu PostgreSQL, así que puedes verlas en pgAdmin (o en DBeaver).
+- **En Google Colab** (haz clic en *Open in Colab* al principio). Sáltate los pasos de abajo: la celda de preparación instala un servidor PostgreSQL temporal dentro de tu sesión de Colab (alrededor de un minuto). Desaparece cuando termina la sesión.
+
+### 11 f99a4443
+**Pasos únicos en tu propia computadora:**
+
+### 12 fc9694b7
+**1. Instala PostgreSQL.** Descarga el instalador para tu sistema operativo desde [postgresql.org/download](https://www.postgresql.org/download/). Durante la instalación, anota la contraseña que elijas para el usuario `postgres`. Deja el puerto predeterminado, **5432**. El instalador también te da **pgAdmin**, una herramienta de apuntar y hacer clic para mirar dentro de tu base de datos.
+
+### 13 f60455e9
+**2. La base de datos `test_lib`.** La celda de conexión de la parte 1 la crea por ti la primera vez. (Si prefieres crearla tú: en pgAdmin, haz clic derecho en *Databases* > *Create* > *Database...*, o en una terminal ejecuta `createdb -U postgres test_lib`.)
+
+### 14 be4288c6
+**3. Instala los paquetes de Python.** En la terminal de VS Code, con tu entorno de Anaconda activo:
+
+### 15 a20a784e
+Las comillas importan: `[binary]` pide la versión lista para usar, así no necesitas un compilador de C. Si más adelante falla `import psycopg`, comprueba que el selector de kernel de VS Code (arriba a la derecha del cuaderno) apunte al mismo entorno en el que instalaste.
+
+### 16 14b9abb6
+Instala los paquetes (necesario en Colab; se salta rápido si ya los tienes)
+
+### 17 e53100d8
+comprueba que todo se instaló
+
+### 18 f0ac033e
+## Parte 1: ajustes de conexión (y cómo mantener tu contraseña fuera del código)
+
+### 19 ebbfc3ab
+Para conectarse, Python necesita cinco cosas: **host** (qué computadora), **puerto**, **nombre de la base de datos**, **usuario** y **contraseña**.
+
+### 20 13141fd8
+La semana pasada dijimos que las claves de API van en variables de entorno, no en el código. Las contraseñas de las bases de datos siguen la misma regla. Si escribes una contraseña en un cuaderno, viaja con el cuaderno: a GitHub, a Canvas, a un correo para un compañero.
+
+### 21 490a55ad
+La celda de abajo busca primero una variable de entorno llamada `PGPASSWORD`. Si no la encuentra, te pide que escribas la contraseña, y no se guarda nada en el archivo.
+
+### 22 9a879047
+Google Colab: instala un servidor PostgreSQL dentro de esta sesión de Colab (alrededor de un minuto)
+
+### 23 8ee9ae2b
+la base de datos está en esta computadora
+
+### 24 b9db3db2
+el puerto predeterminado de PostgreSQL
+
+### 25 aa776ff8
+crea la base de datos test_lib la primera vez (CREATE DATABASE necesita autocommit)
+
+### 26 436e08ee
+imprime todo EXCEPTO la contraseña
+
+### 27 9a7b688f
+## Parte 2: conectarte con psycopg
+
+### 28 6b6a8246
+**psycopg** (versión 3) sigue el patrón estándar de Python para bases de datos (llamado **DB-API**). Cuando lo conoces, `sqlite3` y la mayoría de las demás bibliotecas de bases de datos se sienten iguales:
+
+### 29 6109b106
+| Paso | Código | Qué hace |
+|---|---|---|
+| 1 | `conn = psycopg.connect(...)` | Abre una conexión con la base de datos |
+| 2 | `cur = conn.cursor()` | Obtiene un cursor, el objeto que ejecuta SQL |
+| 3 | `cur.execute(sql, values)` | Envía una consulta |
+| 4 | `cur.fetchall()` / `fetchone()` | Recupera filas (para `SELECT`) |
+| 5 | `conn.commit()` | Hace permanentes los cambios (para `INSERT`/`UPDATE`/`DELETE`) |
+| 6 | `conn.close()` | Cuelga |
+
+### 30 919314c1
+Nos conectaremos con `row_factory=dict_row`, que devuelve cada fila como un **diccionario** normal de Python (`row["title"]`) en lugar de una tupla (`row[1]`). Los diccionarios se leen mejor y no se rompen si cambia el orden de las columnas.
+
+### 31 17f42ca2
+> **¿Ves `psycopg2` en tutoriales antiguos?** Es la versión anterior. El código se ve casi igual (`import psycopg2`), pero los proyectos nuevos deben usar psycopg 3, que es lo que usamos aquí.
+
+### 32 58699edd
+** "desempaqueta" el diccionario en argumentos con nombre: host="localhost", port=5432, ...
+
+### 33 58737e4b
+row_factory=dict_row: cada fila vuelve como un diccionario
+
+### 34 7a422624
+## Parte 3: crea una tabla (CREATE)
+
+### 35 ff9ae7b7
+Una tabla es como una hoja de cálculo con reglas. Cada columna tiene un nombre y un **tipo de dato**, y la base de datos rechaza los datos que rompen las reglas.
+
+### 36 663cb098
+| Columna | Tipo | Regla |
+|---|---|---|
+| `book_id` | `SERIAL` | Un número que PostgreSQL rellena por nosotros: 1, 2, 3... |
+| `isbn` | `VARCHAR(10)` | Obligatorio (`NOT NULL`) y sin duplicados (`UNIQUE`) |
+| `title` | `TEXT` | Obligatorio |
+| `author`, `publisher` | `TEXT` | Opcional |
+| `pub_year` | `INTEGER` | Un número entero |
+
+### 37 6fc63c89
+`PRIMARY KEY` significa que `book_id` identifica exactamente una fila, igual que un código de barras identifica exactamente un ejemplar en una biblioteca.
+
+### 38 86a8a5ba
+Empezamos con `DROP TABLE IF EXISTS` para que este cuaderno se pueda volver a ejecutar desde arriba (**Kernel > Restart & Run All**) sin cargar dos veces cada libro.
+
+### 39 2595d9e5
+sin commit(), la tabla nueva desaparece cuando nos desconectamos
+
+### 40 ca19b48a
+## Parte 4: inserta filas (INSERT, la C de CRUD)
+
+### 41 6759058c
+Nuestro catálogo vive en una **lista de tuplas** de Python, una tupla por libro. Fíjate en lo que *no* hacemos: no pegamos los valores en la cadena de SQL nosotros mismos. En cambio, el SQL tiene **marcadores** `%s`, y psycopg envía los valores por separado, de forma segura. Eso significa que los títulos con apóstrofos, como *The Kitchen God's Wife*, simplemente funcionan.
+
+### 42 8c40152c
+`executemany()` ejecuta el mismo `INSERT` una vez por cada tupla de la lista.
+
+### 43 0de9411b
+*(Estos registros vienen del conjunto de datos Book-Crossing de Kaggle. Algunos nombres de autores están en MAYÚSCULAS, tal como aparecen en la fuente. Los datos reales son desordenados; lo limpiaremos en "Pruébalo tú".)*
+
+### 44 42279d21
+una tupla por libro: (isbn, title, author, pub_year, publisher)
+
+### 45 30b6edb9
+## Parte 5: selecciona filas (SELECT, la R de CRUD)
+
+### 46 feb3449d
+`execute()` envía la consulta. Luego elegimos cuántas filas recuperar:
+
+### 47 bcc5d687
+- `fetchone()`: la siguiente fila (o `None` si no hay más)
+- `fetchmany(n)`: las siguientes *n* filas
+- `fetchall()`: todas las filas restantes, como lista
+
+### 48 ee448c54
+Como nos conectamos con `dict_row`, cada fila es un diccionario.
+
+### 49 5aef1ebe
+`cursor.description` nos dice los nombres de las columnas de la última consulta. Eso nos permite escribir un solo bucle que imprime con orden el resultado de *cualquier* consulta, sin conocer las columnas de antemano. Es el patrón de las diapositivas.
+
+### 50 4773016e
+## Parte 6: marcadores e inyección de SQL
+
+### 51 8ccece04
+Supón que un usuario escribe el nombre de un autor en un buscador. Es tentador construir la consulta con una f-string:
+
+### 52 fc92a726
+NO LO HAGAS
+
+### 53 dbee54e5
+Esto se rompe en cuanto alguien busca `Carlo D'Este` (el apóstrofo termina la cadena antes de tiempo). Peor aún, un usuario malintencionado puede escribir SQL en lugar de un nombre, y la base de datos lo ejecutará. Este ataque se llama **inyección de SQL** y es uno de los agujeros de seguridad más comunes de la web.
+
+### 54 a7751674
+La solución es el mismo marcador `%s` que usamos para `INSERT`. Pasa los valores por separado, como una tupla. psycopg 3 envía el SQL y los valores a PostgreSQL **como dos cosas separadas**, así que un valor nunca se puede confundir con SQL, contenga los caracteres que contenga. Dos detalles suelen confundir a la gente:
+
+### 55 0ce9b7cc
+- Usa `%s` para **todos** los tipos (texto, números, fechas). No `%d`, y sin comillas alrededor.
+- Un solo valor también tiene que ser una tupla: `(name,)`, con la coma.
+
+### 56 986a6b2b
+lo que un usuario podría escribir en un buscador
+
+### 57 feaf5a41
+SEGURO: el valor viaja separado del SQL
+
+### 58 3ff13fff
+el apóstrofo de D'Este no causa ningún problema
+
+### 59 d240d5e9
+un intento clásico de inyección: hacer que la cláusula WHERE siempre sea verdadera
+
+### 60 5afde2b5
+Versión INSEGURA, mostrada solo como texto para que veas el problema:
+
+### 61 6361b109
+...que devuelve TODOS los libros, porque '1'='1' siempre es verdadero.
+
+### 62 543d2226
+Versión SEGURA: toda la cadena se trata como un solo nombre de autor (raro)
+
+### 63 1b28d785
+Los marcadores también facilitan meter una consulta dentro de una **función**. Fíjate en que la función usa sus *parámetros* (`cursor`, `start`, `end`), no variables de fuera, y **devuelve** las filas para que quien la llama decida qué hacer con ellas.
+
+### 64 c76f77b0
+## Parte 7: UPDATE y DELETE (la U y la D de CRUD)
+
+### 65 9584c493
+Los cambios necesitan `commit()`. `cur.rowcount` te dice cuántas filas se vieron afectadas, una buena comprobación de cordura.
+
+### 66 206271eb
+> **Escribe siempre primero la cláusula `WHERE`.** `UPDATE books SET publisher = 'Dell'` sin `WHERE` cambia *todas* las filas de la tabla. No hay botón de deshacer después de confirmar.
+
+### 67 1c731a0c
+UPDATE: corrige el título en mayúsculas
+
+### 68 694ba197
+DELETE: retira un libro de la colección
+
+### 69 4e01cd96
+## Parte 8: cuando algo sale mal, transacciones y `rollback()`
+
+### 70 9532c077
+PostgreSQL agrupa tus cambios en una **transacción**. Todo lo que hiciste desde el último `commit()` ocurre completo o no ocurre nada. Eso te protege del trabajo a medias: por ejemplo, un préstamo que se registró pero falló antes de marcar el libro como no disponible.
+
+### 71 4484c525
+Cuando una consulta falla, PostgreSQL *aborta* la transacción. Todas las consultas que vienen después también fallan, con este mensaje:
+
+### 72 ef64dc43
+InFailedSqlTransaction: current transaction is aborted, commands ignored until end of transaction block
+
+### 73 c4ec1177
+Si lo ves, el error real ocurrió *antes*. Llama a `conn.rollback()` para despejarlo y seguir. Abajo intentamos agregar un libro cuyo ISBN ya está en el catálogo, lo que rompe nuestra regla `UNIQUE`.
+
+### 74 ba822cbc
+deshaz la transacción fallida para que la conexión vuelva a funcionar
+
+### 75 bade4e5e
+la conexión sigue funcionando
+
+### 76 17ae85a9
+### Un atajo: `with psycopg.connect(...) as conn:`
+
+### 77 c4e8613c
+Abre una conexión en un bloque `with` y psycopg maneja la transacción por ti. Si el bloque termina, todo se **confirma**. Si algo dentro lanza un error, **todo** se **revierte**. En cualquier caso, la conexión se **cierra** cuando termina el bloque. Nada que olvidar.
+
+### 78 2c4938bd
+(Si has usado psycopg2, fíjate en la diferencia: allí, el bloque `with` no cerraba la conexión.)
+
+### 79 e321fb3e
+confirma si todo sale bien, revierte si hay un error, y luego cierra
+
+### 80 5b5aa1cc
+esta falla...
+
+### 81 1211e34d
+revisa desde nuestra conexión principal
+
+### 82 4ebbc65c
+## Parte 9: de las filas de la base de datos a JSON
+
+### 83 c56d03f0
+Esta semana es JSON *y* SQL, y encajan muy bien. Nuestras filas ya son diccionarios, así que `json.dump()` puede guardarlas directamente en un archivo que otro programa (o una página web) puede leer.
+
+### 84 6eeeb813
+ruta relativa: se guarda junto a este cuaderno
+
+### 85 a49d1437
+### Cierra la conexión de psycopg
+
+### 86 060af916
+Cuando termines, cierra el cursor y la conexión. Las conexiones abiertas ocupan recursos en el servidor, y PostgreSQL solo permite un número limitado a la vez.
+
+### 87 26fae329
+## Parte 10: conectarte con SQLAlchemy
+
+### 88 6c7104fa
+psycopg es un **controlador**: habla PostgreSQL y solo PostgreSQL. **SQLAlchemy** es una capa que se coloca encima de los controladores. Le das una **URL** de conexión, y el resto de tu código se ve igual tanto si la base de datos es PostgreSQL como SQLite, MySQL u otra.
+
+### 89 8644df2f
+¿Para qué molestarse?
+
+### 90 d5b11d99
+- **pandas lo espera.** `pd.read_sql()` y `df.to_sql()` están hechos para trabajar con SQLAlchemy. Si les pasas una conexión de psycopg tal cual, pandas te muestra una advertencia.
+- **Cambiar de base de datos es fácil.** Cambia la URL y el resto de tu código sigue funcionando.
+- **Grupo de conexiones.** El *engine* mantiene conexiones listas y las reutiliza, algo que importa en las aplicaciones web.
+- **Un adelanto de la próxima semana.** SQLAlchemy puede asociar tablas con *clases* de Python (un ORM). Conoceremos las clases en la semana 12.
+
+### 91 ed3cc613
+### La URL de conexión
+
+### 92 6b13ded4
+Una URL de SQLAlchemy reúne todos los ajustes en una sola cadena:
+
+### 93 441f3bb0
+Escribir la contraseña dentro de esa cadena la vuelve a poner en tu código, y una contraseña con `@` o `/` rompería la URL. `URL.create()` la construye a partir de nuestro diccionario `DB_SETTINGS` y se encarga de los caracteres especiales por nosotros.
+
+### 94 75b40a12
+SQLAlchemy oculta la contraseña como ***
+
+### 95 31f0b0c5
+### Leer con `engine.connect()` y `text()`
+
+### 96 02036563
+El SQL en bruto va dentro de `text()`. SQLAlchemy usa marcadores **con nombre** (`:year`) en lugar de `%s`, y los valores van en un diccionario. Cada fila vuelve como un `Row`, que puedes leer por atributo: `row.title`.
+
+### 97 721c9091
+El bloque `with` cierra la conexión al terminar, igual que `with psycopg.connect(...)`.
+
+### 98 06fecdf9
+### Escribir con `engine.begin()`
+
+### 99 918d5d65
+Para `INSERT`, `UPDATE` y `DELETE`, usa `engine.begin()`. Abre una transacción que **confirma automáticamente** si el bloque termina y **revierte** si algo lanza un error. Ya no se te olvida `commit()`.
+
+### 100 b85b6ebd
+confirma cuando termina el bloque
+
+### 101 84d78e43
+una lista de diccionarios = un INSERT por diccionario
+
+### 102 71330e06
+### SQLAlchemy + pandas
+
+### 103 4196cf02
+Aquí es donde SQLAlchemy rinde frutos en el trabajo con datos. `pd.read_sql()` ejecuta una consulta y devuelve un DataFrame, y `df.to_sql()` vuelve a escribir un DataFrame como una tabla nueva. Junto con lo que aprendiste en la semana 9, ahora puedes ir de la base de datos al análisis y a la gráfica en unas pocas líneas.
+
+### 104 9061b7e7
+libros por década, calculados en pandas
+
+### 105 af4529f7
+guarda el resumen de vuelta en PostgreSQL como su propia tabla
+
+### 106 08e52a69
+y vuelve a leerlo para comprobar que está ahí (con un parámetro con nombre)
+
+### 107 2ca331d1
+### El mismo código, otra base de datos
+
+### 108 61bf0ba1
+Para mostrar la ventaja de usar una URL, aquí hay una base de datos SQLite (un solo archivo, sin servidor). Copiamos el catálogo en ella y ejecutamos *exactamente la misma* llamada a `read_sql`. Solo cambió la URL.
+
+### 109 cad5541d
+un archivo junto a este cuaderno
+
+### 110 1e95ff77
+### Adelanto opcional de la semana 12: el ORM
+
+### 111 44b7aa95
+SQLAlchemy también puede describir una tabla como una **clase** de Python. Cada fila se convierte en un **objeto**, y trabajas con `book.title` en lugar de escribir SQL. A esto se le llama **ORM** (mapeador objeto-relacional). No te preocupes todavía por la sintaxis; la próxima semana aprenderemos qué significa `class`. Solo fíjate en que en la consulta de abajo no aparece nada de SQL.
+
+### 112 1d546187
+se asocia con la tabla que ya construimos
+
+### 113 5f78b16c
+libera las conexiones del engine cuando termines
+
+### 114 22625cac
+## psycopg frente a SQLAlchemy de un vistazo
+
+### 115 baf1134d
+| | psycopg | SQLAlchemy |
+|---|---|---|
+| Qué es | Un **controlador** de PostgreSQL | Un conjunto de herramientas que va **encima** de un controlador |
+| Bases de datos | Solo PostgreSQL | PostgreSQL, SQLite, MySQL y más |
+| Conexión | `psycopg.connect(host=..., ...)` | `create_engine(URL.create(...))` |
+| Marcadores | `%s` con una tupla | `:name` con un diccionario |
+| Guardar los cambios | `conn.commit()`, o un bloque `with psycopg.connect(...)` | `engine.begin()` confirma por ti |
+| Con pandas | Funciona, con una advertencia | Lo que esperan `read_sql`/`to_sql` |
+| Sirve para | Aprender SQL, scripts pequeños, control total | Análisis de datos, aplicaciones grandes, cambiar de base de datos |
+
+### 116 a0273ed9
+Ambos ejecutan *tu* SQL. SQLAlchemy no reemplaza saber SQL; solo facilita la plomería que lo rodea.
+
+### 117 73a115cd
+> **¿Te encuentras con psycopg2?** Es la versión anterior de psycopg, todavía común en tutoriales y en código existente. Funciona casi igual, con dos diferencias que vale la pena conocer: las filas como diccionarios necesitan `psycopg2.extras.RealDictCursor`, y `with psycopg2.connect(...) as conn:` confirma pero **no** cierra la conexión. En SQLAlchemy su URL empieza con `postgresql+psycopg2://`.
+
+### 118 2c8819d8
+## Errores comunes
+
+### 119 61984d24
+| Error | Causa habitual | Solución |
+|---|---|---|
+| `ModuleNotFoundError: No module named 'psycopg'` | Se instaló en otro entorno | Revisa el selector de kernel de VS Code; instala con `pip install "psycopg[binary]"` |
+| `OperationalError: connection failed: ... Connection refused` | PostgreSQL no está en marcha, o el host/puerto es incorrecto | Inicia el servicio de PostgreSQL; confirma el puerto 5432 |
+| `OperationalError: password authentication failed` | Contraseña o usuario incorrectos | Vuelve a revisar lo que pusiste al instalar |
+| `OperationalError: database "test_lib" does not exist` | No se ejecutó la celda que la crea | Ejecuta la celda de conexión de la parte 1, o crea la base de datos en pgAdmin |
+| `UndefinedTable: relation "books" does not exist` | Ejecutaste una consulta antes de la celda `CREATE TABLE` | Ejecuta el cuaderno desde arriba |
+| `InFailedSqlTransaction: current transaction is aborted` | Una consulta *anterior* falló | `conn.rollback()`, y luego corrige la consulta anterior |
+| `UniqueViolation: duplicate key value` | Insertar un ISBN que ya existe | ¡Es lo esperado! Atrápalo, o comprueba antes de insertar |
+| `ProgrammingError: the query has 2 placeholders but 1 parameters were passed` | El número de `%s` no coincide con los valores | Un marcador por valor |
+| `TypeError: object of type 'int' has no len()` | Olvidaste la coma: `(21)` en lugar de `(21,)` | Un solo valor necesita `(value,)` |
+| `OperationalError: the connection is closed` | Usaste `conn` después de `conn.close()` o de que terminara su bloque `with` | Vuelve a conectarte (ejecuta de nuevo la parte 2) |
+
+### 121 f2e0a6f0
+Primero vuelve a conectarte ejecutando la celda de abajo. Luego resuelve cada consigna en la celda vacía que tiene debajo. Usa **marcadores** para cada valor que venga de una variable.
+
+### 122 da9d149f
+vuelve a conectarte para los problemas de práctica
+
+### 123 ecc4d4e0
+**1. Calentamiento.** Imprime el título y el año de cada libro publicado **antes de 1995**, del más reciente al más antiguo. Usa un marcador `%s` para el año.
+
+### 124 560ffa3d
+**2. Una función de búsqueda.** Escribe `find_by_author(cursor, name_part)` para que **devuelva** todos los libros cuyo autor *contenga* `name_part`, sin distinguir mayúsculas. Pista: `ILIKE` de PostgreSQL con comodines `%`, y construye el patrón con comodines en Python: `f"%{name_part}%"` va *en la tupla*, no en el SQL. Pruébala con `"crichton"` y `"koontz"`.
+
+### 125 81d9c325
+**3. Limpia los datos.** Algunos nombres de autores están en MAYÚSCULAS (`MICHAEL CRICHTON`, `ARTHUR PHILLIPS`, `LAURA HILLENBRAND`). Escribe un solo `UPDATE` que los corrija todos con la función `INITCAP()` de PostgreSQL. Cambia solo las filas donde `author = UPPER(author)`. Imprime `rowcount`, confirma y luego vuelve a ejecutar tu función del n.º 2 con `"crichton"`.
+
+### 126 198c6d26
+**4. SQLAlchemy + pandas.** Usa `pd.read_sql()` con el `engine` para cargar el catálogo y luego muestra las **5 editoriales principales** por número de libros. ¿Qué editorial tiene más?
+
+### 127 9b3f8010
+**5. (Obligatorio en LIS 826, puntos extra en INF 426) Agrega una tabla `loans`.** Crea `loans` con `loan_id SERIAL PRIMARY KEY`, `book_id INTEGER REFERENCES books(book_id)`, `patron TEXT NOT NULL` y `due_date DATE`. Inserta tres préstamos con marcadores y luego escribe un `JOIN` que muestre cada usuario, el título que se llevó y la fecha de vencimiento. En una celda de Markdown, explica contra qué protege `REFERENCES` y qué pasa si intentas eliminar un libro que está prestado.
+
+### 128 7f56bed3
+**Cuando termines:** cierra tu cursor y tu conexión, libera el engine y ejecuta **Kernel > Restart & Run All** para asegurarte de que todo el cuaderno funciona de principio a fin.
+
+### 129 6a5b8322
+limpieza
+
+### 130 6753a477
+## Soluciones
+
+### 131 46408215
+Intenta cada problema antes de abrir su solución.
+
+### 132 fc9905d7
+Solución 1. Libros anteriores a 1995
+
+### 133 dccb3762
+1. Libros anteriores a 1995, del más reciente al más antiguo
+
+### 135 3718ecf1
+1994 Beloved (Plume Contemporary Fiction)
+1994 I'll Be Seeing You
+1994 Goodbye to the Buttermilk Sky
+1993 PLEADING GUILTY
+1993 Pigs in Heaven
+1991 Sturmzeit. Roman.
+1991 The Kitchen God's Wife
+1991 Decision in Normandy
+1988 To Kill a Mockingbird
+1988 Nights Below Station Street
+1983 Pride and Prejudice
+1979 The Therapeutic Touch: How to Use Your Hands to Help or to Heal
+
+### 136 8ba881d1
+Solución 2. Una función de búsqueda
+
+### 137 1e4948c5
+2. Función de búsqueda: usa sus parámetros y DEVUELVE las filas
+
+### 139 85aa2907
+crichton -> [('Airframe', 'Michael Crichton'), ('Timeline', 'MICHAEL CRICHTON')]
+koontz -> [('Icebound', 'Dean R. Koontz'), ('From the Corner of His Eye', 'Dean Koontz')]
+
+### 140 51cdfcfd
+Solución 3. Limpia los datos
+
+### 141 ac3c7087
+3. Corrige los nombres de autores en MAYÚSCULAS
+
+### 143 71aeee89
+Rows fixed: 3
+[{'title': 'Airframe', 'author': 'Michael Crichton', 'pub_year': 1997}, {'title': 'Timeline', 'author': 'Michael Crichton', 'pub_year': 2000}]
+
+### 144 a7ee675f
+Solución 4. SQLAlchemy + pandas
+
+### 145 583358a2
+4. Las 5 editoriales principales
+
+### 147 d66be211
+Solución 5. Una tabla de préstamos
+
+### 148 c2dbdc1d
+5. tabla loans con una clave foránea, y luego un JOIN
+
+### 149 c6f78736
+REFERENCES (una clave foránea) impide que un préstamo apunte a un libro que no existe,
+
+### 150 e5c6e5cf
+e impide eliminar un libro que sigue prestado:
+
+### 152 a2a5505c
+Avery    To Kill a Mockingbird                    due 2026-11-23
+Jordan   Pride and Prejudice                      due 2026-11-30
+Sam      Beloved (Plume Contemporary Fiction)     due 2026-12-07
+
+Delete blocked: update or delete on table "books" violates foreign key constraint "loans_book_id_fkey" on table "loans"
+
+### 154 3c2d2baa
+**Qué hacen aquí las herramientas de IA.** Los asistentes de programación con IA escriben código de bases de datos en Python. Mucho de lo que aprendieron usa el antiguo psycopg2 y construye el SQL con f-strings.
+
+### 155 4719fc17
+**Lo que necesitas saber para revisarlas.** Las consultas parametrizadas (marcadores `%s`), `commit()` y mantener las contraseñas fuera del código.
+
+### 156 d6b98f5f
+**Pruébalo.** Pídele a una IA código que busque un libro por un título que escribe el usuario. ¿El título se pasa como parámetro o se pega en la cadena de SQL? (No es para trabajos calificados; consulta la política de uso de IA del curso.)

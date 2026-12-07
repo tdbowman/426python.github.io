@@ -1,17 +1,17 @@
-# Loops in Python
+# Bucles en Python
 
-## What Are Loops?
+## ¿Qué son los bucles?
 
-Loops let you repeat code multiple times without writing it over and over. They're essential for processing collections of data and automating repetitive tasks.
+Los bucles te permiten repetir código muchas veces sin escribirlo una y otra vez. Son esenciales para procesar colecciones de datos y automatizar tareas repetitivas.
 
-## For Loops
+## Bucles for
 
-For loops iterate over a sequence (list, string, range, etc.).
+Los bucles for recorren una secuencia (lista, cadena, rango, etc.).
 
-### Basic For Loop
+### Bucle for básico
 
 ```python
-# Loop over a list
+# Recorre una lista
 fruits = ["apple", "banana", "cherry"]
 
 for fruit in fruits:
@@ -23,37 +23,37 @@ for fruit in fruits:
 # cherry
 ```
 
-### The range() Function
+### La función range()
 
-`range()` generates a sequence of numbers:
+`range()` genera una secuencia de números:
 
 ```python
-# range(stop) - from 0 to stop-1
+# range(stop): de 0 a stop-1
 for i in range(5):
-    print(i)  # Prints: 0, 1, 2, 3, 4
+    print(i)  # Imprime: 0, 1, 2, 3, 4
 
 # range(start, stop)
 for i in range(2, 6):
-    print(i)  # Prints: 2, 3, 4, 5
+    print(i)  # Imprime: 2, 3, 4, 5
 
 # range(start, stop, step)
 for i in range(0, 10, 2):
-    print(i)  # Prints: 0, 2, 4, 6, 8
+    print(i)  # Imprime: 0, 2, 4, 6, 8
 ```
 
-### Looping Over Strings
+### Recorrer cadenas
 
 ```python
 name = "Python"
 
 for letter in name:
     print(letter)
-# Prints each letter on a new line
+# Imprime cada letra en una línea nueva
 ```
 
-### Using enumerate()
+### Usar enumerate()
 
-Get both index and value:
+Obtén el índice y el valor a la vez:
 
 ```python
 fruits = ["apple", "banana", "cherry"]
@@ -67,9 +67,9 @@ for index, fruit in enumerate(fruits):
 # 2: cherry
 ```
 
-### Practical For Loop Examples
+### Ejemplos prácticos de bucles for
 
-**Example 1: Sum numbers**
+**Ejemplo 1: suma números**
 ```python
 numbers = [1, 2, 3, 4, 5]
 total = 0
@@ -80,7 +80,7 @@ for num in numbers:
 print(f"Sum: {total}")  # Sum: 15
 ```
 
-**Example 2: Find average**
+**Ejemplo 2: calcula un promedio**
 ```python
 grades = [85, 92, 78, 90, 88]
 total = 0
@@ -92,31 +92,31 @@ average = total / len(grades)
 print(f"Average: {average:.1f}")  # Average: 86.6
 ```
 
-**Example 3: Process names**
+**Ejemplo 3: procesa nombres**
 ```python
 names = ["alice", "bob", "charlie"]
 
 for name in names:
-    print(name.title())  # Capitalize each name
+    print(name.title())  # Pon en mayúscula la inicial de cada nombre
 ```
 
-## While Loops
+## Bucles while
 
-While loops repeat as long as a condition is True.
+Los bucles while se repiten mientras una condición sea True.
 
-### Basic While Loop
+### Bucle while básico
 
 ```python
 count = 0
 
 while count < 5:
     print(count)
-    count += 1  # CRITICAL: Must change condition eventually!
+    count += 1  # FUNDAMENTAL: ¡la condición tiene que cambiar en algún momento!
 
-# Prints: 0, 1, 2, 3, 4
+# Imprime: 0, 1, 2, 3, 4
 ```
 
-### User Input Loop
+### Bucle para pedir datos
 
 ```python
 password = ""
@@ -127,7 +127,7 @@ while password != "secret":
 print("Access granted!")
 ```
 
-### Input Validation
+### Validar la entrada
 
 ```python
 while True:
@@ -136,7 +136,7 @@ while True:
     if age_str.isdigit():
         age = int(age_str)
         if 0 < age < 120:
-            break  # Exit loop - valid input!
+            break  # Sale del bucle: ¡entrada válida!
         else:
             print("Age must be between 1 and 119")
     else:
@@ -145,61 +145,60 @@ while True:
 print(f"Your age is {age}")
 ```
 
-### Avoiding Infinite Loops
+### Evitar los bucles infinitos
 
 ```{warning}
-**Infinite loops run forever!** Always ensure the condition can become False.
+**¡Los bucles infinitos no terminan nunca!** Asegúrate siempre de que la condición pueda volverse False.
 
 ```python
-# BAD - Infinite loop:
+# MAL: bucle infinito:
 count = 0
 while count < 10:
     print(count)
-    # Forgot to increment count!
+    # ¡Se nos olvidó incrementar count!
 
-# GOOD - Will terminate:
+# BIEN: terminará:
 count = 0
 while count < 10:
     print(count)
-    count += 1  # Condition will eventually be False
+    count += 1  # La condición acabará siendo False
 
 ```
 ```
+## Sentencias de control de bucles
 
-## Loop Control Statements
-
-### break - Exit Loop Early
+### break: sale del bucle antes de tiempo
 
 ```python
-# Find first even number
+# Encuentra el primer número par
 numbers = [1, 3, 5, 8, 9, 10]
 
 for num in numbers:
     if num % 2 == 0:
         print(f"Found even number: {num}")
-        break  # Stop looking, we found one
+        break  # Deja de buscar, ya encontramos uno
 
-# Output: Found even number: 8
+# Salida: Found even number: 8
 ```
 
-### continue - Skip to Next Iteration
+### continue: pasa a la siguiente vuelta
 
 ```python
-# Print only odd numbers
+# Imprime solo los números impares
 for i in range(10):
     if i % 2 == 0:
-        continue  # Skip even numbers
+        continue  # Sáltate los números pares
     print(i)
 
-# Prints: 1, 3, 5, 7, 9
+# Imprime: 1, 3, 5, 7, 9
 ```
 
-### else with Loops
+### else en los bucles
 
-The `else` block runs if loop completes normally (no `break`):
+El bloque `else` se ejecuta si el bucle termina normalmente (sin `break`):
 
 ```python
-# Search for an item
+# Busca un elemento
 items = ["apple", "banana", "cherry"]
 search = "grape"
 
@@ -210,20 +209,20 @@ for item in items:
 else:
     print(f"{search} not found")
 
-# Output: grape not found
+# Salida: grape not found
 ```
 
-## Nested Loops
+## Bucles anidados
 
-Loops within loops - useful for multi-dimensional data:
+Bucles dentro de bucles; útiles para datos multidimensionales:
 
 ```python
-# Multiplication table
+# Tabla de multiplicar
 for i in range(1, 4):
     for j in range(1, 4):
         product = i * j
         print(f"{i} x {j} = {product}")
-    print()  # Blank line after each row
+    print()  # Línea en blanco después de cada fila
 
 # Salida:
 # 1 x 1 = 1
@@ -236,12 +235,12 @@ for i in range(1, 4):
 # ...
 ```
 
-**Pattern Example:**
+**Ejemplo de patrón:**
 ```python
 for i in range(5):
     for j in range(i + 1):
         print("*", end="")
-    print()  # New line
+    print()  # Línea nueva
 
 # Salida:
 # *
@@ -253,10 +252,10 @@ for i in range(5):
 
 ## Ejemplos prácticos
 
-### Example 1: Grade Calculator
+### Ejemplo 1: calculadora de calificaciones
 
 ```python
-# Get multiple grades from user
+# Pide varias calificaciones al usuario
 grades = []
 
 while True:
@@ -286,10 +285,10 @@ if grades:
     print(f"Lowest: {lowest}")
 ```
 
-### Example 2: Find Prime Numbers
+### Ejemplo 2: encuentra números primos
 
 ```python
-# Find all prime numbers up to n
+# Encuentra todos los números primos hasta n
 n = 20
 primes = []
 
@@ -307,7 +306,7 @@ for num in range(2, n + 1):
 print(f"Primes up to {n}: {primes}")
 ```
 
-### Example 3: Process Shopping List
+### Ejemplo 3: procesa una lista de compras
 
 ```python
 shopping_list = []
@@ -326,18 +325,18 @@ while True:
     else:
         print("Please enter an item name")
 
-# Display list
+# Muestra la lista
 print("\nYour Shopping List:")
 for index, item in enumerate(shopping_list, start=1):
     print(f"{index}. {item}")
 ```
 
-## Common Patterns
+## Patrones comunes
 
-### Accumulator Pattern
+### Patrón acumulador
 
 ```python
-# Count positive numbers
+# Cuenta los números positivos
 numbers = [5, -2, 8, -1, 3, 0]
 positive_count = 0
 
@@ -348,10 +347,10 @@ for num in numbers:
 print(f"Positive numbers: {positive_count}")
 ```
 
-### Search Pattern
+### Patrón de búsqueda
 
 ```python
-# Find item position
+# Encuentra la posición de un elemento
 names = ["Alice", "Bob", "Charlie", "David"]
 search_name = "Charlie"
 position = -1
@@ -367,10 +366,10 @@ else:
     print("Not found")
 ```
 
-### Filter Pattern
+### Patrón de filtro
 
 ```python
-# Get even numbers
+# Obtén los números pares
 numbers = [1, 2, 3, 4, 5, 6, 7, 8]
 even_numbers = []
 
@@ -381,53 +380,53 @@ for num in numbers:
 print(even_numbers)  # [2, 4, 6, 8]
 ```
 
-## Loop Efficiency Tips
+## Consejos de eficiencia con bucles
 
 ```{tip}
-1. **Pre-calculate when possible** - Don't recalculate the same value each iteration
-2. **Break early** - Exit loop as soon as you find what you need
-3. **Use appropriate loop** - For loops for known iterations, while for conditions
-4. **Avoid modifying list while iterating** - Can cause unexpected behavior
+1. **Calcula de antemano cuando puedas**: no vuelvas a calcular el mismo valor en cada vuelta
+2. **Sal pronto**: sal del bucle en cuanto encuentres lo que necesitas
+3. **Usa el bucle adecuado**: for cuando conoces el número de vueltas, while para condiciones
+4. **No modifiques una lista mientras la recorres**: puede producir un comportamiento inesperado
 ```
 
-## Practice Exercises
+## Ejercicios de práctica
 
-```{admonition} Try It Yourself
+```{admonition} Pruébalo tú
 :class: tip
 
-1. **FizzBuzz:** Print numbers 1-100, but:
-   - "Fizz" for multiples of 3
-   - "Buzz" for multiples of 5
-   - "FizzBuzz" for multiples of both
+1. **FizzBuzz:** imprime los números del 1 al 100, pero:
+   - "Fizz" para los múltiplos de 3
+   - "Buzz" para los múltiplos de 5
+   - "FizzBuzz" para los múltiplos de ambos
 
-2. **Reverse a String:** Use a loop to reverse any string
+2. **Invierte una cadena:** usa un bucle para invertir cualquier cadena
 
-3. **Password Strength:** Check if password has:
-   - At least 8 characters
-   - Uppercase and lowercase
-   - At least one digit
+3. **Seguridad de una contraseña:** comprueba que la contraseña tenga:
+   - Al menos 8 caracteres
+   - Mayúsculas y minúsculas
+   - Al menos un dígito
 
-4. **Number Guessing Game:** Computer picks random number, user guesses until correct
+4. **Juego de adivinar el número:** la computadora elige un número al azar y el usuario adivina hasta acertar
 ```
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI writes `for` and `while` loops in seconds, including the classic bugs: off-by-one ranges, loops that never stop, and lists changed while being looped over.
+**Qué hacen aquí las herramientas de IA.** La IA escribe bucles `for` y `while` en segundos, incluidos los errores clásicos: rangos con uno de más o de menos, bucles que nunca terminan y listas que cambian mientras se recorren.
 
-**What you need to know to check them.** What `range()` includes and excludes, what makes a `while` loop end, and why you shouldn't remove items from a list you're looping over.
+**Lo que necesitas saber para revisarlas.** Qué incluye y qué excluye `range()`, qué hace que un bucle `while` termine y por qué no debes quitar elementos de una lista que estás recorriendo.
 
-**Try it.** Ask an AI for a loop that removes overdue books from a list while looping over it. Test it with two overdue books in a row. Are both removed? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA un bucle que quite los libros vencidos de una lista mientras la recorre. Pruébalo con dos libros vencidos seguidos. ¿Se quitan los dos? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **For loops** - Iterate over sequences  
-✅ **While loops** - Repeat while condition is True  
-✅ **break** - Exit loop early  
-✅ **continue** - Skip to next iteration  
-✅ **Nested loops** - Loops within loops  
-✅ **Common patterns** - Accumulate, search, filter  
+✅ **Bucles for**: recorren secuencias  
+✅ **Bucles while**: repiten mientras la condición sea True  
+✅ **break**: sale del bucle antes de tiempo  
+✅ **continue**: pasa a la siguiente vuelta  
+✅ **Bucles anidados**: bucles dentro de bucles  
+✅ **Patrones comunes**: acumular, buscar, filtrar  
 
 ---
 
-**Next:** Practice with exercises!
+**Siguiente:** ¡practica con los ejercicios!

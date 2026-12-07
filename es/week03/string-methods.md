@@ -1,10 +1,10 @@
-# String Methods and User Input
+# Métodos de cadenas y entrada del usuario
 
-## String Methods
+## Métodos de cadenas
 
-Python provides many built-in methods to manipulate strings. Remember: **strings are immutable** - these methods return NEW strings, they don't change the original.
+Python ofrece muchos métodos integrados para manipular cadenas. Recuerda: **las cadenas son inmutables**; estos métodos devuelven cadenas NUEVAS y no cambian la original.
 
-### Case Conversion Methods
+### Métodos para cambiar mayúsculas y minúsculas
 
 ```python
 message = "hello WORLD"
@@ -15,83 +15,83 @@ print(message.title())      # "Hello World"
 print(message.capitalize()) # "Hello world"
 ```
 
-**When to use each:**
-- `.upper()` - Comparing strings (case-insensitive), acronyms
-- `.lower()` - Normalizing input for comparison
-- `.title()` - Names, headings
-- `.capitalize()` - Sentences
+**Cuándo usar cada uno:**
+- `.upper()`: comparar cadenas (sin distinguir mayúsculas), siglas
+- `.lower()`: normalizar la entrada para compararla
+- `.title()`: nombres, títulos
+- `.capitalize()`: oraciones
 
-### Whitespace Removal
+### Quitar espacios en blanco
 
 ```python
 text = "   hello world   "
 
-print(text.strip())   # "hello world" (both ends)
-print(text.lstrip())  # "hello world   " (left only)
-print(text.rstrip())  # "   hello world" (right only)
+print(text.strip())   # "hello world" (ambos extremos)
+print(text.lstrip())  # "hello world   " (solo a la izquierda)
+print(text.rstrip())  # "   hello world" (solo a la derecha)
 ```
 
 ```{tip}
-**Always `.strip()` user input!** Users often accidentally add spaces.
+**¡Aplica siempre `.strip()` a la entrada del usuario!** Es común que los usuarios agreguen espacios sin querer.
 ```
 
-### Finding and Replacing
+### Buscar y reemplazar
 
 ```python
 sentence = "Python is fun. Python is powerful."
 
-# Replace
+# Reemplazar
 new_sentence = sentence.replace("Python", "Programming")
 print(new_sentence)  # "Programming is fun. Programming is powerful."
 
-# Find (returns index or -1 if not found)
+# Buscar (devuelve el índice, o -1 si no lo encuentra)
 position = sentence.find("fun")
 print(position)  # 10
 
-# Count occurrences
+# Contar las apariciones
 count = sentence.count("Python")
 print(count)  # 2
 ```
 
-### Splitting and Joining
+### Dividir y unir
 
 ```python
-# Split - breaks string into list
+# Split: divide la cadena en una lista
 sentence = "apple,banana,cherry,date"
 fruits = sentence.split(",")
 print(fruits)  # ['apple', 'banana', 'cherry', 'date']
 
-# Split on whitespace (default)
+# Divide por los espacios en blanco (lo predeterminado)
 words = "Hello world from Python".split()
 print(words)  # ['Hello', 'world', 'from', 'Python']
 
-# Join - combines list into string
+# Join: combina una lista en una cadena
 fruits = ['apple', 'banana', 'cherry']
 result = ", ".join(fruits)
 print(result)  # "apple, banana, cherry"
 ```
 
-### Checking String Content
+### Revisar el contenido de una cadena
 
 ```python
 filename = "document.pdf"
 email = "user@example.com"
 
-# Starts with / Ends with
+# Empieza con / termina con
 print(filename.endswith(".pdf"))  # True
 print(email.startswith("admin"))  # False
 
-# Check if all characters are...
+# Comprueba si todos los caracteres son...
 print("123".isdigit())    # True
 print("abc".isalpha())    # True
 print("abc123".isalnum()) # True
 ```
 
-## User Input
+## Entrada del usuario
 
-The `input()` function lets you get data from users.
+La función `input()` te permite obtener datos de los usuarios.
 
-### Basic Input
+### Entrada básica
 
 ```python
 name = input("What is your name? ")
@@ -104,41 +104,41 @@ What is your name? Alice
 Hello, Alice
 ```
 
-### Critical Rule: Input Returns Strings
+### Regla fundamental: input devuelve cadenas
 
 ```python
 age = input("How old are you? ")
-print(type(age))  # <class 'str'> - It's a STRING!
+print(type(age))  # <class 'str'>: ¡es una CADENA!
 
-# This will cause an error:
-# next_year = age + 1  # TypeError!
+# Esto causará un error:
+# next_year = age + 1  # ¡TypeError!
 
-# Must convert first:
+# Primero hay que convertir:
 age_num = int(age)
 next_year = age_num + 1
 print("Next year you'll be", next_year)
 ```
 
-### Converting Input
+### Convertir la entrada
 
 ```python
-# Get a number
+# Obtén un número
 age = int(input("Enter your age: "))
 
-# Get a decimal
+# Obtén un decimal
 price = float(input("Enter price: "))
 
-# Multiple inputs on one line
+# Varios datos en una sola línea
 full_name = input("Enter first and last name: ")
-first, last = full_name.split()  # Split into two parts
+first, last = full_name.split()  # Divide en dos partes
 ```
 
-### Input Validation
+### Validar la entrada
 
-Always check that input is what you expect:
+Comprueba siempre que la entrada sea lo que esperas:
 
 ```python
-# Simple validation
+# Validación sencilla
 age_str = input("Enter your age: ")
 
 if age_str.isdigit():
@@ -147,7 +147,7 @@ if age_str.isdigit():
 else:
     print("That's not a valid age!")
 
-# Better validation with try/except (preview)
+# Mejor validación con try/except (adelanto)
 try:
     age = int(input("Enter your age: "))
     if age < 0 or age > 120:
@@ -158,26 +158,26 @@ except ValueError:
     print("Please enter a number!")
 ```
 
-## String Formatting
+## Formato de cadenas
 
-### F-Strings (Recommended - Python 3.6+)
+### F-strings (recomendadas; Python 3.6+)
 
-The modern, clean way to format strings:
+La forma moderna y limpia de dar formato a las cadenas:
 
 ```python
 name = "Alice"
 age = 25
 height = 5.7
 
-# Basic f-string
+# F-string básica
 message = f"My name is {name} and I'm {age} years old."
 print(message)
 
-# Expressions inside {}
+# Expresiones dentro de {}
 print(f"Next year I'll be {age + 1}")
 print(f"My height in inches: {height * 12}")
 
-# Formatting numbers
+# Formato de números
 pi = 3.14159265359
 print(f"Pi to 2 decimals: {pi:.2f}")  # 3.14
 print(f"Pi to 4 decimals: {pi:.4f}")  # 3.1416
@@ -186,9 +186,9 @@ price = 19.5
 print(f"Price: ${price:.2f}")  # Price: $19.50
 ```
 
-### .format() Method
+### El método .format()
 
-Older but still used:
+Más antiguo, pero se sigue usando:
 
 ```python
 name = "Bob"
@@ -197,92 +197,92 @@ score = 95.7
 message = "Student {} scored {:.1f}%".format(name, score)
 print(message)  # Student Bob scored 95.7%
 
-# Named placeholders
+# Marcadores con nombre
 message = "Hello {name}, you scored {score}".format(name="Alice", score=100)
 ```
 
-### Format Specifications
+### Especificaciones de formato
 
 ```python
 number = 1234.5678
 
-print(f"{number:.2f}")   # 1234.57 (2 decimal places)
-print(f"{number:.0f}")   # 1235 (rounded, no decimals)
-print(f"{number:,.2f}")  # 1,234.57 (with comma separator)
-print(f"{number:10.2f}") # "   1234.57" (width 10, right-aligned)
+print(f"{number:.2f}")   # 1234.57 (2 decimales)
+print(f"{number:.0f}")   # 1235 (redondeado, sin decimales)
+print(f"{number:,.2f}")  # 1,234.57 (con separador de miles)
+print(f"{number:10.2f}") # "   1234.57" (ancho 10, alineado a la derecha)
 ```
 
-## Escape Characters
+## Caracteres de escape
 
-Special characters in strings:
+Caracteres especiales dentro de las cadenas:
 
 ```python
-# Newline
+# Salto de línea
 print("Line 1\nLine 2")
 # Salida:
 # Line 1
 # Line 2
 
-# Tab
+# Tabulación
 print("Name:\tAlice\nAge:\t25")
 # Salida:
 # Name:   Alice
 # Age:    25
 
-# Backslash
+# Barra invertida
 print("Path: C:\\Users\\Documents")
-# Output: Path: C:\Users\Documents
+# Salida: Path: C:\Users\Documents
 
-# Quotes within strings
+# Comillas dentro de las cadenas
 print("She said, \"Hello!\"")
-# Output: She said, "Hello!"
+# Salida: She said, "Hello!"
 
-# Alternative: use different quote types
+# Alternativa: usa otro tipo de comillas
 print('She said, "Hello!"')
 ```
 
-## String Slicing
+## Rebanado de cadenas
 
-Access parts of strings using indices:
+Accede a partes de las cadenas mediante índices:
 
 ```python
 text = "Python"
-#       012345  (positive indices)
-#      -6-5-4-3-2-1 (negative indices)
+#       012345  (índices positivos)
+#      -6-5-4-3-2-1 (índices negativos)
 
-# Single character
+# Un solo carácter
 print(text[0])   # "P"
-print(text[-1])  # "n" (last character)
+print(text[-1])  # "n" (el último carácter)
 
-# Slicing [start:end]
-print(text[0:3]) # "Pyt" (indices 0, 1, 2)
-print(text[2:])  # "thon" (from index 2 to end)
-print(text[:4])  # "Pyth" (from start to index 4)
+# Rebanado [inicio:fin]
+print(text[0:3]) # "Pyt" (índices 0, 1, 2)
+print(text[2:])  # "thon" (del índice 2 al final)
+print(text[:4])  # "Pyth" (del principio al índice 4)
 
-# Negative slicing
-print(text[-3:]) # "hon" (last 3 characters)
+# Rebanado negativo
+print(text[-3:]) # "hon" (los 3 últimos caracteres)
 
-# Step value [start:end:step]
-print(text[::2])  # "Pto" (every 2nd character)
-print(text[::-1]) # "nohtyP" (reverse!)
+# Valor de paso [inicio:fin:paso]
+print(text[::2])  # "Pto" (uno de cada 2 caracteres)
+print(text[::-1]) # "nohtyP" (¡al revés!)
 ```
 
 ## Ejemplos prácticos
 
-### Example 1: Clean and Format Name
+### Ejemplo 1: limpiar y dar formato a un nombre
 
 ```python
-# Get name from user
+# Obtén el nombre del usuario
 name = input("Enter your full name: ")
 
-# Clean it up
-name = name.strip()  # Remove extra spaces
-name = name.title()  # Capitalize properly
+# Límpialo
+name = name.strip()  # Quita los espacios de más
+name = name.title()  # Pon bien las mayúsculas
 
 print(f"Welcome, {name}!")
 ```
 
-### Example 2: Email Validator (Simple)
+### Ejemplo 2: validador de correo electrónico (sencillo)
 
 ```python
 email = input("Enter your email: ").strip().lower()
@@ -296,20 +296,20 @@ else:
     print("Email must contain @ and a domain")
 ```
 
-### Example 3: Build a Receipt
+### Ejemplo 3: construye un recibo
 
 ```python
-# Get purchase info
+# Obtén los datos de la compra
 item = input("Item name: ").strip().title()
 price = float(input("Price: $"))
 quantity = int(input("Quantity: "))
 
-# Calculate
+# Calcula
 subtotal = price * quantity
 tax = subtotal * 0.08
 total = subtotal + tax
 
-# Print formatted receipt
+# Imprime el recibo con formato
 print("\n" + "=" * 30)
 print("RECEIPT")
 print("=" * 30)
@@ -323,47 +323,47 @@ print(f"TOTAL:    ${total:.2f}")
 print("=" * 30)
 ```
 
-## Practice Exercises
+## Ejercicios de práctica
 
-```{admonition} Try It Yourself
+```{admonition} Pruébalo tú
 :class: tip
 
-1. **Name Formatter:**
-   - Ask for first and last name
-   - Display in formats: "LAST, First" and "First Last"
+1. **Formateador de nombres:**
+   - Pide el nombre y el apellido
+   - Muéstralos en los formatos "APELLIDO, Nombre" y "Nombre Apellido"
 
-2. **Word Counter:**
-   - Get a sentence from user
-   - Count total words
-   - Count specific word occurrences
+2. **Contador de palabras:**
+   - Pide una oración al usuario
+   - Cuenta el total de palabras
+   - Cuenta cuántas veces aparece una palabra concreta
 
-3. **Password Validator:**
-   - Check length >= 8
-   - Contains uppercase and lowercase
-   - Contains at least one digit
+3. **Validador de contraseñas:**
+   - Comprueba que la longitud sea >= 8
+   - Que contenga mayúsculas y minúsculas
+   - Que contenga al menos un dígito
 
-4. **Mad Libs:**
-   - Ask for noun, verb, adjective, place
-   - Insert into a story template
+4. **Historias locas (Mad Libs):**
+   - Pide un sustantivo, un verbo, un adjetivo y un lugar
+   - Insértalos en una plantilla de historia
 ```
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** Asked to "clean up" text, AI chains string methods like `.strip()`, `.lower()`, and `.title()`.
+**Qué hacen aquí las herramientas de IA.** Cuando le pides que "limpie" un texto, la IA encadena métodos de cadenas como `.strip()`, `.lower()` y `.title()`.
 
-**What you need to know to check them.** What each method actually does to real data. `.title()`, for example, turns "McDonald" into "Mcdonald" and "van der Berg" into "Van Der Berg".
+**Lo que necesitas saber para revisarlas.** Qué le hace realmente cada método a los datos reales. `.title()`, por ejemplo, convierte "McDonald" en "Mcdonald" y "van der Berg" en "Van Der Berg".
 
-**Try it.** Ask an AI to clean a list of names that includes "McDonald", "O'Neil", "José", and "van der Berg". Whose name did its code change? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA que limpie una lista de nombres que incluya "McDonald", "O'Neil", "José" y "van der Berg". ¿A quién le cambió el nombre su código? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **String methods** - Powerful tools for text manipulation  
-✅ **User input** - Always returns strings, validate and convert  
-✅ **F-strings** - Modern, clean formatting  
-✅ **Escape characters** - Handle special formatting needs  
-✅ **Slicing** - Extract parts of strings efficiently  
+✅ **Métodos de cadenas**: herramientas potentes para manipular texto  
+✅ **Entrada del usuario**: siempre devuelve cadenas; valídala y conviértela  
+✅ **F-strings**: formato moderno y limpio  
+✅ **Caracteres de escape**: para necesidades de formato especiales  
+✅ **Rebanado**: extrae partes de las cadenas con eficiencia  
 
 ---
 
-**Next:** Continue practicing with more exercises!
+**Siguiente:** ¡sigue practicando con más ejercicios!

@@ -1,0 +1,88 @@
+### 1 f92c1129
+# Recorrido guiado de la semana 12: de los diccionarios a las clases
+
+### 2 d7450d0c
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week12/walkthrough.ipynb)
+
+### 3 1087917d
+**Tema:** clases, objetos, __init__, self, herencia, encapsulamiento
+
+### 4 150a1289
+En la semana 7 contamos la circulación con diccionarios. Funcionó, pero las reglas sobre esos datos estaban repartidas por todo el programa. Lo reorganizaremos en clases, donde los datos y las reglas que los gobiernan están juntos. Este es también el diseño que convertirás en un robot en el Bloque 4.
+
+### 6 ca62b427
+## Paso 1: donde los diccionarios empiezan a doler
+
+### 7 bbe527ac
+Nada te impide escribir una clave con un error, o un número de préstamos negativo, u olvidar
+qué campos se supone que tiene un registro.
+
+### 8 79006d19
+error de dedo: a Python le parece perfecto
+
+### 9 808f2d7c
+un disparate: también está bien, hasta donde sabe el dict
+
+### 10 d55481ac
+## Paso 2: una clase define la forma una sola vez
+
+### 11 c829230d
+`__init__` se ejecuta cuando construyes uno. `self` es el objeto que se está construyendo.
+
+### 12 fca58293
+## Paso 3: __str__ lo hace imprimible
+
+### 13 e4c1af8a
+Sin él obtienes una dirección de memoria. Escribe uno para cada clase.
+
+### 14 6cba8280
+## Paso 4: los métodos ponen las reglas junto a los datos
+
+### 15 f349348f
+`check_out` no se puede olvidar ni hacer mal, porque es la única forma de hacerlo.
+
+### 16 cdcde656
+## Paso 5: las propiedades protegen las invariantes
+
+### 17 79e03d7d
+"Los préstamos nunca pueden ser negativos" ahora lo hace cumplir el propio objeto, no
+quien se acuerde.
+
+### 18 ec8ae20e
+## Paso 6: herencia para lo que es distinto
+
+### 19 150b00b6
+Un DVD es un material de la biblioteca que simplemente tiene un préstamo más corto. No reescribas
+toda la clase: sobrescribe el único método.
+
+### 20 ef7cf535
+## Paso 7: composición, una colección que es dueña de sus miembros
+
+### 21 0b694680
+Una sucursal **tiene** materiales. La clase de la sucursal los guarda y responde preguntas sobre
+el conjunto.
+
+### 24 519eeb06
+El contador de la semana 7, reconstruido. La misma salida, pero ahora las reglas viven dentro de los
+objetos, y agregar un tipo de material nuevo no toca para nada el código del informe.
+
+### 25 006a8ab4
+Semana 12: el contador de circulación, como objetos
+
+### 26 38cb898a
+nunca sale del edificio
+
+### 27 56ff2697
+se devuelve de inmediato, para la demostración
+
+### 30 1ce7ae72
+**1.** Agrega una clase `Periodical` con un periodo de préstamo de 3 días. Fíjate en que `report()` no necesita ningún cambio: es el polimorfismo haciendo su trabajo.
+
+### 31 e2745b86
+**2.** Dale a `LibraryItem` una lista `history` que registre cada préstamo e imprímela para Dune.
+
+### 32 0f06746e
+**3.** Haz que `Branch.borrow` se niegue cuando el material ya está prestado, en lugar de devolverlo de inmediato.
+
+### 33 7ac09fce
+**4.** Compara la celda terminada con el recorrido guiado de la semana 7. ¿Cuál preferirías ampliar dentro de seis meses?

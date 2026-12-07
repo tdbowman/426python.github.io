@@ -1,0 +1,182 @@
+### 1 1b0460fa
+# Semana 12: Programación orientada a objetos (POO)
+
+### 3 a2d6c66f
+¡Te damos la bienvenida a la semana 12! La programación orientada a objetos (POO) es un paradigma de programación potente que te permite organizar el código en torno a objetos y clases.
+
+### 4 8dcee8b4
+## Mira: clases y objetos
+
+### 5 4a18bf23
+**Animación de la semana 12 (1:00).** De los diccionarios a los planos: datos y comportamiento juntos. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
+
+### 7 ee504506
+**Un dict como registro**
+
+### 8 bd63d00a
+- Hasta ahora, un libro ha sido un diccionario.
+- Sencillo y flexible.
+- Ahora, un error de dedo: lons en lugar de loans.
+- ¡Ningún error! El diccionario simplemente agrega una clave nueva. loans sigue en 42, y el error se esconde. Nada dice qué debe contener un libro.
+
+### 9 f1c23d6a
+**Una clase como plano**
+
+### 10 921aedd5
+- Una clase es un plano. Book define lo que tiene todo libro (title, on_shelf) y lo que puede hacer (check_out), todo en un solo lugar.
+
+### 11 f32e80db
+**Crea objetos**
+
+### 12 95263345
+- `Book("Dune")` crea un objeto y ejecuta `__init__`. self es el objeto nuevo, así que self.title = title guarda 'Dune' en él.
+- beloved es un segundo objeto del mismo plano, con sus propios datos aparte.
+- `dune.check_out()` ejecuta el método con self = dune, así que solo el on_shelf de dune pasa a False.
+- beloved no se toca. Cada objeto conserva su propio estado.
+
+### 13 63448854
+**Idea clave:** una clase es un plano. Cada objeto tiene su propio estado. `__init__` pone los atributos iniciales de un objeto, self significa "este objeto en particular" y un método como `check_out()` cambia solo el objeto sobre el que se llama.
+
+### 15 9048e5d8
+- Comprender los conceptos de la POO (clases, objetos, herencia)
+- Crear clases y objetos
+- Usar atributos y métodos
+- Comprender `__init__` y `self`
+- Implementar la herencia
+- Usar los principios del encapsulamiento
+- Aplicar la POO a problemas reales
+
+### 17 8a89ceb6
+1. **Clases y objetos**
+   - ¿Qué son las clases?
+   - Crear clases
+   - Crear instancias de objetos
+   - Clase frente a instancia
+
+### 18 b45b3220
+2. **Atributos y métodos**
+   - Atributos de instancia
+   - Atributos de clase
+   - Métodos de instancia
+   - El constructor `__init__`
+
+### 19 17fcbe94
+3. **Métodos especiales**
+   - `__str__` y `__repr__`
+   - `__len__`, `__eq__`
+   - Métodos mágicos
+
+### 20 6c1efae1
+4. **Herencia**
+   - Clases padre e hija
+   - Sobrescribir métodos
+   - La función `super()`
+   - Herencia múltiple
+
+### 21 4e7bf358
+5. **Encapsulamiento**
+   - Atributos privados
+   - Métodos getter y setter
+   - Decoradores de propiedades
+
+### 24 af6deeb0
+- **Discusión semanal**: participa en el foro
+
+### 26 2dc4c514
+**Obligatorias:**
+- Por definir
+
+### 27 3a2a64f0
+## Guía rápida de POO
+
+### 28 e310f43b
+### Crear una clase
+
+### 29 c5da3f11
+Atributo de clase
+
+### 30 edb7861f
+Constructor
+
+### 31 0f5c6f44
+Atributos de instancia
+
+### 32 cef505a4
+Método de instancia
+
+### 33 9096a9df
+Crea objetos
+
+### 34 2d9b052c
+Usa los métodos
+
+### 35 062c9f6e
+"Buddy says Woof!"
+
+### 36 8b00bde8
+"Buddy is 3 years old"
+
+### 37 f1b74b25
+"Canis familiaris"
+
+### 38 53602711
+### El método __str__
+
+### 39 4f325a7b
+'1984' by George Orwell (1949)
+
+### 40 d77d1ce8
+### Herencia
+
+### 42 b1933288
+"Whiskers says Meow!"
+
+### 43 936629d0
+### Usar super()
+
+### 44 5a66ea70
+"Toyota Camry with 4 doors"
+
+### 45 e41aa4c4
+### Ejemplo práctico: una cuenta bancaria
+
+### 47 bbdcb3fb
+"Account(Alice): $1300.00"
+
+### 48 22e68466
+### Encapsulamiento con propiedades
+
+### 50 89f2fd1b
+77.0
+
+### 51 57eb3a49
+30.0
+
+### 52 e889f495
+## Cuándo usar la POO
+
+### 53 8036b10c
+Usa clases cuando:
+- Tienes datos con comportamientos relacionados
+- Necesitas varias instancias de algo
+- Quieres organizar código complejo
+- Modelas entidades del mundo real
+
+### 54 697401d3
+Ejemplos:
+- Cuentas de usuario
+- Productos de un inventario
+- Personajes de un juego
+- Registros de una base de datos
+- Componentes de una interfaz
+
+### 56 c4e895d6
+La IA genera clases rápidamente, a veces más de las que necesitas. Saber para qué sirven los objetos es la forma de juzgar si una clase ayuda. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 58 c41962fd
+✅ **Clases**: planos para crear objetos
+✅ **Objetos**: instancias de las clases
+✅ **`__init__`**: el método constructor
+✅ **self**: referencia a la instancia actual
+✅ **Herencia**: reutiliza y amplía clases
+✅ **Encapsulamiento**: oculta los detalles de la implementación

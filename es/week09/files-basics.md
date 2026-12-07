@@ -1,13 +1,13 @@
-# Working with Files in Python
+# Trabajar con archivos en Python
 
-## Opening and Reading Files
+## Abrir y leer archivos
 
 ```{tip}
-**Run the examples yourself.** The examples on this page read a few small files. Run this once (in a notebook, in Colab, or in a `.py` file) to create them in your current folder, then every example below works as written.
+**Ejecuta tú mismo los ejemplos.** Los ejemplos de esta página leen algunos archivos pequeños. Ejecuta esto una vez (en un cuaderno, en Colab o en un archivo `.py`) para crearlos en tu carpeta actual; así cada ejemplo de abajo funciona tal como está escrito.
 ```
 
 ```python
-# Create the sample files used on this page
+# Crea los archivos de ejemplo que usa esta página
 import csv
 
 with open("data.txt", "w") as f:
@@ -32,50 +32,50 @@ print("Sample files created: data.txt, story.txt, document.txt, server.log, stud
 ```
 
 
-### The Basic Way (Not Recommended)
+### La forma básica (no se recomienda)
 
 ```python
-# Open file
+# Abre el archivo
 file = open("data.txt", "r")
 
-# Read content
+# Lee el contenido
 content = file.read()
 print(content)
 
-# MUST close file!
+# ¡HAY que cerrar el archivo!
 file.close()
 ```
 
-### The Better Way - with Statement
+### La mejor forma: la sentencia with
 
 ```python
-# File automatically closes when done
+# El archivo se cierra solo al terminar
 with open("data.txt", "r") as file:
     content = file.read()
     print(content)
 
-# File is already closed here!
+# ¡Aquí el archivo ya está cerrado!
 ```
 
 ```{important}
-**Always use `with open()` for file operations!**  
-It automatically closes files even if errors occur.
+**¡Usa siempre `with open()` para trabajar con archivos!**  
+Cierra los archivos automáticamente aunque ocurran errores.
 ```
 
-## File Modes
+## Modos de archivo
 
-| Mode | Meaning | Creates if Missing? |
+| Modo | Significado | ¿Lo crea si no existe? |
 |------|---------|---------------------|
-| `'r'` | Read (default) | No - Error if missing |
-| `'w'` | Write (overwrites!) | Yes |
-| `'a'` | Append | Yes |
-| `'r+'` | Read and write | No |
-| `'w+'` | Write and read | Yes |
-| `'b'` | Binary mode | Use with others: 'rb', 'wb' |
+| `'r'` | Leer (predeterminado) | No: error si no existe |
+| `'w'` | Escribir (¡sobrescribe!) | Sí |
+| `'a'` | Agregar al final | Sí |
+| `'r+'` | Leer y escribir | No |
+| `'w+'` | Escribir y leer | Sí |
+| `'b'` | Modo binario | Se combina con otros: 'rb', 'wb' |
 
-## Reading Files
+## Leer archivos
 
-### read() - Entire File as String
+### read(): el archivo completo como cadena
 
 ```python
 with open("story.txt", "r") as file:
@@ -84,27 +84,27 @@ with open("story.txt", "r") as file:
     print(type(content))  # str
 ```
 
-### readline() - One Line at a Time
+### readline(): una línea a la vez
 
 ```python
 with open("data.txt", "r") as file:
     line1 = file.readline()
     line2 = file.readline()
-    print(line1)  # First line
-    print(line2)  # Second line
+    print(line1)  # Primera línea
+    print(line2)  # Segunda línea
 ```
 
-### readlines() - All Lines as List
+### readlines(): todas las líneas como lista
 
 ```python
 with open("data.txt", "r") as file:
     lines = file.readlines()
     print(type(lines))  # list
     for line in lines:
-        print(line.strip())  # Remove \n
+        print(line.strip())  # Quita el \n
 ```
 
-### Best Way - Iterate Directly
+### La mejor forma: recorrerlo directamente
 
 ```python
 with open("data.txt", "r") as file:
@@ -112,26 +112,26 @@ with open("data.txt", "r") as file:
         print(line.strip())
 ```
 
-## Writing Files
+## Escribir archivos
 
-### Write to File
+### Escribir en un archivo
 
 ```python
-# Write (overwrites file!)
+# Escribe (¡sobrescribe el archivo!)
 with open("output.txt", "w") as file:
     file.write("Hello, World!\n")
     file.write("This is line 2.\n")
 ```
 
-### Append to File
+### Agregar al final de un archivo
 
 ```python
-# Append (adds to end)
+# Agrega (añade al final)
 with open("log.txt", "a") as file:
     file.write("New log entry\n")
 ```
 
-### Write Multiple Lines
+### Escribir varias líneas
 
 ```python
 lines = [
@@ -144,9 +144,9 @@ with open("output.txt", "w") as file:
     file.writelines(lines)
 ```
 
-## CSV Files
+## Archivos CSV
 
-### Reading CSV
+### Leer un CSV
 
 ```python
 import csv
@@ -154,15 +154,15 @@ import csv
 with open("students.csv", "r") as file:
     reader = csv.reader(file)
     
-    # Skip header
+    # Sáltate el encabezado
     header = next(reader)
     
-    # Process rows
+    # Procesa las filas
     for row in reader:
-        print(row)  # row is a list
+        print(row)  # row es una lista
 ```
 
-### Writing CSV
+### Escribir un CSV
 
 ```python
 import csv
@@ -178,18 +178,18 @@ with open("output.csv", "w", newline='') as file:
     writer.writerows(students)
 ```
 
-### CSV with Dictionaries
+### CSV con diccionarios
 
 ```python
 import csv
 
-# Reading
+# Lectura
 with open("students.csv", "r") as file:
     reader = csv.DictReader(file)
     for row in reader:
         print(row["Name"], row["Age"])
 
-# Writing
+# Escritura
 students = [
     {"Name": "Alice", "Age": 20},
     {"Name": "Bob", "Age": 21}
@@ -202,7 +202,7 @@ with open("output.csv", "w", newline='') as file:
     writer.writerows(students)
 ```
 
-## Error Handling
+## Manejo de errores
 
 ```python
 try:
@@ -217,7 +217,7 @@ except PermissionError:
 
 ## Ejemplos prácticos
 
-### Example 1: Word Counter
+### Ejemplo 1: contador de palabras
 
 ```python
 with open("document.txt", "r") as file:
@@ -226,7 +226,7 @@ with open("document.txt", "r") as file:
     print(f"Word count: {len(words)}")
 ```
 
-### Example 2: Log Analyzer
+### Ejemplo 2: analizador de registros
 
 ```python
 error_count = 0
@@ -239,21 +239,21 @@ with open("server.log", "r") as file:
 print(f"\nTotal errors: {error_count}")
 ```
 
-### Example 3: Grade Report
+### Ejemplo 3: informe de calificaciones
 
 ```python
-# Read grades
+# Lee las calificaciones
 grades = {}
 with open("grades.csv", "r") as file:
     reader = csv.reader(file)
-    next(reader)  # Skip header
+    next(reader)  # Sáltate el encabezado
     for name, score in reader:
         grades[name] = int(score)
 
 # Calcula las estadísticas
 average = sum(grades.values()) / len(grades)
 
-# Write report
+# Escribe el informe
 with open("report.txt", "w") as file:
     file.write("Grade Report\n")
     file.write("=" * 40 + "\n\n")
@@ -264,18 +264,18 @@ with open("report.txt", "w") as file:
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI writes file-handling code that runs, often with mode `"w"` where `"a"` was needed, and without thinking about text encoding.
+**Qué hacen aquí las herramientas de IA.** La IA escribe código para manejar archivos que funciona, a menudo con el modo `"w"` donde hacía falta `"a"`, y sin pensar en la codificación del texto.
 
-**What you need to know to check them.** File modes (`"r"`, `"w"`, `"a"`), paths, `with`, and `encoding="utf-8"` for names with accents.
+**Lo que necesitas saber para revisarlas.** Los modos de archivo (`"r"`, `"w"`, `"a"`), las rutas, `with` y `encoding="utf-8"` para los nombres con acentos.
 
-**Try it.** Ask an AI for code that logs each checkout to a file. Run it twice. Is the first checkout still in the file? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA código que registre cada préstamo en un archivo. Ejecútalo dos veces. ¿El primer préstamo sigue en el archivo? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **with open()** - Always use for automatic file closing  
-✅ **Modes** - 'r' read, 'w' write (overwrite), 'a' append  
-✅ **Reading** - read(), readline(), readlines(), or iterate  
-✅ **Writing** - write(), writelines()  
-✅ **CSV module** - Easy CSV file handling  
-✅ **Error handling** - Use try/except for file operations  
+✅ **with open()**: úsalo siempre para que el archivo se cierre solo  
+✅ **Modos**: 'r' leer, 'w' escribir (sobrescribe), 'a' agregar al final  
+✅ **Lectura**: read(), readline(), readlines(), o recórrelo con un bucle  
+✅ **Escritura**: write(), writelines()  
+✅ **Módulo csv**: maneja archivos CSV con facilidad  
+✅ **Manejo de errores**: usa try/except en las operaciones con archivos  

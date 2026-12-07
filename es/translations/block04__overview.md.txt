@@ -1,0 +1,380 @@
+### 1 a3b94d0c
+# Bloque 4: Python + robótica (proyecto final sin hardware)
+
+### 2 742e664c
+**Duración:** semanas 13-15
+**Pregunta central:** *¿Cómo perciben, deciden y actúan los sistemas de software?*
+
+### 3 937c2465
+## 🤖 Temas del bloque
+
+### 4 760a7ed3
+Este bloque lo reúne todo en un proyecto final emocionante: **construir un robot virtual que piensa y actúa con Python.**
+
+### 5 aafccb15
+Aplicarás la POO, los bucles, las condicionales, las estructuras de datos y los algoritmos para crear un agente autónomo que recorre un entorno simulado, toma decisiones y cumple tareas, ¡todo sin ningún hardware físico!
+
+### 6 a02c4b54
+### ¿Qué es la "robótica sin hardware"?
+
+### 7 4f8bfac4
+**Robótica** = percepción + toma de decisiones + acción
+
+### 8 48cc1d50
+No necesitas motores ni circuitos para aprender los conceptos de la robótica. Los profesionales de la robótica usan la simulación para:
+- **Crear prototipos**: probar ideas antes de construir el hardware
+- **Seguridad**: simular escenarios peligrosos
+- **Escala**: ejecutar miles de robots en paralelo
+- **Accesibilidad**: sin costos de equipo
+
+### 9 4c6ee238
+**Tu robot virtual va a:**
+- Recorrer un mundo en forma de cuadrícula
+- Detectar obstáculos y metas
+- Tomar decisiones a partir de datos
+- Ejecutar acciones y registrar su comportamiento
+- Demostrar conceptos reales de robótica
+
+### 11 e458c2eb
+### Competencias centrales
+- **Sistemas de control**: programar un comportamiento autónomo
+- **Máquinas de estados**: diseñar la lógica de decisión
+- **Abstracción de sensores**: trabajar con entradas simuladas
+- **Planificación de rutas**: ir del inicio a la meta
+- **Integración de sistemas**: combinar todos los conceptos del curso
+
+### 12 c37136b2
+### Conceptos de robótica (¡sin hardware!)
+✅ **Percepción**: sensores virtuales (distancia, obstáculos)
+✅ **Toma de decisiones**: lógica condicional y algoritmos
+✅ **Acción**: comandos de movimiento (avanzar, girar, detenerse)
+✅ **Estado**: llevar la cuenta de la posición y el estado del robot
+✅ **Bucles de control**: ciclo continuo de percibir, pensar y actuar
+✅ **Registro**: guardar el comportamiento del robot para analizarlo
+
+### 13 0a9b6998
+### Habilidades técnicas
+✅ Programación orientada a objetos (POO)
+✅ Diseño de clases para robots
+✅ Navegación en una cuadrícula
+✅ Algoritmos de búsqueda de rutas
+✅ Programación orientada a eventos
+✅ Marcos de simulación
+
+### 15 b588bcc1
+### [Semana 13: Simulación robótica](../week13/overview.md) **← ¡NUEVO!**
+- Entornos de robots virtuales
+- Navegación en un mundo de cuadrícula
+- Simulación de sensores (distancia, obstáculos)
+- Algoritmos de toma de decisiones
+- Fundamentos de la búsqueda de rutas
+- Bucles de control (percibir, pensar, actuar)
+
+### 16 f5e87813
+**Concepto clave:** la simulación enseña principios reales de la robótica
+
+### 17 577e12ef
+**Lo que vas a construir:**
+- Un mundo de cuadrícula (un entorno 2D)
+- Un robot virtual que se mueve por él
+- Sensores que detectan obstáculos
+- Lógica para navegar y tomar decisiones
+
+### 18 7cbde12f
+### [Semana 14: Proyecto final](../week14/overview.md)
+- Construye un sistema completo de robot virtual
+- Elige entre estas opciones de proyecto:
+  - Robot autónomo de biblioteca
+  - Navegador de respuesta a emergencias
+  - Robot de exploración guiado por IA
+  - Robot que toma decisiones conscientes de la ética
+- Demuestra y presenta tu trabajo
+
+### 19 5261cc07
+**Concepto clave:** sintetiza todo lo que has aprendido
+
+### 20 a0200d67
+### Semana 15: semana de trabajo del proyecto final
+- Sin material nuevo: es tu semana para construir y entregar
+- Pruebas y depuración finales
+- README, docstrings y video de demostración
+- Ensayo de reflexión
+- Entrega en Canvas
+
+### 21 20270b55
+**Concepto clave:** entregar es parte del trabajo
+
+### 22 d7a658f3
+## 🎯 Proyecto final: el reto del robot virtual
+
+### 23 9fc8306a
+### Consigna del proyecto
+
+### 24 f5f66538
+> **Diseña e implementa un robot virtual controlado con Python que funcione en un entorno simulado y realice una tarea significativa usando principios de la programación, los datos y la IA.**
+
+### 25 99252583
+### Opciones de proyecto
+
+### 26 3eca9b42
+**🧭 Opción 1: robot autónomo de biblioteca** (¡ideal para estudiantes de LIS!)
+- Recorre una cuadrícula que representa el piso de una biblioteca
+- Localiza libros en estanterías virtuales
+- Esquiva obstáculos (mesas, usuarios)
+- Responde a "consultas de búsqueda"
+- Registra todas sus acciones en un archivo
+
+### 27 4624af0d
+**🚑 Opción 2: navegador de respuesta a emergencias**
+- Encuentra las salidas de un edificio
+- Da prioridad a las rutas de evacuación
+- Maneja caminos bloqueados
+- Toma decisiones con restricciones
+
+### 28 fb40219f
+**🤖 Opción 3: robot de exploración guiado por IA**
+- Explora un territorio desconocido
+- Usa un modelo sencillo de aprendizaje automático para decidir
+- Adapta su comportamiento según los datos
+- Hace un mapa del entorno
+
+### 29 14172819
+**🧠 Opción 4: robot consciente de la ética**
+- Se enfrenta a dilemas éticos
+- Debe explicar sus decisiones
+- Muestra problemas de equidad y sesgo
+- Registra su proceso de razonamiento
+
+### 30 5cfcd645
+### Requisitos técnicos
+
+### 31 2a656f81
+| Requisito | Pregrado (INF 426) | Posgrado (LIS 826) |
+|-------------|------------------------|-------------------|
+| Lógica de movimiento | ✔️ Obligatorio | ✔️ Obligatorio |
+| Diseño con POO | ✔️ Obligatorio | ✔️ Obligatorio (avanzado) |
+| Almacenamiento de datos | Opcional | ✔️ Obligatorio |
+| Componente de IA | Opcional | ✔️ Obligatorio |
+| Documentación | Moderada | Extensa |
+| Reflexión | ✔️ Obligatoria | ✔️ Obligatoria (teórica) |
+
+### 32 752d0a8f
+### Entregables
+
+### 33 bcfb8396
+1. **Código en Python**
+   - Bien organizado y comentado
+   - Usa los principios de la POO
+   - Demuestra conceptos de robótica
+
+### 34 e647af4f
+2. **Video de demostración** (2-3 minutos)
+   - Muestra el robot en acción
+   - Explica sus funciones principales
+   - Demuestra su toma de decisiones
+
+### 35 bfc7a78d
+3. **Documentación en un README**
+   - Una explicación en lenguaje sencillo
+   - Cómo ejecutar el programa
+   - Qué hace el robot y por qué
+
+### 36 a729082e
+4. **Ensayo de reflexión**
+   - Relaciona los conceptos del curso con el comportamiento del robot
+   - Comenta los retos y las soluciones
+   - Relaciónalo con las ciencias de la información (estudiantes de LIS)
+
+### 38 7d4e5ebc
+Al terminar el Bloque 4, podrás:
+
+### 39 11c4f5d0
+### Diseño de sistemas
+- Diseñar sistemas autónomos completos
+- Integrar varios componentes
+- Pensar en el estado y el comportamiento
+- Planificar antes de programar
+
+### 40 585d5e6b
+### Pensamiento robótico
+- Comprender los bucles de percibir, pensar y actuar
+- Diseñar algoritmos de decisión
+- Manejar la incertidumbre y los errores
+- Registrar y analizar el comportamiento
+
+### 41 8cd96b0c
+### Terminar un proyecto
+- Construir algo sustancial desde cero
+- Documentar y presentar tu trabajo
+- Depurar sistemas complejos
+- Demostrar dominio
+
+### 43 dea14605
+### La robótica es ciencia de la información
+
+### 44 c6bc2a63
+Para los estudiantes de LIS, la robótica se relaciona directamente con:
+
+### 45 bfa70d6d
+**Automatización y bibliotecas:**
+- Sistemas de recuperación automatizada
+- Robots que revisan el orden de las estanterías
+- Gestión de inventario
+
+### 46 8287dd40
+**Arquitectura de la información:**
+- Sistemas de navegación (físicos y digitales)
+- Orientación y búsqueda
+- Sistemas de apoyo a la decisión
+
+### 47 2f04468f
+**IA y ética:**
+- Toma de decisiones algorítmica
+- Sesgo en los sistemas automatizados
+- Diseño con una persona en el circuito
+
+### 48 3bd65e04
+**Diseño de sistemas:**
+- Los sistemas de información como actores
+- Flujo de datos y control
+- Registro y rendición de cuentas
+
+### 49 3db7d578
+### Aplicaciones en el mundo real
+
+### 50 a950f553
+Tus habilidades con el robot virtual sirven para:
+- **Bots web**: tareas web automatizadas
+- **Flujos de datos**: procesamiento automatizado
+- **Chatbots**: IA conversacional
+- **IA de videojuegos**: el comportamiento de los personajes no jugadores
+- **Simulación**: modelar sistemas complejos
+
+### 51 931c68cf
+## 💡 Lo que has aprendido (en todo el curso)
+
+### 52 153409bc
+### Bloque 1 → Fundamentos
+- Variables, funciones, flujo de control
+- **En los robots:** la lógica básica y el movimiento
+
+### 53 a77c016b
+### Bloque 2 → Estructuras de datos
+- Listas, diccionarios, bucles
+- **En los robots:** registrar obstáculos, rutas y estado
+
+### 54 6fe9eb90
+### Bloque 3 → Sistemas
+- Archivos, API, bases de datos, POO
+- **En los robots:** registrar el comportamiento, diseñar clases
+
+### 55 3b480ab0
+### Bloque 4 → Robótica
+- **Síntesis:** ¡todo se junta!
+
+### 56 48b17a65
+## 🚀 Herramientas y tecnologías
+
+### 57 5e771527
+### Bibliotecas de Python para la simulación robótica
+
+### 58 62819ff3
+**Para principiantes:**
+- `pygame`: muestra visual del mundo de cuadrícula
+- `turtle`: gráficos sencillos de movimiento
+- La biblioteca estándar: no hay que instalar nada
+
+### 59 8b70f1dc
+**Avanzadas (opcionales):**
+- `pybullet`: simulación basada en la física
+- `mesa`: modelado basado en agentes
+- `matplotlib`: visualización
+
+### 60 462c874c
+**No necesitas hardware especial:**
+- Todo se ejecuta en Python
+- Un entorno simulado
+- Sensores y actuadores virtuales
+
+### 61 a4529ae9
+## 📝 Rúbrica de calificación (proyecto final)
+
+### 62 c340214e
+| Categoría | Puntos | Criterios |
+|----------|--------|----------|
+| **Funcionalidad** | 30 | El robot funciona como se pretende |
+| **Diseño con POO** | 20 | Uso adecuado de las clases |
+| **Conceptos de robótica** | 20 | Demuestra el ciclo de percibir, pensar y actuar |
+| **Calidad del código** | 10 | Código limpio y documentado |
+| **Documentación** | 10 | README y comentarios |
+| **Presentación** | 10 | Video de demostración y reflexión |
+| **Total** | **100** | |
+
+### 63 2de6307d
+**Extra (+10):** funciones excepcionales, integración de IA, un enfoque creativo
+
+### 64 e4cda6e3
+## 🎓 Estudiantes de posgrado (LIS 826)
+
+### 65 d3d66d17
+Expectativas adicionales:
+
+### 66 5bca77e1
+**Técnicas:**
+- Algoritmos más sofisticados
+- Integración obligatoria de IA o aprendizaje automático
+- Manejo de errores completo
+- Documentación profesional
+
+### 67 ec5922ca
+**Teóricas:**
+- Relacionarlo con la teoría de las ciencias de la información
+- Analizar las implicaciones éticas
+- Hacer una crítica de la automatización y el sesgo
+- Proponer aplicaciones en el mundo real
+
+### 68 eb124a89
+**Reflexión:**
+- ¿Cómo se relaciona esto con la automatización de bibliotecas?
+- ¿Qué consideraciones éticas hay?
+- ¿Cómo podría afectar al trabajo con la información?
+
+### 69 de939495
+## 🚀 Para empezar
+
+### 70 c98c1ec3
+**Construye tus bases:** [Semana 12: Programación orientada a objetos](../week12/overview.md) (ahora la última semana del Bloque 3)
+
+### 71 a9d6a43c
+**Luego crea tu robot:** [Semana 13: Simulación robótica](../week13/overview.md)
+
+### 72 d5b1f048
+**O repasa:** [Bloque 3: Sistemas e integración](../block03/overview.md)
+
+### 74 542f9427
+Bloque 4: Python + robótica
+├── Semana 13: Simulación robótica ← ¡NUEVO!
+├── Semana 14: Proyecto final
+└── Semana 15: semana de trabajo del proyecto final (entrega)
+
+Anterior: Bloque 3 ← Sistemas e integración
+Completo: el recorrido de todo el curso 🎉
+
+### 75 ef2ae2bb
+## 🎉 Reflexiones finales
+
+### 76 4d78c79c
+**No solo estás aprendiendo Python: te estás convirtiendo en alguien que construye.**
+
+### 77 4cf29ac7
+Al terminar el Bloque 4, habrás:
+- ✅ Construido un sistema autónomo completo
+- ✅ Aplicado cada concepto del curso
+- ✅ Creado algo que puedes demostrar y compartir
+- ✅ Demostrado que puedes diseñar y construir software
+
+### 78 0b1dd057
+**Y podrás decir:** *"¡Construí un robot en Python!"* (y decirlo en serio) 🤖
+
+### 79 449d78b2
+**¿Listo para construir tu robot?** ¡Vamos! 🚀

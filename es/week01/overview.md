@@ -1,82 +1,82 @@
-# Week 1: Course Introduction & Computer Programming Basics
+# Semana 1: Introducción al curso y bases de la programación
 
 ## Descripción general
 
-Welcome to your first week! This week we'll introduce you to the course, get you set up with the necessary tools, and start exploring the basics of computer programming with Python.
+¡Te damos la bienvenida a tu primera semana! Esta semana te presentamos el curso, te ayudamos a instalar las herramientas necesarias y empezamos a explorar las bases de la programación con Python.
 
-## Watch: Talking to Your Computer
+## Mira: hablarle a tu computadora
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week01.html
 :width: 100%
 :label: week01-animation
 
-**Week 1 animation (1:06).** From a plain-English procedure to a working Python program. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 1 (1:06).** De un procedimiento en lenguaje cotidiano a un programa de Python que funciona. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Write the steps**
+**Escribe los pasos**
 
-- A procedure is a set of steps for doing a task. Here's one for checking out a library book, in plain English.
-- Python can't follow English, so we translate each step. Step 1: store the book's title in a variable named title.
-- Step 2: store the patron's name in a variable named patron.
-- Step 3: `print()` displays a message. The lines starting with # are comments: notes for people, which Python skips.
+- Un procedimiento es un conjunto de pasos para hacer una tarea. Aquí hay uno para prestar un libro de la biblioteca, en lenguaje cotidiano.
+- Python no entiende el español, así que traducimos cada paso. Paso 1: guarda el título del libro en una variable llamada title.
+- Paso 2: guarda el nombre del usuario en una variable llamada patron.
+- Paso 3: `print()` muestra un mensaje. Las líneas que empiezan con # son comentarios: notas para las personas, que Python se salta.
 
 **Ejecútalo**
 
-- Now we run it. Python goes top to bottom, one line at a time. Line 3 stores "Dune" under the name title.
-- Line 5 stores "Maya" under the name patron.
-- Line 7 looks up both names in memory and prints the message.
+- Ahora lo ejecutamos. Python va de arriba abajo, una línea a la vez. La línea 3 guarda "Dune" con el nombre title.
+- La línea 5 guarda "Maya" con el nombre patron.
+- La línea 7 busca ambos nombres en la memoria e imprime el mensaje.
 
-**Out of order**
+**Fuera de orden**
 
-- What if two steps trade places? Same lines of code, different order. Let's run it again from the top.
-- Line 3 runs just like before.
-- Line 5 asks for patron, but patron doesn't exist yet. Python stops with an error. It won't skip ahead or guess.
+- ¿Y si dos pasos intercambian lugares? Las mismas líneas de código, en otro orden. Volvamos a ejecutarlo desde arriba.
+- La línea 3 se ejecuta igual que antes.
+- La línea 5 pide patron, pero patron todavía no existe. Python se detiene con un error. No se adelanta ni adivina.
 
-**Back in order**
+**De vuelta en orden**
 
-- Put the steps back in order and it works. The computer does exactly what you write, in the order you write it.
+- Vuelve a poner los pasos en orden y funciona. La computadora hace exactamente lo que escribes, en el orden en que lo escribes.
 
-**Key idea:** A program is a procedure: precise steps, in a precise order. Python reads your code top to bottom and does exactly what you wrote. It won't fill in missing steps or guess what you meant.
+**Idea clave:** un programa es un procedimiento: pasos precisos, en un orden preciso. Python lee tu código de arriba abajo y hace exactamente lo que escribiste. No completa los pasos que faltan ni adivina lo que quisiste decir.
 :::
 
 ## Objetivos de aprendizaje
 
 Al terminar esta semana, podrás:
 
-- Navigate the course Canvas site and locate resources
-- Install and launch Anaconda/Jupyter Notebook
-- Understand what computer programming is and why it's valuable
-- Create and run your first Python program
-- Understand variables and how to name them properly
-- Write comments to document your code
-- Follow Python style guidelines (PEP 8)
+- Navegar por el sitio del curso en Canvas y encontrar los recursos
+- Instalar y abrir Anaconda/Jupyter Notebook
+- Comprender qué es la programación y por qué es valiosa
+- Crear y ejecutar tu primer programa en Python
+- Comprender qué son las variables y cómo nombrarlas correctamente
+- Escribir comentarios para documentar tu código
+- Seguir las guías de estilo de Python (PEP 8)
 
 ## Temas
 
-1. **Course Introduction**
-   - Syllabus review
-   - Course structure and expectations
-   - Grading policies
-   - Resources and textbooks
+1. **Introducción al curso**
+   - Repaso del programa del curso
+   - Estructura del curso y expectativas
+   - Políticas de calificación
+   - Recursos y libros de texto
 
-2. **Computer Programming Basics**
-   - What is programming?
-   - Why learn Python?
-   - The programming mindset
+2. **Bases de la programación**
+   - ¿Qué es programar?
+   - ¿Por qué aprender Python?
+   - La mentalidad de quien programa
 
-3. **Getting Started**
-   - Installing Anaconda
-   - Launching Jupyter Notebook
-   - Understanding the interface
-   - Creating your first notebook
+3. **Primeros pasos**
+   - Instalar Anaconda
+   - Abrir Jupyter Notebook
+   - Conocer la interfaz
+   - Crear tu primer cuaderno
 
-4. **Variables and Naming Conventions**
-   - What are variables?
-   - Assigning values
-   - Variable naming rules and best practices
-   - PEP 8 style guidelines
-   - Comments and documentation
+4. **Variables y convenciones de nombres**
+   - ¿Qué son las variables?
+   - Asignar valores
+   - Reglas y buenas prácticas para nombrar variables
+   - Guía de estilo PEP 8
+   - Comentarios y documentación
 
 ## Tareas de esta semana
 
@@ -84,35 +84,35 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Install Anaconda** - Complete before first class
-- **Create GitHub Account** - Submit username to Canvas
-- **Intro Video** - Record and post a brief introduction
-- **Exercise 1** - Basic variables and print statements
-- **Weekly Discussion** - Participate in the discussion forum
+- **Instala Anaconda**: hazlo antes de la primera clase
+- **Crea una cuenta de GitHub**: entrega tu nombre de usuario en Canvas
+- **Video de presentación**: graba y publica una breve presentación
+- **Ejercicio 1**: variables básicas y sentencias print
+- **Discusión semanal**: participa en el foro de discusión
 
 ## Lecturas
 
-**Required:**
-- Speight - Chapters 0-4
-- Parker - Chapters 0, 1
-- Mastrodomenico - Chapters 1, 2
+**Obligatorias:**
+- Speight: capítulos 0-4
+- Parker: capítulos 0 y 1
+- Mastrodomenico: capítulos 1 y 2
 
-**Recommended:**
-- [Real Python: Jupyter Notebook Introduction](https://realpython.com/jupyter-notebook-introduction/)
-- [PEP 8 Style Guide](https://www.python.org/dev/peps/pep-0008/)
+**Recomendadas:**
+- [Real Python: Jupyter Notebook Introduction](https://realpython.com/jupyter-notebook-introduction/) (en inglés)
+- [Guía de estilo PEP 8](https://www.python.org/dev/peps/pep-0008/) (en inglés)
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI assistants are built into Jupyter, Colab, and VS Code. Knowing how cells and variables work is how you tell whether their code will run, and why. This week's chapters end with an **AI check**.
+Los asistentes de IA están integrados en Jupyter, Colab y VS Code. Saber cómo funcionan las celdas y las variables es lo que te permite saber si su código va a funcionar, y por qué. Los capítulos de esta semana terminan con una **comprobación de IA**.
 
 ## ¿Qué sigue?
 
-After completing Week 1, you'll move on to Week 2 where we'll dive deeper into:
-- Different data types in Python
-- More complex variable operations
-- String manipulation
-- Basic input and output
+Después de la semana 1 pasarás a la semana 2, donde profundizaremos en:
+- Los distintos tipos de datos de Python
+- Operaciones más complejas con variables
+- La manipulación de cadenas
+- La entrada y salida básicas
 
 ---
 
-Let's get started with the [Course Introduction](course-introduction.md)!
+¡Empecemos con la [Introducción al curso](course-introduction.md)!

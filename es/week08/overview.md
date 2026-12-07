@@ -1,85 +1,85 @@
-# Week 8: Modules
+# Semana 8: Módulos
 
 ## Descripción general
 
-Welcome to Week 8! Modules let you organize code into reusable files and access Python's vast standard library. You'll learn to import existing modules and create your own.
+¡Te damos la bienvenida a la semana 8! Los módulos te permiten organizar el código en archivos reutilizables y acceder a la enorme biblioteca estándar de Python. Aprenderás a importar módulos existentes y a crear los tuyos.
 
-## Watch: Modules
+## Mira: módulos
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week08.html
 :width: 100%
 :label: week08-animation
 
-**Week 8 animation (1:01).** Splitting a program across files, and reusing code with import. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 8 (1:01).** Repartir un programa en varios archivos y reutilizar código con import. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Write a module**
+**Escribe un módulo**
 
-- Any .py file can be a module. Here's fines.py: a daily rate, a maximum fine, and a function that calculates a late fine.
+- Cualquier archivo .py puede ser un módulo. Este es fines.py: una tarifa diaria, una multa máxima y una función que calcula la multa por retraso.
 
-**Import it**
+**Impórtalo**
 
-- In a separate file, main.py, import fines loads that module so we can use it.
-- import runs fines.py once and keeps everything it defined inside a module object named fines.
-- fines.calculate means “calculate, from inside fines.” 6 days × 0.25 = 1.5.
-- 60 days would be 15.0, but `min()` caps it at MAX_FINE: 10.0.
+- En otro archivo, main.py, import fines carga ese módulo para que podamos usarlo.
+- import ejecuta fines.py una vez y guarda todo lo que definió dentro de un objeto módulo llamado fines.
+- fines.calculate significa "calculate, de dentro de fines". 6 días × 0.25 = 1.5.
+- 60 días serían 15.0, pero `min()` lo limita a MAX_FINE: 10.0.
 
-**Common slip**
+**Un descuido común**
 
-- A common slip: leaving off the module name.
-- calculate lives inside fines, not in main.py, so Python can't find it on its own.
+- Un descuido común: olvidar el nombre del módulo.
+- calculate vive dentro de fines, no en main.py, así que Python no lo encuentra por sí solo.
 
 **from … import**
 
-- Or import just the name you need. from fines import calculate lets you call it directly.
-- Same results. Now calculate is a name in main.py itself.
+- O importa solo el nombre que necesitas. from fines import calculate te permite llamarla directamente.
+- Los mismos resultados. Ahora calculate es un nombre del propio main.py.
 
-**Key idea:** A module is just a .py file you can import. Use module.name to reach what's inside, or from module import name to bring one name in. Your own files and Python's standard library (math, datetime, …) work the same way.
+**Idea clave:** un módulo es simplemente un archivo .py que puedes importar. Usa module.name para llegar a lo que tiene dentro, o from module import name para traer un solo nombre. Tus propios archivos y la biblioteca estándar de Python (math, datetime, …) funcionan igual.
 :::
 
 ## Objetivos de aprendizaje
 
 Al terminar esta semana, podrás:
 
-- Understand what modules are and why they're useful
-- Import and use Python's standard library modules
-- Use different import syntax (import, from...import, as)
-- Create your own modules
-- Organize code across multiple files
-- Use the `dir()` and `help()` functions
-- Understand module search paths
+- Comprender qué son los módulos y por qué son útiles
+- Importar y usar módulos de la biblioteca estándar de Python
+- Usar las distintas sintaxis de importación (import, from...import, as)
+- Crear tus propios módulos
+- Organizar el código en varios archivos
+- Usar las funciones `dir()` y `help()`
+- Comprender las rutas de búsqueda de módulos
 
 ## Temas
 
-1. **Module Basics**
-   - What are modules?
-   - Why use modules?
-   - The import statement
+1. **Lo básico de los módulos**
+   - ¿Qué son los módulos?
+   - ¿Por qué usarlos?
+   - La sentencia import
 
-2. **Standard Library Modules**
-   - `math` - Mathematical functions
-   - `random` - Random number generation
-   - `datetime` - Date and time handling
-   - `os` - Operating system interface
-   - `sys` - System-specific parameters
+2. **Módulos de la biblioteca estándar**
+   - `math`: funciones matemáticas
+   - `random`: generación de números aleatorios
+   - `datetime`: manejo de fechas y horas
+   - `os`: interfaz con el sistema operativo
+   - `sys`: parámetros propios del sistema
 
-3. **Import Variations**
+3. **Variantes de import**
    - `import module`
    - `from module import function`
    - `import module as alias`
-   - `from module import *` (avoid!)
+   - `from module import *` (¡evítalo!)
 
-4. **Creating Your Own Modules**
-   - Writing a module file
-   - Using your modules
+4. **Crear tus propios módulos**
+   - Escribir un archivo de módulo
+   - Usar tus módulos
    - `if __name__ == "__main__":`
-   - Module best practices
+   - Buenas prácticas con los módulos
 
-5. **Packages**
-   - What are packages?
-   - Package structure
-   - `__init__.py` files
+5. **Paquetes**
+   - ¿Qué son los paquetes?
+   - Estructura de un paquete
+   - Los archivos `__init__.py`
 
 ## Tareas de esta semana
 
@@ -87,42 +87,42 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Assignment 2** - Assigned this week
-- **Exercise 5** - Due this week (from Week 7)
-- **Weekly Discussion** - Participate in forum
+- **Tarea 2**: se asigna esta semana
+- **Ejercicio 5**: se entrega esta semana (de la semana 7)
+- **Discusión semanal**: participa en el foro
 
 ## Lecturas
 
-**Required:**
-- Speight - Chapter 13
-- Mastrodomenico - Chapter 16
-   - Review course materials on modules
+**Obligatorias:**
+- Speight: capítulo 13
+- Mastrodomenico: capítulo 16
+   - Repasa los materiales del curso sobre módulos
 
-**Recommended:**
-- [Python Docs - Modules](https://docs.python.org/3/tutorial/modules.html)
-- [Python Docs - Standard Library](https://docs.python.org/3/library/)
-- [RealPython - Modules/Packages](https://realpython.com/python-modules-packages/)
+**Recomendadas:**
+- [Documentación de Python: módulos](https://docs.python.org/es/3/tutorial/modules.html)
+- [Documentación de Python: biblioteca estándar](https://docs.python.org/es/3/library/)
+- [RealPython - Modules/Packages](https://realpython.com/python-modules-packages/) (en inglés)
 
 ## Conceptos clave
 
 ```{important}
-** Modules are Python files.** Any `.py` file can be imported as a module.
-** This lets you organize large programs into manageable pieces.
+**Los módulos son archivos de Python.** Cualquier archivo `.py` se puede importar como módulo.
+Esto te permite organizar programas grandes en piezas manejables.
 ```
 
-### Why Modules Matter
+### Por qué importan los módulos
 
-- **Code Reuse** - Write once, use everywhere
-- **Organization** - Break large programs into files
-- **Namespaces** - Avoid name conflicts
-- **Standard Library** - Access thousands of pre-built functions
-- **Third-party Packages** - Use code from the community
+- **Reutilización del código**: escribe una vez, úsalo en todas partes
+- **Organización**: divide los programas grandes en archivos
+- **Espacios de nombres**: evitan los choques de nombres
+- **Biblioteca estándar**: acceso a miles de funciones ya hechas
+- **Paquetes de terceros**: usa código de la comunidad
 
 ---
 
-Let's start with [Module Basics](modules-basics.md)!
+¡Empecemos con [Lo básico de los módulos](modules-basics.md)!
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI suggests packages to install, and some of them don't exist. Knowing how imports and packages work is how you check before you install. This week's chapters end with an **AI check**.
+La IA sugiere paquetes para instalar, y algunos no existen. Saber cómo funcionan las importaciones y los paquetes es la forma de comprobarlo antes de instalar. Los capítulos de esta semana terminan con una **comprobación de IA**.
 

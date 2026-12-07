@@ -1,346 +1,346 @@
-# Block 4: Python + Robotics (No Hardware Capstone)
+# Bloque 4: Python + robótica (proyecto final sin hardware)
 
-**Duration:** Weeks 13-15
-**Core Question:** *How do software systems perceive, decide, and act?*
+**Duración:** semanas 13-15
+**Pregunta central:** *¿Cómo perciben, deciden y actúan los sistemas de software?*
 
 ---
 
-## 🤖 Block Themes
+## 🤖 Temas del bloque
 
-This block brings everything together in an exciting capstone: **building a virtual robot that thinks and acts using Python.**
+Este bloque lo reúne todo en un proyecto final emocionante: **construir un robot virtual que piensa y actúa con Python.**
 
-You'll apply OOP, loops, conditionals, data structures, and algorithms to create an autonomous agent that navigates a simulated environment, makes decisions, and accomplishes tasks—all without any physical hardware!
+Aplicarás la POO, los bucles, las condicionales, las estructuras de datos y los algoritmos para crear un agente autónomo que recorre un entorno simulado, toma decisiones y cumple tareas, ¡todo sin ningún hardware físico!
 
-### What is "Robotics Without Hardware"?
+### ¿Qué es la "robótica sin hardware"?
 
-**Robotics** = sensing + decision-making + action
+**Robótica** = percepción + toma de decisiones + acción
 
-You don't need motors and circuits to learn robotics concepts. Professional roboticists use simulation for:
-- **Prototyping** - Test ideas before building hardware
-- **Safety** - Simulate dangerous scenarios
-- **Scale** - Run thousands of robots in parallel
-- **Accessibility** - No equipment costs
+No necesitas motores ni circuitos para aprender los conceptos de la robótica. Los profesionales de la robótica usan la simulación para:
+- **Crear prototipos**: probar ideas antes de construir el hardware
+- **Seguridad**: simular escenarios peligrosos
+- **Escala**: ejecutar miles de robots en paralelo
+- **Accesibilidad**: sin costos de equipo
 
-**Your virtual robot will:**
-- Navigate a grid-based world
-- Sense obstacles and goals
-- Make decisions based on data
-- Execute actions and log behavior
-- Demonstrate real robotics concepts
+**Tu robot virtual va a:**
+- Recorrer un mundo en forma de cuadrícula
+- Detectar obstáculos y metas
+- Tomar decisiones a partir de datos
+- Ejecutar acciones y registrar su comportamiento
+- Demostrar conceptos reales de robótica
 
 ---
 
 ## 📚 Lo que vas a aprender
 
-### Core Competencies
-- **Control systems** - Program autonomous behavior
-- **State machines** - Design decision logic
-- **Sensor abstraction** - Work with simulated inputs
-- **Path planning** - Navigate from start to goal
-- **System integration** - Combine all course concepts
+### Competencias centrales
+- **Sistemas de control**: programar un comportamiento autónomo
+- **Máquinas de estados**: diseñar la lógica de decisión
+- **Abstracción de sensores**: trabajar con entradas simuladas
+- **Planificación de rutas**: ir del inicio a la meta
+- **Integración de sistemas**: combinar todos los conceptos del curso
 
-### Robotics Concepts (No Hardware!)
-✅ **Perception** - Virtual sensors (distance, obstacles)  
-✅ **Decision-making** - Conditional logic and algorithms  
-✅ **Action** - Movement commands (move, turn, stop)  
-✅ **State** - Track robot position and status  
-✅ **Control loops** - Continuous sense-think-act cycle  
-✅ **Logging** - Record robot behavior for analysis  
+### Conceptos de robótica (¡sin hardware!)
+✅ **Percepción**: sensores virtuales (distancia, obstáculos)  
+✅ **Toma de decisiones**: lógica condicional y algoritmos  
+✅ **Acción**: comandos de movimiento (avanzar, girar, detenerse)  
+✅ **Estado**: llevar la cuenta de la posición y el estado del robot  
+✅ **Bucles de control**: ciclo continuo de percibir, pensar y actuar  
+✅ **Registro**: guardar el comportamiento del robot para analizarlo  
 
-### Technical Skills
-✅ Object-Oriented Programming (OOP)  
-✅ Class design for robots  
-✅ Grid-based navigation  
-✅ Pathfinding algorithms  
-✅ Event-driven programming  
-✅ Simulation frameworks  
+### Habilidades técnicas
+✅ Programación orientada a objetos (POO)  
+✅ Diseño de clases para robots  
+✅ Navegación en una cuadrícula  
+✅ Algoritmos de búsqueda de rutas  
+✅ Programación orientada a eventos  
+✅ Marcos de simulación  
 
 ---
 
 ## 📅 Temas por semana
 
-### [Week 13: Robotics Simulation](../week13/overview.md) **← NEW!**
-- Virtual robot environments
-- Grid-world navigation
-- Sensor simulation (distance, obstacles)
-- Decision-making algorithms
-- Path-finding basics
-- Control loops (sense-think-act)
+### [Semana 13: Simulación robótica](../week13/overview.md) **← ¡NUEVO!**
+- Entornos de robots virtuales
+- Navegación en un mundo de cuadrícula
+- Simulación de sensores (distancia, obstáculos)
+- Algoritmos de toma de decisiones
+- Fundamentos de la búsqueda de rutas
+- Bucles de control (percibir, pensar, actuar)
 
-**Key Concept:** Simulation teaches real robotics principles
+**Concepto clave:** la simulación enseña principios reales de la robótica
 
-**What You'll Build:**
-- A grid-based world (2D environment)
-- A virtual robot that moves through it
-- Sensors that detect obstacles
-- Logic to navigate and make decisions
+**Lo que vas a construir:**
+- Un mundo de cuadrícula (un entorno 2D)
+- Un robot virtual que se mueve por él
+- Sensores que detectan obstáculos
+- Lógica para navegar y tomar decisiones
 
-### [Week 14: Final Capstone Project](../week14/overview.md)
-- Build a complete virtual robot system
-- Choose from project options:
-  - Autonomous library robot
-  - Emergency response navigator
-  - AI-guided exploration robot
-  - Ethics-aware decision robot
-- Demonstrate and present your work
+### [Semana 14: Proyecto final](../week14/overview.md)
+- Construye un sistema completo de robot virtual
+- Elige entre estas opciones de proyecto:
+  - Robot autónomo de biblioteca
+  - Navegador de respuesta a emergencias
+  - Robot de exploración guiado por IA
+  - Robot que toma decisiones conscientes de la ética
+- Demuestra y presenta tu trabajo
 
-**Key Concept:** Synthesize everything you've learned
+**Concepto clave:** sintetiza todo lo que has aprendido
 
-### Week 15: Capstone Work Week
-- No new material — this is your build-and-submit week
-- Final testing and debugging
-- README, docstrings, and demo video
-- Reflection paper
-- Submit on Canvas
+### Semana 15: semana de trabajo del proyecto final
+- Sin material nuevo: es tu semana para construir y entregar
+- Pruebas y depuración finales
+- README, docstrings y video de demostración
+- Ensayo de reflexión
+- Entrega en Canvas
 
-**Key Concept:** Shipping is part of the work
+**Concepto clave:** entregar es parte del trabajo
 
 ---
 
-## 🎯 Capstone Project: Virtual Robot Challenge
+## 🎯 Proyecto final: el reto del robot virtual
 
-### Project Prompt
+### Consigna del proyecto
 
-> **Design and implement a Python-controlled virtual robot that operates in a simulated environment and performs a meaningful task using principles from programming, data, and AI.**
+> **Diseña e implementa un robot virtual controlado con Python que funcione en un entorno simulado y realice una tarea significativa usando principios de la programación, los datos y la IA.**
 
-### Project Options
+### Opciones de proyecto
 
-**🧭 Option 1: Autonomous Library Robot** (Perfect for LIS students!)
-- Navigates a library floor grid
-- Locates books on virtual shelves
-- Avoids obstacles (tables, patrons)
-- Responds to "search queries"
-- Logs all actions to a file
+**🧭 Opción 1: robot autónomo de biblioteca** (¡ideal para estudiantes de LIS!)
+- Recorre una cuadrícula que representa el piso de una biblioteca
+- Localiza libros en estanterías virtuales
+- Esquiva obstáculos (mesas, usuarios)
+- Responde a "consultas de búsqueda"
+- Registra todas sus acciones en un archivo
 
-**🚑 Option 2: Emergency Response Navigator**
-- Finds exits in a building
-- Prioritizes escape routes
-- Handles blocked paths
-- Makes decisions under constraints
+**🚑 Opción 2: navegador de respuesta a emergencias**
+- Encuentra las salidas de un edificio
+- Da prioridad a las rutas de evacuación
+- Maneja caminos bloqueados
+- Toma decisiones con restricciones
 
-**🤖 Option 3: AI-Guided Exploration Robot**
-- Explores unknown territory
-- Uses simple ML model for decisions
-- Adapts behavior based on data
-- Maps the environment
+**🤖 Opción 3: robot de exploración guiado por IA**
+- Explora un territorio desconocido
+- Usa un modelo sencillo de aprendizaje automático para decidir
+- Adapta su comportamiento según los datos
+- Hace un mapa del entorno
 
-**🧠 Option 4: Ethics-Aware Robot**
-- Encounters ethical dilemmas
-- Must explain decisions
-- Demonstrates fairness/bias issues
-- Logs reasoning process
+**🧠 Opción 4: robot consciente de la ética**
+- Se enfrenta a dilemas éticos
+- Debe explicar sus decisiones
+- Muestra problemas de equidad y sesgo
+- Registra su proceso de razonamiento
 
-### Technical Requirements
+### Requisitos técnicos
 
-| Requirement | Undergraduate (INF 426) | Graduate (LIS 826) |
+| Requisito | Pregrado (INF 426) | Posgrado (LIS 826) |
 |-------------|------------------------|-------------------|
-| Movement logic | ✔️ Required | ✔️ Required |
-| OOP design | ✔️ Required | ✔️ Required (advanced) |
-| Data storage | Optional | ✔️ Required |
-| AI component | Optional | ✔️ Required |
-| Documentation | Moderate | Extensive |
-| Reflection | ✔️ Required | ✔️ Required (theoretical) |
+| Lógica de movimiento | ✔️ Obligatorio | ✔️ Obligatorio |
+| Diseño con POO | ✔️ Obligatorio | ✔️ Obligatorio (avanzado) |
+| Almacenamiento de datos | Opcional | ✔️ Obligatorio |
+| Componente de IA | Opcional | ✔️ Obligatorio |
+| Documentación | Moderada | Extensa |
+| Reflexión | ✔️ Obligatoria | ✔️ Obligatoria (teórica) |
 
-### Deliverables
+### Entregables
 
-1. **Python Code**
-   - Well-organized, commented
-   - Uses OOP principles
-   - Demonstrates robotics concepts
+1. **Código en Python**
+   - Bien organizado y comentado
+   - Usa los principios de la POO
+   - Demuestra conceptos de robótica
 
-2. **Demo Video** (2-3 minutes)
-   - Show robot in action
-   - Explain key features
-   - Demonstrate decision-making
+2. **Video de demostración** (2-3 minutos)
+   - Muestra el robot en acción
+   - Explica sus funciones principales
+   - Demuestra su toma de decisiones
 
-3. **README Documentation**
-   - Plain English explanation
-   - How to run the program
-   - What the robot does and why
+3. **Documentación en un README**
+   - Una explicación en lenguaje sencillo
+   - Cómo ejecutar el programa
+   - Qué hace el robot y por qué
 
-4. **Reflection Paper**
-   - Connect course concepts to robot behavior
-   - Discuss challenges and solutions
-   - Relate to information science (LIS students)
+4. **Ensayo de reflexión**
+   - Relaciona los conceptos del curso con el comportamiento del robot
+   - Comenta los retos y las soluciones
+   - Relaciónalo con las ciencias de la información (estudiantes de LIS)
 
 ---
 
 ## 🎯 Habilidades que vas a consolidar
 
-By the end of Block 4, you will be able to:
+Al terminar el Bloque 4, podrás:
 
-### System Design
-- Design complete autonomous systems
-- Integrate multiple components
-- Think about state and behavior
-- Plan before coding
+### Diseño de sistemas
+- Diseñar sistemas autónomos completos
+- Integrar varios componentes
+- Pensar en el estado y el comportamiento
+- Planificar antes de programar
 
-### Robotics Thinking
-- Understand sense-think-act loops
-- Design decision algorithms
-- Handle uncertainty and errors
-- Log and analyze behavior
+### Pensamiento robótico
+- Comprender los bucles de percibir, pensar y actuar
+- Diseñar algoritmos de decisión
+- Manejar la incertidumbre y los errores
+- Registrar y analizar el comportamiento
 
-### Project Completion
-- Build something substantial from scratch
-- Document and present your work
-- Debug complex systems
-- Demonstrate mastery
+### Terminar un proyecto
+- Construir algo sustancial desde cero
+- Documentar y presentar tu trabajo
+- Depurar sistemas complejos
+- Demostrar dominio
 
 ---
 
 ## 🌟 Por qué importa este bloque
 
-### Robotics is Information Science
+### La robótica es ciencia de la información
 
-For LIS students, robotics connects directly to:
+Para los estudiantes de LIS, la robótica se relaciona directamente con:
 
-**Automation & Libraries:**
-- Automated retrieval systems
-- Shelf-reading robots
-- Inventory management
+**Automatización y bibliotecas:**
+- Sistemas de recuperación automatizada
+- Robots que revisan el orden de las estanterías
+- Gestión de inventario
 
-**Information Architecture:**
-- Navigation systems (physical and digital)
-- Wayfinding and search
-- Decision support systems
+**Arquitectura de la información:**
+- Sistemas de navegación (físicos y digitales)
+- Orientación y búsqueda
+- Sistemas de apoyo a la decisión
 
-**AI & Ethics:**
-- Algorithmic decision-making
-- Bias in automated systems
-- Human-in-the-loop design
+**IA y ética:**
+- Toma de decisiones algorítmica
+- Sesgo en los sistemas automatizados
+- Diseño con una persona en el circuito
 
-**System Design:**
-- Information systems as actors
-- Data flow and control
-- Logging and accountability
+**Diseño de sistemas:**
+- Los sistemas de información como actores
+- Flujo de datos y control
+- Registro y rendición de cuentas
 
-### Real-World Applications
+### Aplicaciones en el mundo real
 
-Your virtual robot skills apply to:
-- **Web bots** - Automated web tasks
-- **Data pipelines** - Automated processing
-- **Chatbots** - Conversational AI
-- **Game AI** - NPC behavior
-- **Simulation** - Model complex systems
-
----
-
-## 💡 What You've Learned (Entire Course)
-
-### Block 1 → Foundations
-- Variables, functions, control flow
-- **Used in robots:** Basic logic and movement
-
-### Block 2 → Data Structures
-- Lists, dictionaries, loops
-- **Used in robots:** Track obstacles, paths, state
-
-### Block 3 → Systems
-- Files, APIs, databases, OOP
-- **Used in robots:** Log behavior, design classes
-
-### Block 4 → Robotics
-- **Synthesis:** Everything comes together!
+Tus habilidades con el robot virtual sirven para:
+- **Bots web**: tareas web automatizadas
+- **Flujos de datos**: procesamiento automatizado
+- **Chatbots**: IA conversacional
+- **IA de videojuegos**: el comportamiento de los personajes no jugadores
+- **Simulación**: modelar sistemas complejos
 
 ---
 
-## 🚀 Tools and Technologies
+## 💡 Lo que has aprendido (en todo el curso)
 
-### Python Libraries for Robotics Simulation
+### Bloque 1 → Fundamentos
+- Variables, funciones, flujo de control
+- **En los robots:** la lógica básica y el movimiento
 
-**Beginner-Friendly:**
-- `pygame` - Visual grid-world display
-- `turtle` - Simple movement graphics
-- Standard library - No installation needed
+### Bloque 2 → Estructuras de datos
+- Listas, diccionarios, bucles
+- **En los robots:** registrar obstáculos, rutas y estado
 
-**Advanced (Optional):**
-- `pybullet` - Physics-based simulation
-- `mesa` - Agent-based modeling
-- `matplotlib` - Visualization
+### Bloque 3 → Sistemas
+- Archivos, API, bases de datos, POO
+- **En los robots:** registrar el comportamiento, diseñar clases
 
-**You Don't Need Special Hardware:**
-- Everything runs in Python
-- Simulated environment
-- Virtual sensors and actuators
+### Bloque 4 → Robótica
+- **Síntesis:** ¡todo se junta!
 
 ---
 
-## 📝 Grading Rubric (Capstone Project)
+## 🚀 Herramientas y tecnologías
 
-| Category | Points | Criteria |
+### Bibliotecas de Python para la simulación robótica
+
+**Para principiantes:**
+- `pygame`: muestra visual del mundo de cuadrícula
+- `turtle`: gráficos sencillos de movimiento
+- La biblioteca estándar: no hay que instalar nada
+
+**Avanzadas (opcionales):**
+- `pybullet`: simulación basada en la física
+- `mesa`: modelado basado en agentes
+- `matplotlib`: visualización
+
+**No necesitas hardware especial:**
+- Todo se ejecuta en Python
+- Un entorno simulado
+- Sensores y actuadores virtuales
+
+---
+
+## 📝 Rúbrica de calificación (proyecto final)
+
+| Categoría | Puntos | Criterios |
 |----------|--------|----------|
-| **Functionality** | 30 | Robot works as intended |
-| **OOP Design** | 20 | Proper use of classes |
-| **Robotics Concepts** | 20 | Demonstrates sense-think-act |
-| **Code Quality** | 10 | Clean, documented code |
-| **Documentation** | 10 | README and comments |
-| **Presentation** | 10 | Demo video and reflection |
+| **Funcionalidad** | 30 | El robot funciona como se pretende |
+| **Diseño con POO** | 20 | Uso adecuado de las clases |
+| **Conceptos de robótica** | 20 | Demuestra el ciclo de percibir, pensar y actuar |
+| **Calidad del código** | 10 | Código limpio y documentado |
+| **Documentación** | 10 | README y comentarios |
+| **Presentación** | 10 | Video de demostración y reflexión |
 | **Total** | **100** | |
 
-**Bonus (+10):** Exceptional features, AI integration, creative approach
+**Extra (+10):** funciones excepcionales, integración de IA, un enfoque creativo
 
 ---
 
-## 🎓 Graduate Students (LIS 826)
+## 🎓 Estudiantes de posgrado (LIS 826)
 
-Additional expectations:
+Expectativas adicionales:
 
-**Technical:**
-- More sophisticated algorithms
-- AI/ML integration required
-- Comprehensive error handling
-- Professional documentation
+**Técnicas:**
+- Algoritmos más sofisticados
+- Integración obligatoria de IA o aprendizaje automático
+- Manejo de errores completo
+- Documentación profesional
 
-**Theoretical:**
-- Connect to information science theory
-- Analyze ethical implications
-- Critique automation and bias
-- Propose real-world applications
+**Teóricas:**
+- Relacionarlo con la teoría de las ciencias de la información
+- Analizar las implicaciones éticas
+- Hacer una crítica de la automatización y el sesgo
+- Proponer aplicaciones en el mundo real
 
-**Reflection:**
-- How does this relate to library automation?
-- What are the ethical considerations?
-- How could this impact information work?
+**Reflexión:**
+- ¿Cómo se relaciona esto con la automatización de bibliotecas?
+- ¿Qué consideraciones éticas hay?
+- ¿Cómo podría afectar al trabajo con la información?
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Para empezar
 
-**Build your foundation:** [Week 12: Object-Oriented Programming](../week12/overview.md) (now the last week of Block 3)
+**Construye tus bases:** [Semana 12: Programación orientada a objetos](../week12/overview.md) (ahora la última semana del Bloque 3)
 
-**Then create your robot:** [Week 13: Robotics Simulation](../week13/overview.md)
+**Luego crea tu robot:** [Semana 13: Simulación robótica](../week13/overview.md)
 
-**Or review:** [Block 3: Systems & Integration](../block03/overview.md)
+**O repasa:** [Bloque 3: Sistemas e integración](../block03/overview.md)
 
 ---
 
 ## 📊 Estructura del bloque
 
 ```
-Block 4: Python + Robotics
-├── Week 13: Robotics Simulation ← NEW!
-├── Week 14: Final Capstone Project
-└── Week 15: Capstone work week (submission)
+Bloque 4: Python + robótica
+├── Semana 13: Simulación robótica ← ¡NUEVO!
+├── Semana 14: Proyecto final
+└── Semana 15: semana de trabajo del proyecto final (entrega)
 
-Previous: Block 3 ← Systems & Integration
-Complete: Full Course Journey 🎉
+Anterior: Bloque 3 ← Sistemas e integración
+Completo: el recorrido de todo el curso 🎉
 ```
 
 ---
 
-## 🎉 Final Thoughts
+## 🎉 Reflexiones finales
 
-**You're not just learning Python—you're becoming a builder.**
+**No solo estás aprendiendo Python: te estás convirtiendo en alguien que construye.**
 
-By the end of Block 4, you will have:
-- ✅ Built a complete autonomous system
-- ✅ Applied every concept from the course
-- ✅ Created something you can demo and share
-- ✅ Proven you can design and build software
+Al terminar el Bloque 4, habrás:
+- ✅ Construido un sistema autónomo completo
+- ✅ Aplicado cada concepto del curso
+- ✅ Creado algo que puedes demostrar y compartir
+- ✅ Demostrado que puedes diseñar y construir software
 
-**And you can say:** *"I built a robot in Python!"* (and mean it) 🤖
+**Y podrás decir:** *"¡Construí un robot en Python!"* (y decirlo en serio) 🤖
 
 ---
 
-**Ready to build your robot?** Let's go! 🚀
+**¿Listo para construir tu robot?** ¡Vamos! 🚀

@@ -1,82 +1,82 @@
-# Week 9: Files
+# Semana 9: Archivos
 
 ## Descripción general
 
-Welcome to Week 9! File handling lets your programs read and write data, making them truly useful for real-world applications.
+¡Te damos la bienvenida a la semana 9! Manejar archivos permite que tus programas lean y escriban datos, y eso los hace verdaderamente útiles en las aplicaciones del mundo real.
 
-## Watch: Files
+## Mira: archivos
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week09.html
 :width: 100%
 :label: week09-animation
 
-**Week 9 animation (1:10).** Saving data so it outlives your program, and reading it back. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 9 (1:10).** Guardar datos para que sobrevivan a tu programa, y volver a leerlos. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Write a file**
+**Escribe un archivo**
 
-- `open()` connects to a file. "w" means write. The with block closes the file for you when it ends.
-- "w" creates loans.txt, empty and ready for writing.
-- `write()` hands text to Python, which saves it to the file when it closes. `\n` is the newline character: it ends each line.
-- When the with block ends, Python closes the file, and everything is saved to disk.
+- `open()` se conecta a un archivo. "w" significa escribir. El bloque with cierra el archivo por ti cuando termina.
+- "w" crea loans.txt, vacío y listo para escribir.
+- `write()` le entrega texto a Python, que lo guarda en el archivo al cerrarlo. `\n` es el carácter de salto de línea: termina cada línea.
+- Cuando el bloque with termina, Python cierra el archivo y todo queda guardado en el disco.
 
-**"w" starts fresh**
+**"w" empieza de cero**
 
-- Later, a new title is checked out, so we run this program to save it.
-- "w" empties the file the moment it opens. Dune and Beloved are already gone.
-- Only Neuromancer is left. No error, just lost data.
+- Más tarde se presta un título nuevo, así que ejecutamos este programa para guardarlo.
+- "w" vacía el archivo en cuanto lo abre. Dune y Beloved ya desaparecieron.
+- Solo queda Neuromancer. Ningún error, solo datos perdidos.
 
-**"a" appends**
+**"a" agrega al final**
 
-- Start again from Dune and Beloved, and open with "a" for append instead.
-- "a" keeps what's there and adds to the end.
+- Empecemos otra vez con Dune y Beloved, y abramos el archivo con "a" (de *append*, agregar).
+- "a" conserva lo que hay y agrega al final.
 
-**Read it back**
+**Vuelve a leerlo**
 
-- With no mode, `open()` reads. A for loop goes through the file one line at a time.
-- Each line arrives as a string that still ends in `\n`. `.strip()` removes it before printing. Even numbers in a file come back as strings.
+- Sin modo, `open()` lee. Un bucle for recorre el archivo línea por línea.
+- Cada línea llega como una cadena que todavía termina en `\n`. `.strip()` lo quita antes de imprimir. Incluso los números de un archivo vuelven como cadenas.
 
-**Key idea:** Use with `open()` to read and write files. "w" erases the file first, "a" adds to the end, and no mode means read. Everything you read back from a text file is a string.
+**Idea clave:** usa with `open()` para leer y escribir archivos. "w" borra primero el archivo, "a" agrega al final y sin modo se lee. Todo lo que lees de un archivo de texto es una cadena.
 :::
 
 ## Objetivos de aprendizaje
 
-- Open, read, write, and close files
-- Use context managers (`with` statement)
-- Handle different file modes
-- Work with CSV files
-- Process text files line by line
-- Handle file errors gracefully
+- Abrir, leer, escribir y cerrar archivos
+- Usar administradores de contexto (la sentencia `with`)
+- Manejar distintos modos de archivo
+- Trabajar con archivos CSV
+- Procesar archivos de texto línea por línea
+- Manejar con elegancia los errores de archivos
 
 ## Temas
 
-1. **File Basics**
-   - Opening and closing files
-   - File modes (r, w, a, r+, etc.)
-   - The `with` statement
+1. **Lo básico de los archivos**
+   - Abrir y cerrar archivos
+   - Modos de archivo (r, w, a, r+, etc.)
+   - La sentencia `with`
 
-2. **Reading Files**
-   - `read()` - Read entire file
-   - `readline()` - Read one line
-   - `readlines()` - Read all lines as list
-   - Iterating over files
+2. **Leer archivos**
+   - `read()`: lee el archivo completo
+   - `readline()`: lee una línea
+   - `readlines()`: lee todas las líneas como lista
+   - Recorrer archivos con bucles
 
-3. **Writing Files**
-   - Writing text
-   - Appending to files
-   - Writing lists
+3. **Escribir archivos**
+   - Escribir texto
+   - Agregar al final de un archivo
+   - Escribir listas
 
-4. **CSV Files**
-   - Reading CSV with csv module
-   - Writing CSV files
-   - Working with headers
+4. **Archivos CSV**
+   - Leer CSV con el módulo csv
+   - Escribir archivos CSV
+   - Trabajar con encabezados
 
-5. **Practical Applications**
-   - Log files
-   - Data processing
-   - Configuration files
-   - Reports
+5. **Aplicaciones prácticas**
+   - Archivos de registro (logs)
+   - Procesamiento de datos
+   - Archivos de configuración
+   - Informes
 
 ## Tareas de esta semana
 
@@ -84,25 +84,25 @@ Welcome to Week 9! File handling lets your programs read and write data, making 
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Weekly Discussion** - Participate in forum
+- **Discusión semanal**: participa en el foro
 
 
 ## Lecturas
 
-**Required:**
-- Mastrodomenico - Chapter 14
-   - Parker - Chapter 5 
-   - Review course materials on modules
+**Obligatorias:**
+- Mastrodomenico: capítulo 14
+   - Parker: capítulo 5
+   - Repasa los materiales del curso sobre módulos
 
-**Recommended:**
+**Recomendada (en inglés):**
 - [Geeks for Geeks - File Handling](https://www.geeksforgeeks.org/python/file-handling-python/)
 
 
 ---
 
-Let's start with [File Operations](files-basics.md)!
+¡Empecemos con las [Operaciones con archivos](files-basics.md)!
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI file code runs, but can overwrite your data. File modes, paths, and encodings are how you make sure it does what you meant. This week's chapters end with an **AI check**.
+El código de archivos que escribe la IA funciona, pero puede sobrescribir tus datos. Los modos de archivo, las rutas y las codificaciones son la forma de asegurarte de que haga lo que querías. Los capítulos de esta semana terminan con una **comprobación de IA**.
 

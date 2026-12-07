@@ -1,0 +1,380 @@
+### 1 737fc59e
+# Listas y tuplas
+
+### 2 18383bb4
+## Listas: colecciones ordenadas y mutables
+
+### 3 2bc6a4f9
+Las listas guardan varios elementos en una sola variable. Son una de las estructuras de datos más usadas de Python.
+
+### 4 4ae7cf8b
+### Crear listas
+
+### 5 6dcc0576
+Lista vacía
+
+### 6 3d99fc01
+Lista con elementos
+
+### 7 84d0b048
+Puede mezclar tipos
+
+### 8 9725b36a
+Con el constructor list()
+
+### 9 c1c711f6
+### Acceder a los elementos de una lista
+
+### 10 a01dc29a
+0        1          2         3
+
+### 11 5c00087c
+-4       -3         -2        -1
+
+### 12 31530067
+Índices positivos
+
+### 13 0d5398a4
+"apple"
+
+### 14 07bb99cc
+"cherry"
+
+### 15 94497202
+Índices negativos (desde el final)
+
+### 16 0a8b1307
+"date" (el último elemento)
+
+### 18 3ae1bb59
+### Rebanar listas
+
+### 19 04673fb2
+[inicio:fin]: el fin no se incluye
+
+### 20 43ea3214
+[2, 3, 4]
+
+### 21 2f9e191b
+[0, 1, 2, 3] (desde el principio)
+
+### 22 7a5fae96
+[6, 7, 8, 9] (hasta el final)
+
+### 23 eb59ca7a
+[7, 8, 9] (los 3 últimos)
+
+### 24 f4cd7e05
+[inicio:fin:paso]
+
+### 25 8c91e23c
+[0, 2, 4, 6, 8] (uno de cada 2)
+
+### 26 493f1e7a
+[9, 8, 7...0] (al revés)
+
+### 27 ee554828
+## Métodos de listas: modificar listas
+
+### 28 65eba310
+### Agregar elementos
+
+### 29 a712b2f9
+append(): agrega al final
+
+### 30 ad651bdf
+["apple", "banana", "cherry"]
+
+### 31 65cec38a
+insert(): agrega en una posición concreta
+
+### 32 f2755667
+["apple", "blueberry", "banana", "cherry"]
+
+### 33 84d2a4e4
+extend(): agrega varios elementos
+
+### 34 be9949df
+["apple", "blueberry", "banana", "cherry", "date", "elderberry"]
+
+### 35 46f3352d
+### Quitar elementos
+
+### 36 f58ce176
+remove(): quita la primera aparición
+
+### 37 adbf9d7f
+["apple", "cherry", "banana"]
+
+### 38 37e9ad91
+pop(): quita un elemento y lo devuelve
+
+### 39 d69f3c7f
+Quita el último elemento
+
+### 40 63a50f67
+"banana"
+
+### 41 3f83ed35
+["apple", "cherry"]
+
+### 42 aff0f70b
+pop(index): quita el elemento de una posición concreta
+
+### 44 5ab6f379
+del: elimina por índice o por rebanada
+
+### 45 6810716a
+Elimina banana
+
+### 46 ef2ef0fc
+["apple", "cherry", "date"]
+
+### 47 a74108f1
+clear(): quita todos los elementos
+
+### 48 97d170e1
+[]
+
+### 49 6234de23
+### Organizar listas
+
+### 50 a399d4bb
+sort(): ordena en su lugar
+
+### 51 5a497975
+[1, 1, 2, 3, 4, 5, 9]
+
+### 52 b0ec1a81
+sort(reverse=True): de mayor a menor
+
+### 53 94e29983
+[9, 5, 4, 3, 2, 1, 1]
+
+### 54 2b74db10
+sorted(): devuelve una lista nueva ordenada (la original no cambia)
+
+### 55 5b6f0676
+[3, 1, 4] (sin cambios)
+
+### 56 9178bc7c
+[1, 3, 4]
+
+### 57 450ab61f
+reverse(): invierte en su lugar
+
+### 58 86ecdbab
+### Buscar y contar
+
+### 59 4e3f35fe
+index(): encuentra la primera aparición
+
+### 60 0a29ab1f
+count(): cuenta las apariciones
+
+### 61 023e7b9f
+operador in: comprueba si pertenece
+
+### 62 e5fe1477
+len(): obtiene la longitud
+
+### 63 ac181cb3
+## Recorrer listas con bucles
+
+### 64 bd3c6b69
+Bucle sencillo
+
+### 65 e36cffc7
+Con índice
+
+### 66 a02d2d0f
+Con enumerate (¡mejor!)
+
+### 67 344e4b62
+Con un número inicial
+
+### 68 8352a0a7
+## Listas por comprensión
+
+### 69 60e7010a
+Crea listas nuevas de forma concisa:
+
+### 70 e628d4c9
+A la manera tradicional
+
+### 71 06061dc8
+Lista por comprensión
+
+### 72 ac728bd7
+[0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+
+### 73 674aa225
+Con condición
+
+### 74 86d42fc6
+[0, 4, 16, 36, 64]
+
+### 75 debf8b6b
+Transforma cadenas
+
+### 76 d7751171
+["ALICE", "BOB", "CHARLIE"]
+
+### 77 88d5ccd8
+## Listas anidadas
+
+### 78 51f04df8
+Lista 2D (matriz)
+
+### 79 844f8368
+Accede a los elementos
+
+### 80 a01eda32
+[1, 2, 3]
+
+### 81 f0a35785
+Recorre la lista 2D
+
+### 82 f44777a7
+Línea nueva después de cada fila
+
+### 83 5a9142a6
+## Tuplas: colecciones ordenadas e inmutables
+
+### 84 6b8accd2
+Las tuplas son como las listas, pero **no se pueden cambiar** después de crearlas.
+
+### 85 d3f4b8bc
+### Crear tuplas
+
+### 86 c9aec598
+Tupla con paréntesis
+
+### 87 97e94bd9
+Sin paréntesis (empaquetado de tuplas)
+
+### 88 b09e6257
+Tupla de un solo elemento (¡necesita coma!)
+
+### 89 c41a2be5
+Tupla
+
+### 90 d708fdf9
+¡Solo un número!
+
+### 91 011311c1
+Tupla vacía
+
+### 92 6ad7dd26
+### Acceder a las tuplas
+
+### 93 712cab70
+Los mismos índices que en las listas
+
+### 94 82e1c875
+El rebanado también funciona
+
+### 95 7aad4fbe
+(20, 30)
+
+### 96 69d40b41
+### Desempaquetado de tuplas
+
+### 97 7daedaed
+Asigna los valores de la tupla a variables
+
+### 98 173c8c03
+Intercambia variables
+
+### 99 209f4f3c
+¡Intercambio!
+
+### 100 92744088
+10, 5
+
+### 101 736fc422
+Varios valores de retorno desde una función
+
+### 102 81a053a4
+Devuelve una tupla
+
+### 103 aa019bc6
+### Métodos de tuplas
+
+### 107 b8a17e9a
+### ¿Por qué usar tuplas?
+
+### 108 26acc194
+Usa tuplas cuando:
+- Los datos no deban cambiar (coordenadas, colores RGB, fechas)
+- Devuelvas varios valores desde una función
+- Necesites claves de diccionario (¡las listas no pueden ser claves!)
+- Quieras algo un poco más rápido y que ocupe menos memoria que las listas
+
+### 109 6118e3b1
+## Comparación entre listas y tuplas
+
+### 110 bd51c605
+Listas: mutables
+
+### 111 5f68c3e0
+Bien: se puede modificar
+
+### 112 0190dce9
+Bien: se pueden agregar elementos
+
+### 113 597665c9
+Tuplas: inmutables
+
+### 114 415dfb07
+my_tuple[0] = 99  # ERROR: no se puede modificar
+
+### 115 0ddd8f7c
+my_tuple.append(4)  # ERROR: no existe el método append
+
+### 117 e38b4fe5
+### Ejemplo 1: gestor de calificaciones
+
+### 118 08360cc6
+Guarda y analiza calificaciones
+
+### 119 5d0943af
+Pide las calificaciones al usuario
+
+### 121 7f7606b5
+### Ejemplo 2: lista de tareas
+
+### 122 a2dc59d4
+### Ejemplo 3: procesamiento de datos
+
+### 123 2afc5819
+Datos de ventas (día, monto)
+
+### 124 89b4489f
+Encuentra el mejor día
+
+### 125 f9a87592
+Calcula el total y el promedio
+
+### 126 0bf9f811
+Días por encima del promedio
+
+### 128 89a9909d
+**Qué hacen aquí las herramientas de IA.** La IA escribe código de listas que suele funcionar, y a veces hace que dos nombres compartan una misma lista sin avisar.
+
+### 129 2a82f46a
+**Lo que necesitas saber para revisarlas.** La diferencia entre una copia y un segundo nombre para la misma lista, y entre `sort()` y `sorted()`.
+
+### 130 b6f892a8
+**Pruébalo.** Pídele a una IA que "haga una copia de seguridad de una lista antes de cambiarla". ¿Escribe `backup = books`? Cambia `books` e imprime `backup` para ver por qué importa. (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 132 54287933
+✅ **Listas**: mutables, se escriben con corchetes `[]`
+✅ **Métodos de listas**: append, insert, remove, pop, sort, etc.
+✅ **Listas por comprensión**: una forma concisa de crear listas
+✅ **Tuplas**: inmutables, se escriben con paréntesis `()`
+✅ **Desempaquetado de tuplas**: asigna varias variables a la vez
+✅ **Elige con cuidado**: listas para datos que cambian, tuplas para datos fijos
+
+### 133 238be012
+**Siguiente:** ¡practica con el cuaderno interactivo!

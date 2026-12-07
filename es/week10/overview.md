@@ -1,68 +1,68 @@
-# Week 10: Internet Data & APIs
+# Semana 10: Datos de internet y API
 
 ## Descripción general
 
-Welcome to Week 10! Learn to fetch data from the internet and work with web APIs to access real-world data sources.
+¡Te damos la bienvenida a la semana 10! Aprende a obtener datos de internet y a trabajar con API web para acceder a fuentes de datos del mundo real.
 
-## Watch: Internet Data & APIs
+## Mira: datos de internet y API
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week10.html
 :width: 100%
 :label: week10-animation
 
-**Week 10 animation (0:53).** Asking another program for data, and reading its answer. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 10 (0:53).** Pedirle datos a otro programa y leer su respuesta. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Ask**
+**Pregunta**
 
-- An API is a web address built for programs instead of people. We'll ask Open Library's search API about Dune.
-- params= builds the ?q=dune&limit=1 part of the address for us. timeout=10 stops with an error if the server goes silent for 10 seconds, instead of waiting forever.
-- The server answers. Status code 200 means OK.
+- Una API es una dirección web hecha para programas en lugar de para personas. Le preguntaremos a la API de búsqueda de Open Library por Dune.
+- params= construye por nosotros la parte ?q=dune&limit=1 de la dirección. timeout=10 se detiene con un error si el servidor se queda callado 10 segundos, en lugar de esperar para siempre.
+- El servidor responde. El código de estado 200 significa OK.
 
-**Read the answer**
+**Lee la respuesta**
 
-- Check first: r.ok is True for a good answer. If the server answers with an error code, we print it instead of trying to read bad data.
-- The reply is JSON text. `r.json()` turns it into a Python dictionary. (Shortened here: the real one is much bigger.)
-- `data["docs"]` is a list of results, and [0] picks the first one, which is itself a dictionary.
-- Pick out the fields we need: Dune, first published in 1965.
+- Revisa primero: r.ok es True si la respuesta es buena. Si el servidor responde con un código de error, lo imprimimos en lugar de intentar leer datos malos.
+- La respuesta es texto JSON. `r.json()` lo convierte en un diccionario de Python. (Aquí está recortado: el real es mucho más grande.)
+- `data["docs"]` es una lista de resultados, y [0] toma el primero, que a su vez es un diccionario.
+- Saca los campos que necesitamos: Dune, publicado por primera vez en 1965.
 
-**Key idea:** An API lets your program ask another program for data. Send a request with params= and a timeout=, check the status before you trust the answer, then use `.json()` to turn the reply into dictionaries and lists.
+**Idea clave:** una API permite que tu programa le pida datos a otro programa. Envía una petición con params= y un timeout=, revisa el estado antes de confiar en la respuesta y luego usa `.json()` para convertirla en diccionarios y listas.
 :::
 
 ## Objetivos de aprendizaje
 
-- Understand what APIs are and how they work
-- Make HTTP requests using the `requests` library
-- Parse JSON data from APIs
-- Handle API responses and errors
-- Work with real APIs (weather, news, etc.)
-- Build programs that fetch live data
+- Comprender qué son las API y cómo funcionan
+- Hacer peticiones HTTP con la biblioteca `requests`
+- Analizar los datos JSON de las API
+- Manejar las respuestas y los errores de las API
+- Trabajar con API reales (clima, noticias, etc.)
+- Construir programas que obtienen datos en vivo
 
 ## Temas
 
-1. **API Basics**
-   - What is an API?
-   - REST APIs
-   - HTTP methods (GET, POST)
-   - API keys and authentication
+1. **Lo básico de las API**
+   - ¿Qué es una API?
+   - Las API REST
+   - Métodos HTTP (GET, POST)
+   - Claves de API y autenticación
 
-2. **The requests Library**
-   - Installing requests
-   - Making GET requests
-   - Handling responses
-   - Status codes
+2. **La biblioteca requests**
+   - Instalar requests
+   - Hacer peticiones GET
+   - Manejar las respuestas
+   - Códigos de estado
 
-3. **Working with JSON**
-   - Parsing JSON responses
-   - Extracting data
-   - Nested JSON structures
+3. **Trabajar con JSON**
+   - Analizar respuestas JSON
+   - Extraer datos
+   - Estructuras JSON anidadas
 
-4. **Practical APIs**
-   - Weather APIs
-   - News APIs
-   - Public data sources
-   - Rate limits and best practices
+4. **API prácticas**
+   - API del clima
+   - API de noticias
+   - Fuentes de datos públicas
+   - Límites de uso y buenas prácticas
 
 ## Tareas de esta semana
 
@@ -70,59 +70,59 @@ Welcome to Week 10! Learn to fetch data from the internet and work with web APIs
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Assignment 3** - Assigned this week
-- **Weekly Discussion** - Participate in forum
+- **Tarea 3**: se asigna esta semana
+- **Discusión semanal**: participa en el foro
 
 ## Lecturas
 
-**Required:**
-- Mastrodomenico - Chapter 18
-   - Review course materials on modules
+**Obligatorias:**
+- Mastrodomenico: capítulo 18
+   - Repasa los materiales del curso sobre módulos
 
-**Recommended:**
+**Recomendadas (en inglés):**
 - [Real Python - API Integration](https://realpython.com/api-integration-in-python/)
 - [Moesif - API Tutorial](https://www.moesif.com/blog/technical/api-development/Python-API-Tutorial/)
 
 
 ---
 
-## Internet Data & APIs - Quick Guide
+## Datos de internet y API: guía rápida
 
-### Installing requests
+### Instalar requests
 
 ```bash
 pip install requests --break-system-packages
 ```
 
-### Basic API Request
+### Petición básica a una API
 
 ```python
 import requests
 
-# Make GET request (JSONPlaceholder is a free practice API)
+# Haz una petición GET (JSONPlaceholder es una API gratuita para practicar)
 response = requests.get("https://jsonplaceholder.typicode.com/posts/1")
 
-# Check if successful
+# Comprueba si salió bien
 if response.status_code == 200:
-    data = response.json()  # Parse JSON
+    data = response.json()  # Analiza el JSON
     print(data)
 else:
     print(f"Error: {response.status_code}")
 ```
 
-### Working with JSON Data
+### Trabajar con datos JSON
 
 ```python
 import requests
 
-# Get current weather for River Forest, IL from Open-Meteo (free, no API key)
+# Obtén el clima actual de River Forest, IL, desde Open-Meteo (gratis, sin clave de API)
 url = "https://api.open-meteo.com/v1/forecast"
 params = {"latitude": 41.89, "longitude": -87.81,
           "current": "temperature_2m,wind_speed_10m", "temperature_unit": "fahrenheit"}
 response = requests.get(url, params=params)
 data = response.json()
 
-# Access data: JSON becomes nested dictionaries
+# Accede a los datos: el JSON se convierte en diccionarios anidados
 temperature = data["current"]["temperature_2m"]
 wind = data["current"]["wind_speed_10m"]
 
@@ -130,17 +130,17 @@ print(f"Temperature: {temperature}°F")
 print(f"Wind speed: {wind} km/h")
 ```
 
-### Using API Keys
+### Usar claves de API
 
 ```python
 import requests
 
-# Pattern only: this needs a real service and your own key to run.
-# Keep real keys out of your code (this week's APIs chapter shows how).
+# Solo es un patrón: para ejecutarlo necesitas un servicio real y tu propia clave.
+# Mantén las claves reales fuera de tu código (el capítulo de API de esta semana muestra cómo).
 API_KEY = "your-api-key-here"
 url = "https://api.example.com/data"
 
-# Pass API key as parameter
+# Pasa la clave de API como parámetro
 params = {"apikey": API_KEY}
 response = requests.get(url, params=params)
 
@@ -149,14 +149,14 @@ if response.ok:
     print(data)
 ```
 
-### Error Handling
+### Manejo de errores
 
 ```python
 import requests
 
 try:
     response = requests.get("https://api.example.com/data", timeout=5)
-    response.raise_for_status()  # Raise error for bad status
+    response.raise_for_status()  # Lanza un error si el estado es malo
     data = response.json()
     print(data)
 except requests.exceptions.Timeout:
@@ -167,7 +167,7 @@ except requests.exceptions.RequestException as e:
     print(f"Error: {e}")
 ```
 
-### Practical Example: Weather App
+### Ejemplo práctico: app del clima
 
 ```python
 import requests
@@ -195,23 +195,23 @@ weather = get_weather("Chicago", "your-api-key")
 print(weather)
 ```
 
-## Popular Free APIs
+## API gratuitas populares
 
-- **OpenWeatherMap** - Weather data
-- **NewsAPI** - News headlines
-- **JSONPlaceholder** - Fake data for testing
-- **REST Countries** - Country information
-- **CoinGecko** - Cryptocurrency data
+- **OpenWeatherMap**: datos del clima
+- **NewsAPI**: titulares de noticias
+- **JSONPlaceholder**: datos falsos para hacer pruebas
+- **REST Countries**: información de países
+- **CoinGecko**: datos de criptomonedas
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI invents API endpoints and hard-codes keys. Reading documentation and inspecting real JSON is how you check its work. This week's chapters end with an **AI check**.
+La IA inventa direcciones de API y escribe las claves dentro del código. Leer la documentación y examinar el JSON real es la forma de revisar su trabajo. Los capítulos de esta semana terminan con una **comprobación de IA**.
 
 ## Resumen
 
-✅ **APIs** - Access data from web services  
-✅ **requests** - Python library for HTTP  
-✅ **JSON** - Common data format for APIs  
-✅ **GET requests** - Retrieve data  
-✅ **Error handling** - Handle network issues  
-✅ **Real data** - Build apps with live information  
+✅ **API**: acceden a datos de servicios web  
+✅ **requests**: la biblioteca de Python para HTTP  
+✅ **JSON**: el formato de datos común en las API  
+✅ **Peticiones GET**: obtienen datos  
+✅ **Manejo de errores**: para los problemas de red  
+✅ **Datos reales**: construye apps con información en vivo  

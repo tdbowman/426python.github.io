@@ -1,100 +1,100 @@
-# Block 3: Systems, APIs, AI & Object Thinking
+# Bloque 3: Sistemas, API, IA y pensamiento en objetos
 
-**Duration:** Weeks 8-12
-**Core Question:** *How do programs interact with other systems and make decisions?*
+**Duración:** semanas 8-12
+**Pregunta central:** *¿Cómo interactúan los programas con otros sistemas y cómo toman decisiones?*
 
 ---
 
 ## 🎯 Temas del bloque
 
-This block takes you beyond standalone programs. You'll learn to integrate with external systems, work with web APIs, manage databases, and understand object-oriented programming.
+Este bloque te lleva más allá de los programas aislados. Aprenderás a integrarte con sistemas externos, trabajar con API web, manejar bases de datos y comprender la programación orientada a objetos.
 
-Modern software doesn't exist in isolation—it connects to databases, APIs, cloud services, and AI models. Block 3 teaches you to build programs that interact with the wider world of software systems.
+El software moderno no existe aislado: se conecta a bases de datos, API, servicios en la nube y modelos de IA. El Bloque 3 te enseña a construir programas que interactúan con el amplio mundo de los sistemas de software.
 
 ---
 
 ## 📚 Lo que vas a aprender
 
-### Core Competencies
-- **Modular thinking** - Design systems as connected components
-- **System integration** - Connect to databases, APIs, and services
-- **"Black box" literacy** - Use AI and external systems without understanding internals
-- **Data persistence** - Store and retrieve information
-- **Network communication** - Fetch and send data over the internet
+### Competencias centrales
+- **Pensamiento modular**: diseñar sistemas como componentes conectados
+- **Integración de sistemas**: conectarte a bases de datos, API y servicios
+- **Alfabetización de "caja negra"**: usar la IA y los sistemas externos sin conocer su funcionamiento interno
+- **Persistencia de datos**: guardar y recuperar información
+- **Comunicación por red**: obtener y enviar datos por internet
 
-### Technical Skills
-✅ Modules and code organization  
-✅ File I/O (reading and writing)  
-✅ CSV file processing  
-✅ HTTP requests and web APIs  
-✅ JSON parsing and generation  
-✅ SQL and PostgreSQL databases  
-✅ Object-Oriented Programming (OOP)  
-✅ Classes and inheritance  
+### Habilidades técnicas
+✅ Módulos y organización del código  
+✅ Lectura y escritura de archivos  
+✅ Procesamiento de archivos CSV  
+✅ Peticiones HTTP y API web  
+✅ Análisis y generación de JSON  
+✅ SQL y bases de datos PostgreSQL  
+✅ Programación orientada a objetos (POO)  
+✅ Clases y herencia  
 
 ---
 
 ## 📅 Temas por semana
 
-### [Week 8: Modules](../week08/overview.md)
-- What are modules and why use them?
-- Importing from Python's standard library
-- Creating your own modules
-- Organizing code across files
-- Package structure
+### [Semana 8: Módulos](../week08/overview.md)
+- ¿Qué son los módulos y por qué usarlos?
+- Importar desde la biblioteca estándar de Python
+- Crear tus propios módulos
+- Organizar el código en varios archivos
+- Estructura de los paquetes
 
-**Key Concept:** Modules organize code and enable reuse
+**Concepto clave:** los módulos organizan el código y permiten reutilizarlo
 
-### [Week 9: Files](../week09/overview.md)
-- Opening, reading, and writing files
-- File modes (`r`, `w`, `a`)
-- The `with` statement
-- CSV file processing
-- Error handling for file operations
+### [Semana 9: Archivos](../week09/overview.md)
+- Abrir, leer y escribir archivos
+- Modos de archivo (`r`, `w`, `a`)
+- La sentencia `with`
+- Procesamiento de archivos CSV
+- Manejo de errores en las operaciones con archivos
 
-**Key Concept:** Files persist data beyond program execution
+**Concepto clave:** los archivos conservan los datos después de que el programa termina
 
-### [Week 10: Internet Data & APIs](../week10/overview.md)
-- What are APIs?
-- Making HTTP requests with `requests` library
-- Parsing JSON responses
-- Working with real web APIs
-- Error handling and rate limits
+### [Semana 10: Datos de internet y API](../week10/overview.md)
+- ¿Qué son las API?
+- Hacer peticiones HTTP con la biblioteca `requests`
+- Analizar respuestas JSON
+- Trabajar con API web reales
+- Manejo de errores y límites de uso
 
-**Key Concept:** APIs let programs talk to other programs
+**Concepto clave:** las API permiten que los programas hablen con otros programas
 
-### [Week 11: JSON, SQL & PostgreSQL](../week11/overview.md)
-- Working with JSON in Python
-- Connecting to PostgreSQL databases
-- Executing SQL queries from Python
-- Safe parameterized queries
-- Storing and retrieving structured data
+### [Semana 11: JSON, SQL y PostgreSQL](../week11/overview.md)
+- Trabajar con JSON en Python
+- Conectarte a bases de datos PostgreSQL
+- Ejecutar consultas SQL desde Python
+- Consultas parametrizadas seguras
+- Guardar y recuperar datos estructurados
 
-**Key Concept:** Databases manage data at scale
+**Concepto clave:** las bases de datos manejan datos a gran escala
 
-### [Week 12: Object-Oriented Programming](../week12/overview.md)
-- Classes and objects review
-- Designing robot classes
-- Methods for robot behavior
-- Inheritance (different robot types)
-- Encapsulation and state management
+### [Semana 12: Programación orientada a objetos](../week12/overview.md)
+- Repaso de clases y objetos
+- Diseñar clases de robots
+- Métodos para el comportamiento del robot
+- Herencia (distintos tipos de robots)
+- Encapsulamiento y manejo del estado
 
-**Key Concept:** Robots are objects with state and behavior
+**Concepto clave:** los robots son objetos con estado y comportamiento
 
-**Robotics Connection:**
+**Conexión con la robótica:**
 ```python
 class Robot:
     def __init__(self, x, y):
-        self.x = x  # Position
+        self.x = x  # Posición
         self.y = y
         self.direction = "north"
     
     def move_forward(self):
-        # Move logic
+        # Lógica de movimiento
         pass
     
     def sense_obstacle(self):
-        # Check for obstacles
+        # Busca obstáculos
         pass
 ```
 
@@ -102,82 +102,82 @@ class Robot:
 
 ## 📝 Tareas de este bloque
 
-### Programming Assignments
-- **Assignment 2**
-  - Work with files and structured data
-  - Apply modules and organization
+### Tareas de programación
+- **Tarea 2**
+  - Trabaja con archivos y datos estructurados
+  - Aplica los módulos y la organización del código
 
-- **Assignment 3** *(bonus this semester)*
-  - Work with APIs or databases
-  - Integrate external data sources
-  - Build a complete data pipeline
+- **Tarea 3** *(puntos extra este semestre)*
+  - Trabaja con API o bases de datos
+  - Integra fuentes de datos externas
+  - Construye un flujo de datos completo
 
-### Personal Reflections
-- **Reflection #2** - AI and automation
-- **Reflection #3** - Data ethics and privacy
-- **Reflection #4** - System integration challenges
+### Reflexiones personales
+- **Reflexión n.º 2**: IA y automatización
+- **Reflexión n.º 3**: ética de los datos y privacidad
+- **Reflexión n.º 4**: los retos de integrar sistemas
 
 ---
 
 ## 🎯 Habilidades que vas a consolidar
 
-By the end of Block 3, you will be able to:
+Al terminar el Bloque 3, podrás:
 
-### Modular Thinking
-- Break programs into logical components
-- Design reusable modules
-- Organize code across multiple files
-- Import and use external libraries
+### Pensamiento modular
+- Dividir los programas en componentes lógicos
+- Diseñar módulos reutilizables
+- Organizar el código en varios archivos
+- Importar y usar bibliotecas externas
 
-### System Integration
-- Connect to web APIs
-- Query databases
-- Read and write files
-- Handle network errors gracefully
+### Integración de sistemas
+- Conectarte a API web
+- Consultar bases de datos
+- Leer y escribir archivos
+- Manejar con elegancia los errores de red
 
-### Data Fluency
-- Parse JSON from APIs
-- Execute SQL queries
-- Transform data between formats
-- Validate and clean external data
+### Soltura con los datos
+- Analizar el JSON de las API
+- Ejecutar consultas SQL
+- Transformar datos de un formato a otro
+- Validar y limpiar datos externos
 
-### Object-Oriented Design
-- Create classes and objects
-- Use inheritance to reuse code
-- Design systems with OOP principles
-- Understand when OOP is appropriate
+### Diseño orientado a objetos
+- Crear clases y objetos
+- Usar la herencia para reutilizar código
+- Diseñar sistemas con los principios de la POO
+- Entender cuándo conviene la POO
 
 ---
 
 ## 🌟 Por qué importa este bloque
 
-**Block 3 makes you a systems thinker.** Modern applications are systems of systems:
+**El Bloque 3 te convierte en alguien que piensa en sistemas.** Las aplicaciones modernas son sistemas de sistemas:
 
-### Real-World Context
+### Contexto del mundo real
 
-**Web Applications:**
-- Frontend ↔ API ↔ Database
-- User interface talks to backend via API
-- Backend queries database for data
+**Aplicaciones web:**
+- Interfaz ↔ API ↔ base de datos
+- La interfaz de usuario habla con el servidor mediante una API
+- El servidor consulta los datos en la base de datos
 
-**Data Pipelines:**
-- API → JSON → Processing → Database → Reports
-- Fetch data, transform it, store it, analyze it
+**Flujos de datos:**
+- API → JSON → procesamiento → base de datos → informes
+- Obtener datos, transformarlos, guardarlos y analizarlos
 
-**AI Applications:**
-- Data → Model → Predictions → Action
-- Feed data to models, get predictions back
+**Aplicaciones de IA:**
+- Datos → modelo → predicciones → acción
+- Darles datos a los modelos y recibir predicciones
 
-### Building on Blocks 1-2
-- **Block 1:** You learned to write code
-- **Block 2:** You learned to work with data
-- **Block 3:** You learn to connect systems
+### Sobre la base de los bloques 1-2
+- **Bloque 1:** aprendiste a escribir código
+- **Bloque 2:** aprendiste a trabajar con datos
+- **Bloque 3:** aprendes a conectar sistemas
 
-### Preparing for Block 4
-Block 4 applies everything to robotics simulation:
-- OOP to design robot classes
-- File I/O to log robot actions
-- System thinking to control virtual robots
+### Preparación para el Bloque 4
+El Bloque 4 aplica todo a la simulación robótica:
+- La POO para diseñar las clases del robot
+- La lectura y escritura de archivos para registrar las acciones del robot
+- El pensamiento en sistemas para controlar robots virtuales
 
 ---
 
@@ -185,89 +185,89 @@ Block 4 applies everything to robotics simulation:
 
 ### Estrategia semana a semana
 
-**Week 8:** Organize your code from the start—good habits matter  
-**Week 9:** Always use `with` for file operations—safer and cleaner  
-**Week 10:** Test with small API calls first—understand before scaling  
-**Week 11:** Practice SQL separately—it's a different language  
-**Week 12:** Sketch your classes on paper before you code them  
+**Semana 8:** organiza tu código desde el principio; los buenos hábitos importan  
+**Semana 9:** usa siempre `with` con los archivos; es más seguro y limpio  
+**Semana 10:** prueba primero con peticiones pequeñas a la API; entiende antes de escalar  
+**Semana 11:** practica SQL por separado; es otro lenguaje  
+**Semana 12:** dibuja tus clases en papel antes de programarlas  
 
-### Study Habits
-1. **Build small projects** - Weather app, news aggregator, data logger
-2. **Read documentation** - APIs and libraries have great docs
-3. **Handle errors** - Always use try/except for external systems
-4. **Test incrementally** - Don't write 100 lines before testing
-5. **Learn patterns** - Most API/database code follows templates
+### Hábitos de estudio
+1. **Construye proyectos pequeños**: app del clima, agregador de noticias, registrador de datos
+2. **Lee la documentación**: las API y las bibliotecas tienen documentación excelente
+3. **Maneja los errores**: usa siempre try/except con los sistemas externos
+4. **Prueba poco a poco**: no escribas 100 líneas antes de probar
+5. **Aprende los patrones**: casi todo el código de API y bases de datos sigue plantillas
 
-### Common Patterns to Master
+### Patrones comunes que debes dominar
 
-**API Request Pattern:**
+**Patrón de petición a una API:**
 ```python
 import requests
 
 response = requests.get(url, params=params)
 if response.ok:
     data = response.json()
-    # Process data
+    # Procesa los datos
 else:
     print(f"Error: {response.status_code}")
 ```
 
-**Database Query Pattern:**
+**Patrón de consulta a una base de datos:**
 ```python
-with psycopg.connect(**conn_params) as conn:   # closes the connection when done
+with psycopg.connect(**conn_params) as conn:   # cierra la conexión al terminar
     with conn.cursor() as cursor:
         cursor.execute("SELECT * FROM table WHERE condition")
         results = cursor.fetchall()
-        # Process results
+        # Procesa los resultados
 ```
 
-**File I/O Pattern:**
+**Patrón de lectura y escritura de archivos:**
 ```python
 with open("file.txt", "r") as f:
     data = f.read()
-    # Process data
+    # Procesa los datos
 ```
 
-**OOP Pattern:**
+**Patrón de POO:**
 ```python
 class Robot:
     def __init__(self, name):
         self.name = name
     
     def move(self):
-        # Movement logic
+        # Lógica de movimiento
         pass
 ```
 
 ---
 
-## 🔒 Important Concepts
+## 🔒 Conceptos importantes
 
-### API Best Practices
-- **Rate limiting** - Don't make too many requests
-- **API keys** - Keep them secret, never commit to Git
-- **Error handling** - Networks fail, handle it gracefully
-- **Caching** - Don't re-fetch the same data
+### Buenas prácticas con las API
+- **Límites de uso**: no hagas demasiadas peticiones
+- **Claves de API**: mantenlas en secreto y nunca las subas a Git
+- **Manejo de errores**: las redes fallan; manéjalo con elegancia
+- **Caché**: no vuelvas a pedir los mismos datos
 
-### Database Best Practices
-- **Parameterized queries** - Prevent SQL injection
-- **Connection management** - Always close connections
-- **Transactions** - Group related operations
-- **Backups** - Data loss is permanent
+### Buenas prácticas con las bases de datos
+- **Consultas parametrizadas**: evitan la inyección de SQL
+- **Manejo de conexiones**: cierra siempre las conexiones
+- **Transacciones**: agrupa las operaciones relacionadas
+- **Copias de seguridad**: la pérdida de datos es permanente
 
-### Security Awareness
-- Never hardcode passwords
-- Use environment variables for secrets
-- Validate all external input
-- Handle errors without exposing sensitive info
+### Conciencia de seguridad
+- Nunca escribas contraseñas dentro del código
+- Usa variables de entorno para los secretos
+- Valida toda entrada externa
+- Maneja los errores sin exponer información confidencial
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Para empezar
 
-**Continue from Block 2:** [Week 8: Modules](../week08/overview.md)
+**Continúa desde el Bloque 2:** [Semana 8: Módulos](../week08/overview.md)
 
-**Or review:** [Block 2: Data Structures](../block02/overview.md)
+**O repasa:** [Bloque 2: Estructuras de datos](../block02/overview.md)
 
 ---
 
@@ -287,25 +287,25 @@ Next: Block 4 → Python + Robotics
 
 ---
 
-## 🎓 Graduate Students (LIS 826)
+## 🎓 Estudiantes de posgrado (LIS 826)
 
-Block 3 is where graduate work differentiates:
+En el Bloque 3 es donde el trabajo de posgrado se diferencia:
 
-**Additional Requirements:**
-- Deeper theoretical understanding of system architecture
-- More complex integrations (multiple APIs, databases)
-- Critical analysis of AI systems and bias
-- Advanced error handling and edge cases
-- Documentation and testing standards
+**Requisitos adicionales:**
+- Una comprensión teórica más profunda de la arquitectura de sistemas
+- Integraciones más complejas (varias API y bases de datos)
+- Análisis crítico de los sistemas de IA y sus sesgos
+- Manejo avanzado de errores y casos límite
+- Estándares de documentación y pruebas
 
-**Reflections:**
-- Analyze AI systems you use daily
-- Evaluate data privacy implications
-- Critique automation and its impacts
-- Connect to information science theory
+**Reflexiones:**
+- Analiza los sistemas de IA que usas a diario
+- Evalúa las implicaciones para la privacidad de los datos
+- Critica la automatización y sus efectos
+- Conéctalo con la teoría de las ciencias de la información
 
 ---
 
-**Remember:** You're not just learning APIs and databases—you're learning to think about programs as part of larger ecosystems.
+**Recuerda:** no solo estás aprendiendo API y bases de datos; estás aprendiendo a pensar en los programas como parte de ecosistemas más amplios.
 
-**Ready to integrate systems?** Let's connect! 🌐
+**¿Lista o listo para integrar sistemas?** ¡Conectémonos! 🌐

@@ -1,0 +1,161 @@
+### 1 977ac0d0
+# Repaso de las *variables* en Python
+
+### 2 a531ff24
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week02/data-types.ipynb)
+
+### 3 33e3a566
+En el código de abajo creé una variable llamada 'foo' y le *asigné* el valor de la cadena "Timothy". Puedes ver que la sintaxis es muy sencilla: un nombre de variable, seguido de un signo igual, seguido del valor que le asignas a la variable.
+
+### 4 c5cfde6e
+Si quiero comprobar que mi nueva variable 'foo' tiene el valor "Timothy", basta con escribir el nombre de la variable y se me muestra la salida.
+
+### 6 14c37c98
+Como ves claramente en las sentencias `print()`, ¡cada una de estas variables es distinta!
+
+### 7 f8cbd85f
+## SINTAXIS en Python
+
+### 8 8f9e882c
+### Indentación
+
+### 9 badf6c11
+¡Recordarás que el código de Python usa la indentación para distinguir los bloques de código!
+
+### 10 be7d5220
+Lo anterior funciona porque usamos una tabulación (\t) para indicar que la sentencia `print("Five is greater than two")` se ejecuta *solo* si la sentencia `if 5 > 2:` es **True**
+
+### 11 c62dd998
+Este código produce un **ERROR** porque se rompe la regla de indentación. De hecho, el mensaje de error de Python nos dice que tenemos un **IndentationError** e indica "expected an indented block" (se esperaba un bloque indentado).
+
+### 12 0c11618b
+### Comentarios
+
+### 13 ff628f80
+Después, recuerda comentar **SIEMPRE** tu código. Es importantísimo por muchas razones; la más importante es que recuerdes por qué haces lo que haces en el código. Los comentarios nos ayudan a entender qué pasa mientras leemos el código, y nos permiten revisar con mucha más facilidad nuestro propio código y el de otras personas.
+
+### 14 5bb8458f
+Crea una lista de colores
+
+### 15 cbbade8a
+Prepara un contador
+
+### 16 7909c6b3
+Recorre una lista
+
+### 17 9e51a1b0
+Muestra un color
+
+### 18 63fe764e
+Suma 1 al contador
+
+### 19 d93b08ec
+El ejemplo anterior quizá no necesite comentarios porque es bastante sencillo; sin embargo, los comentarios nos ayudan a recordar que la variable `i` es un contador y que el bucle `while` la usa. Así vemos que la variable `i` se incrementa en cada vuelta del bucle while, donde tenemos `i += 1`
+
+### 20 07a8a5b9
+### Espaciado
+Recuerda que el espaciado es importante para la legibilidad. Repasa la guía de estilo PEP 8 de Python y asegúrate de conocer lo básico. Espero que te mantengas dentro de esas pautas todo el semestre; tu forma de programar refleja tu forma de organizarte y de comunicarte. Sigue las recomendaciones de sintaxis sobre líneas en blanco, saltos de línea y longitud máxima de línea.
+
+### 21 442dc638
+Consulta: https://www.python.org/dev/peps/pep-0008/#id16 (en inglés)
+
+### 22 39498db9
+### Convenciones de nombres
+
+### 23 a8675f45
+Por último, repasa la sección de convenciones de nombres. Quiero que mires "Naming Conventions" y "Naming Styles". Elige un estilo y mantenlo. Sigue también las recomendaciones sobre convenciones de nombres.
+
+### 24 e158ae31
+Consulta: https://www.python.org/dev/peps/pep-0008/#naming-conventions (en inglés)
+
+### 25 13c0b36b
+# Tipos de datos de Python
+
+### 26 53c3c292
+### Tipos de datos básicos
+
+### 27 8e75cb91
+#### Enteros
+
+### 28 3dbc88d4
+En Python no hay límite para la longitud de un entero. Solo recuerda que un entero es un número sin parte decimal. El entero de Python es de tipo `<class 'int'>`
+
+### 29 1c9ca5b0
+#### Números de punto flotante
+
+### 30 8c7206fd
+Un número de punto flotante es un número con punto decimal. Puedes usar notación científica con el carácter 'e' o 'E' seguido de un entero positivo o negativo. El float de Python es de tipo `<class 'float'>`
+
+### 31 4053aa4e
+#### Booleanos
+
+### 32 891ce8d8
+Los objetos de tipo booleano solo pueden tener uno de dos valores: `True` o `False`. El booleano de Python es de tipo `<class 'bool'>`
+
+### 33 26ce328f
+#### Cadenas
+
+### 34 09812458
+Las cadenas son simplemente secuencias de caracteres. No hay límite para la longitud de una cadena. Una cadena también puede estar vacía, como `''`. Los literales de cadena se escriben con comillas simples o dobles; uses las que uses, ¡sé constante! La cadena de Python es de tipo `<class 'str'>`. Ten en cuenta que existen secuencias de escape que impiden que Python interprete un carácter como parte del código ejecutable. Consulta: https://realpython.com/python-data-types/#escape-sequences-in-strings (en inglés)
+
+### 35 23c3756e
+# Jerarquía de operaciones
+
+### 36 3649ccd1
+## Orden de las operaciones matemáticas
+
+### 37 1fc94aba
+1. Paréntesis
+2. Exponentes (potencias)
+3. Multiplicación
+4. División
+5. Suma
+6. Resta
+
+### 38 be2c6ab7
+Precedencia | Nombre | Matemáticas
+--- |:--- |:--- |
+ Mayor precedencia | El Presidente | () Paréntesis |
+ | Dr. Potencias | **	Potencia |
+ | Dr. Asterisco | * Multiplicación |
+ | Dra. Barra | / División |
+ | Dr. Más | + Suma |
+ Menor precedencia | Dra. Menos | - Resta |
+
+### 39 8065ceef
+# Lógica básica
+
+### 40 4f1cc4e2
+## if else
+
+### 41 d8cc6c7b
+- Con if/else le pides a Python que evalúe una afirmación concreta para ver si es VERDADERA (TRUE)
+    - Si la afirmación es TRUE, se ejecuta el código indentado
+    - Si la afirmación es FALSE, se salta ese código y se ejecuta el código del 'else'
+
+### 42 08e85647
+"mayor que 30" es la afirmación que comprobamos aquí
+
+### 43 fa935599
+## if elif else
+
+### 44 f9c3d641
+Podemos comprobar varias afirmaciones agregando 'elif' entre nuestro 'if' y nuestro 'else'.
+
+### 45 cab7f767
+¿tienen estas variables el MISMO valor (==)?
+
+### 46 73cf45b9
+## Concatenación
+
+### 47 a85e2d84
+Puedes combinar cadenas mediante la concatenación.
+
+### 48 5b311162
+También puedes combinar cadenas con otros tipos de datos si conviertes en cadena lo que no lo es.
+
+### 49 d41045ea
+Causa un ERROR cuando intentamos concatenar una cadena con un entero
+
+### 50 2a963ac4
+podemos usar str() para convertir un valor en cadena

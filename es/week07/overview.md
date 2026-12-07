@@ -1,85 +1,85 @@
-# Week 7: Dictionaries
+# Semana 7: Diccionarios
 
 ## Descripción general
 
-Welcome to Week 7! Dictionaries are one of Python's most powerful data structures. They let you store data as key-value pairs, making it easy to organize and retrieve information efficiently.
+¡Te damos la bienvenida a la semana 7! Los diccionarios son una de las estructuras de datos más potentes de Python. Te permiten guardar datos como pares clave-valor, lo que facilita organizar y recuperar información de forma eficiente.
 
 ```{important}
-**MIDTERM EXAM THIS WEEK!** 
-Be prepared to demonstrate your understanding of concepts from Weeks 1-6.
+**¡EXAMEN PARCIAL ESTA SEMANA!**
+Prepárate para demostrar que comprendes los conceptos de las semanas 1-6.
 ```
 
-## Watch: Dictionaries
+## Mira: diccionarios
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week07.html
 :width: 100%
 :label: week07-animation
 
-**Week 7 animation (1:04).** Looking things up by name instead of by position. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 7 (1:04).** Buscar las cosas por su nombre en lugar de por su posición. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Count checkouts**
+**Cuenta los préstamos**
 
-- A dictionary stores key: value pairs. We'll count each title's checkouts, using the title as the key. `{}` is an empty dictionary.
-- `counts.get(title, 0)` means: the count for this title, or 0 if the title isn't a key yet. Add 1 and store it back.
-- Three checkouts, and an empty dictionary to count them in.
-- 'Dune' isn't a key yet, so `.get()` gives 0. 0 + 1 = 1, stored under 'Dune'.
-- 'Beloved' is new too, so it gets its own key with a count of 1.
-- 'Dune' again. Now it is a key, so `.get()` returns 1, and 1 + 1 = 2.
-- Each title appears once, with its total.
+- Un diccionario guarda pares clave: valor. Vamos a contar los préstamos de cada título usando el título como clave. `{}` es un diccionario vacío.
+- `counts.get(title, 0)` significa: la cuenta de este título, o 0 si el título todavía no es una clave. Súmale 1 y guárdalo de nuevo.
+- Tres préstamos y un diccionario vacío para contarlos.
+- 'Dune' todavía no es una clave, así que `.get()` da 0. 0 + 1 = 1, guardado en 'Dune'.
+- 'Beloved' también es nuevo, así que recibe su propia clave con una cuenta de 1.
+- 'Dune' otra vez. Ahora sí es una clave, así que `.get()` devuelve 1, y 1 + 1 = 2.
+- Cada título aparece una sola vez, con su total.
 
-**Missing keys**
+**Claves que faltan**
 
-- What about a title nobody borrowed? Square brackets require the key to exist.
-- KeyError: there's no 'Neuromancer' key, so Python stops.
-- When a key might be missing, use `.get()` with a default. Neuromancer has 0 checkouts, and nothing crashes.
+- ¿Y un título que nadie pidió prestado? Los corchetes exigen que la clave exista.
+- KeyError: no existe la clave 'Neuromancer', así que Python se detiene.
+- Cuando una clave puede faltar, usa `.get()` con un valor predeterminado. Neuromancer tiene 0 préstamos, y nada se rompe.
 
-**Key idea:** Dictionaries look things up by key, not by position. `counts.get(key, 0)` safely reads a key that may not exist yet. `counts[key]` raises a KeyError when it doesn't.
+**Idea clave:** los diccionarios buscan por clave, no por posición. `counts.get(key, 0)` lee sin peligro una clave que quizá todavía no existe. `counts[key]` lanza un KeyError cuando no existe.
 :::
 
 ## Objetivos de aprendizaje
 
 Al terminar esta semana, podrás:
 
-- Create and use dictionaries with key-value pairs
-- Access, add, modify, and delete dictionary items
-- Use dictionary methods effectively
-- Iterate through dictionaries
-- Nest dictionaries and combine with lists
-- Choose appropriate data structures for problems
-- Apply dictionaries to real-world scenarios
+- Crear y usar diccionarios con pares clave-valor
+- Acceder a los elementos de un diccionario, agregarlos, modificarlos y eliminarlos
+- Usar los métodos de diccionarios con eficacia
+- Recorrer diccionarios con bucles
+- Anidar diccionarios y combinarlos con listas
+- Elegir las estructuras de datos adecuadas para cada problema
+- Aplicar los diccionarios a situaciones del mundo real
 
 ## Temas
 
-1. **Dictionary Basics**
-   - Creating dictionaries
-   - Key-value pairs concept
-   - Accessing values by key
-   - Dictionary mutability
+1. **Lo básico de los diccionarios**
+   - Crear diccionarios
+   - El concepto de par clave-valor
+   - Acceder a los valores por su clave
+   - Mutabilidad de los diccionarios
 
-2. **Dictionary Methods**
+2. **Métodos de diccionarios**
    - `.get()`, `.keys()`, `.values()`, `.items()`
    - `.update()`, `.pop()`, `.clear()`
    - `.setdefault()`, `dict.fromkeys()`
 
-3. **Working with Dictionaries**
-   - Adding and modifying items
-   - Deleting items
-   - Checking membership with `in`
-   - Iterating through keys, values, items
+3. **Trabajar con diccionarios**
+   - Agregar y modificar elementos
+   - Eliminar elementos
+   - Comprobar si algo pertenece con `in`
+   - Recorrer claves, valores y elementos
 
-4. **Advanced Techniques**
-   - Nested dictionaries
-   - Dictionary comprehensions
-   - Combining dictionaries with lists
-   - Default values and error handling
+4. **Técnicas avanzadas**
+   - Diccionarios anidados
+   - Diccionarios por comprensión
+   - Combinar diccionarios con listas
+   - Valores predeterminados y manejo de errores
 
-5. **Practical Applications**
-   - Contact management
-   - Data lookup tables
-   - Configuration settings
-   - Counting and categorizing
+5. **Aplicaciones prácticas**
+   - Gestión de contactos
+   - Tablas de consulta de datos
+   - Ajustes de configuración
+   - Contar y clasificar
 
 ## Tareas de esta semana
 
@@ -87,108 +87,108 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Exercise 5** - Dictionary Delve (assigned this week)
-- **Assignment 1** - Due this week (Data Processing with Lists and Tuples)
-- **Group Project Idea** - Due this week
-- **MIDTERM EXAM** - Covers Weeks 1-6
-- **Weekly Discussion** - Participate in forum
+- **Ejercicio 5**: a fondo con los diccionarios (se asigna esta semana)
+- **Tarea 1**: se entrega esta semana (Procesamiento de datos con listas y tuplas)
+- **Idea del proyecto en grupo**: se entrega esta semana
+- **EXAMEN PARCIAL**: abarca las semanas 1-6
+- **Discusión semanal**: participa en el foro
 
 ## Lecturas
 
-**Required:**
-- Mastrodomenico, R. (2022) - Chapter 9 
-   - Parker, J. R. (2021) - Chapter 8 
-   - Speight, A. (2020) - Chapter 8 
+**Obligatorias:**
+- Mastrodomenico, R. (2022): capítulo 9
+   - Parker, J. R. (2021): capítulo 8
+   - Speight, A. (2020): capítulo 8
 
-**Recommended:**
+**Recomendadas (en inglés):**
 - [W3Schools - Python Dictionaries - W3Schools](https://www.w3schools.com/python/python_dictionaries.asp)
 - [Real Python - Dictionaries](https://realpython.com/python-dicts/)
 
 ## Conceptos clave
 
 ```{important}
-**Dictionaries use keys instead of indices.** Unlike lists where you access items by position (0, 1, 2...), dictionaries let you access items by meaningful keys ("name", "age", "email").
+**Los diccionarios usan claves en lugar de índices.** A diferencia de las listas, donde accedes a los elementos por su posición (0, 1, 2...), los diccionarios te permiten acceder a ellos con claves que tienen significado ("name", "age", "email").
 ```
 
-### Why Dictionaries Matter
+### Por qué importan los diccionarios
 
-Dictionaries are everywhere in real programming:
-- **JSON data** from web APIs uses dictionary structure
-- **Database records** map naturally to dictionaries
-- **Configuration files** store settings as key-value pairs
-- **Fast lookups** - finding data by key is very efficient
-- **Readable code** - `person["name"]` is clearer than `person[0]`
+Los diccionarios están por todas partes en la programación real:
+- Los **datos JSON** de las API web usan la estructura de un diccionario
+- Los **registros de una base de datos** se corresponden de forma natural con diccionarios
+- Los **archivos de configuración** guardan ajustes como pares clave-valor
+- **Búsquedas rápidas**: encontrar datos por su clave es muy eficiente
+- **Código legible**: `person["name"]` es más claro que `person[0]`
 
-## Dictionaries vs Lists vs Tuples
+## Diccionarios, listas y tuplas
 
-**Lists:** Ordered, indexed by position, mutable  
-**Tuples:** Ordered, indexed by position, immutable  
-**Dictionaries:** Unordered*, indexed by key, mutable  
+**Listas:** ordenadas, con índices por posición, mutables  
+**Tuplas:** ordenadas, con índices por posición, inmutables  
+**Diccionarios:** no ordenados*, con índices por clave, mutables  
 
-*Note: As of Python 3.7+, dictionaries maintain insertion order
+*Nota: desde Python 3.7, los diccionarios conservan el orden de inserción
 
 ## ¿Qué cambia esta semana?
 
-**Weeks 1-6** focused on sequential data (lists, tuples).  
-**Week 7** introduces **associative data** - connecting related information.
+Las **semanas 1-6** se centraron en datos secuenciales (listas, tuplas).  
+La **semana 7** presenta los **datos asociativos**: conectar información relacionada.
 
-Instead of:
+En lugar de:
 ```python
-student = ["Alice", 20, "Computer Science", 3.8]  # What does each mean?
+student = ["Alice", 20, "Computer Science", 3.8]  # ¿Qué significa cada uno?
 ```
 
-Use:
+Usa:
 ```python
 student = {
     "name": "Alice",
     "age": 20,
     "major": "Computer Science",
     "gpa": 3.8
-}  # Self-documenting!
+}  # ¡Se explica solo!
 ```
 
 ## Consejos para tener éxito
 
-1. **Think key-value** - Every piece of data needs a descriptive key
-2. **Keys must be unique** - Duplicate keys overwrite previous values
-3. **Keys must be immutable** - Use strings, numbers, or tuples as keys
-4. **Use .get()** - Safer than bracket notation for missing keys
-5. **Practice with real data** - Create dictionaries for contacts, inventory, etc.
+1. **Piensa en clave-valor**: cada dato necesita una clave descriptiva
+2. **Las claves deben ser únicas**: una clave repetida sobrescribe el valor anterior
+3. **Las claves deben ser inmutables**: usa cadenas, números o tuplas como claves
+4. **Usa .get()**: es más seguro que los corchetes cuando la clave puede faltar
+5. **Practica con datos reales**: crea diccionarios para contactos, inventario, etc.
 
 ## Errores comunes que debes evitar
 
 ```{warning}
-**Watch out for:**
-- Using lists as dictionary keys (they're mutable - won't work!)
-- Forgetting quotes around string keys
-- Trying to access missing keys without .get()
-- Modifying a dictionary while iterating over it
-- Confusing dictionaries `{}` with sets `{1, 2, 3}`
+**Cuidado con:**
+- Usar listas como claves de diccionario (son mutables: ¡no funciona!)
+- Olvidar las comillas en las claves de tipo cadena
+- Intentar acceder a claves que faltan sin .get()
+- Modificar un diccionario mientras lo recorres
+- Confundir los diccionarios `{}` con los conjuntos `{1, 2, 3}`
 ```
 
-## Midterm Exam Preparation
+## Preparación para el examen parcial
 
-The midterm covers Weeks 1-6:
-- Variables and data types
-- Operators and expressions
-- String manipulation
-- Conditionals (if/elif/else)
-- Functions
-- Loops (for and while)
-- Lists and tuples
+El parcial abarca las semanas 1-6:
+- Variables y tipos de datos
+- Operadores y expresiones
+- Manipulación de cadenas
+- Condicionales (if/elif/else)
+- Funciones
+- Bucles (for y while)
+- Listas y tuplas
 
-**Study Tips:**
-- Review all exercises from Weeks 1-6
-- Practice writing functions
-- Work through loop problems
-- Understand list methods
-- Be able to debug code
+**Consejos de estudio:**
+- Repasa todos los ejercicios de las semanas 1-6
+- Practica escribir funciones
+- Resuelve problemas con bucles
+- Comprende los métodos de listas
+- Sé capaz de depurar código
 
 ---
 
-Let's start with [Dictionary Basics](dictionaries-basics.md)!
+¡Empecemos con [Lo básico de los diccionarios](dictionaries-basics.md)!
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI merges and updates dictionaries in one line. Knowing that keys are unique is how you notice when data is silently overwritten. This week's chapters end with an **AI check**.
+La IA combina y actualiza diccionarios en una sola línea. Saber que las claves son únicas es la forma de notar cuando los datos se sobrescriben sin avisar. Los capítulos de esta semana terminan con una **comprobación de IA**.
 

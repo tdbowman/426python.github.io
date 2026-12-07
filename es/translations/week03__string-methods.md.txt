@@ -1,0 +1,369 @@
+### 1 97b17fa7
+# Métodos de cadenas y entrada del usuario
+
+### 2 2f393c82
+## Métodos de cadenas
+
+### 3 54b1b539
+Python ofrece muchos métodos integrados para manipular cadenas. Recuerda: **las cadenas son inmutables**; estos métodos devuelven cadenas NUEVAS y no cambian la original.
+
+### 4 7fabb8c9
+### Métodos para cambiar mayúsculas y minúsculas
+
+### 5 c658afdb
+"HELLO WORLD"
+
+### 6 9c05511a
+"hello world"
+
+### 7 f65c6aae
+"Hello World"
+
+### 8 9b04049b
+"Hello world"
+
+### 9 b09767ce
+**Cuándo usar cada uno:**
+- `.upper()`: comparar cadenas (sin distinguir mayúsculas), siglas
+- `.lower()`: normalizar la entrada para compararla
+- `.title()`: nombres, títulos
+- `.capitalize()`: oraciones
+
+### 10 e00a6fee
+### Quitar espacios en blanco
+
+### 11 e27f1917
+"hello world" (ambos extremos)
+
+### 12 e528ffd3
+"hello world   " (solo a la izquierda)
+
+### 13 b67ddda0
+"   hello world" (solo a la derecha)
+
+### 14 04126407
+**¡Aplica siempre `.strip()` a la entrada del usuario!** Es común que los usuarios agreguen espacios sin querer.
+
+### 15 85f95eb8
+### Buscar y reemplazar
+
+### 16 a7cf7b25
+Reemplazar
+
+### 17 f6b866a8
+"Programming is fun. Programming is powerful."
+
+### 18 322b2e3d
+Buscar (devuelve el índice, o -1 si no lo encuentra)
+
+### 19 9c40bb06
+Contar las apariciones
+
+### 20 ddfcc26a
+### Dividir y unir
+
+### 21 ca8de5d7
+Split: divide la cadena en una lista
+
+### 22 140f1841
+['apple', 'banana', 'cherry', 'date']
+
+### 23 fa295377
+Divide por los espacios en blanco (lo predeterminado)
+
+### 24 0031d8b7
+['Hello', 'world', 'from', 'Python']
+
+### 25 167da68d
+Join: combina una lista en una cadena
+
+### 26 d5440d90
+"apple, banana, cherry"
+
+### 27 eccd3cd6
+### Revisar el contenido de una cadena
+
+### 28 84b7a86b
+Empieza con / termina con
+
+### 29 88b33e4e
+True
+
+### 30 97cdbdc7
+False
+
+### 31 1d075b7b
+Comprueba si todos los caracteres son...
+
+### 35 0fd0259e
+## Entrada del usuario
+
+### 36 6bfc24ca
+La función `input()` te permite obtener datos de los usuarios.
+
+### 37 83b55e93
+### Entrada básica
+
+### 39 f5470d2e
+What is your name? Alice
+Hello, Alice
+
+### 40 a79db289
+### Regla fundamental: input devuelve cadenas
+
+### 41 808f18ac
+<class 'str'>: ¡es una CADENA!
+
+### 42 4fffbe8e
+Esto causará un error:
+
+### 43 4f147b9c
+next_year = age + 1  # ¡TypeError!
+
+### 44 63a23eed
+Primero hay que convertir:
+
+### 45 8159b368
+### Convertir la entrada
+
+### 46 ede68fb5
+Obtén un número
+
+### 47 22140000
+Obtén un decimal
+
+### 48 a255d4d5
+Varios datos en una sola línea
+
+### 49 d4c93bad
+Divide en dos partes
+
+### 50 91dd7bd9
+### Validar la entrada
+
+### 51 e422a288
+Comprueba siempre que la entrada sea lo que esperas:
+
+### 52 2b3c1e6d
+Validación sencilla
+
+### 53 e98ded3f
+Mejor validación con try/except (adelanto)
+
+### 54 5c0d3b95
+## Formato de cadenas
+
+### 55 351f7a03
+### F-strings (recomendadas; Python 3.6+)
+
+### 56 c414ab9e
+La forma moderna y limpia de dar formato a las cadenas:
+
+### 57 e9e10a1f
+F-string básica
+
+### 58 eb2e39d4
+Expresiones dentro de {}
+
+### 59 17ad7e70
+Formato de números
+
+### 60 983b3477
+3.14
+
+### 61 febb5a11
+3.1416
+
+### 62 811c5966
+Price: $19.50
+
+### 63 7e0764da
+### El método .format()
+
+### 64 111daff4
+Más antiguo, pero se sigue usando:
+
+### 65 104e4885
+Student Bob scored 95.7%
+
+### 66 a4f06653
+Marcadores con nombre
+
+### 67 46a5ab66
+### Especificaciones de formato
+
+### 68 491155cd
+1234.57 (2 decimales)
+
+### 69 feedd9b3
+1235 (redondeado, sin decimales)
+
+### 70 29f92c0e
+1,234.57 (con separador de miles)
+
+### 71 0d9f9d8d
+"   1234.57" (ancho 10, alineado a la derecha)
+
+### 72 a154f90a
+## Caracteres de escape
+
+### 73 689815fb
+Caracteres especiales dentro de las cadenas:
+
+### 74 d706a7f2
+Salto de línea
+
+### 76 5098889e
+Line 1
+
+### 77 22342f78
+Line 2
+
+### 78 fe06eb64
+Tabulación
+
+### 80 1ced6c28
+Name:   Alice
+
+### 81 e00b41e1
+Age:    25
+
+### 82 a826c283
+Barra invertida
+
+### 83 edf25370
+Salida: Path: C:\Users\Documents
+
+### 84 2248d7f9
+Comillas dentro de las cadenas
+
+### 85 3e91eec8
+Salida: She said, "Hello!"
+
+### 86 fa53c120
+Alternativa: usa otro tipo de comillas
+
+### 87 643e7c65
+## Rebanado de cadenas
+
+### 88 ddbc6682
+Accede a partes de las cadenas mediante índices:
+
+### 89 1dc60941
+012345  (índices positivos)
+
+### 90 63ae95fe
+-6-5-4-3-2-1 (índices negativos)
+
+### 91 6b41ab10
+Un solo carácter
+
+### 92 8298e19f
+"P"
+
+### 93 0cd794ad
+"n" (el último carácter)
+
+### 94 c95daaba
+Rebanado [inicio:fin]
+
+### 95 ffddbb3e
+"Pyt" (índices 0, 1, 2)
+
+### 96 6ac713d0
+"thon" (del índice 2 al final)
+
+### 97 5958ccd3
+"Pyth" (del principio al índice 4)
+
+### 98 0c915d0c
+Rebanado negativo
+
+### 99 8e252770
+"hon" (los 3 últimos caracteres)
+
+### 100 197bd6f2
+Valor de paso [inicio:fin:paso]
+
+### 101 55b51767
+"Pto" (uno de cada 2 caracteres)
+
+### 102 7c5f4433
+"nohtyP" (¡al revés!)
+
+### 104 5fbe51f6
+### Ejemplo 1: limpiar y dar formato a un nombre
+
+### 105 4f9e54eb
+Obtén el nombre del usuario
+
+### 106 fecb2590
+Límpialo
+
+### 107 03786706
+Quita los espacios de más
+
+### 108 63792ed1
+Pon bien las mayúsculas
+
+### 109 1df60ccb
+### Ejemplo 2: validador de correo electrónico (sencillo)
+
+### 110 cd0bda99
+### Ejemplo 3: construye un recibo
+
+### 111 25624981
+Obtén los datos de la compra
+
+### 112 8e5903a8
+Calcula
+
+### 113 b8940e6d
+Imprime el recibo con formato
+
+### 114 e2fbec42
+## Ejercicios de práctica
+
+### 115 9120b677
+Pruébalo tú
+
+### 116 108bdf33
+1. **Formateador de nombres:**
+   - Pide el nombre y el apellido
+   - Muéstralos en los formatos "APELLIDO, Nombre" y "Nombre Apellido"
+
+### 117 2e85008e
+2. **Contador de palabras:**
+   - Pide una oración al usuario
+   - Cuenta el total de palabras
+   - Cuenta cuántas veces aparece una palabra concreta
+
+### 118 f87e164b
+3. **Validador de contraseñas:**
+   - Comprueba que la longitud sea >= 8
+   - Que contenga mayúsculas y minúsculas
+   - Que contenga al menos un dígito
+
+### 119 fd6985fa
+4. **Historias locas (Mad Libs):**
+   - Pide un sustantivo, un verbo, un adjetivo y un lugar
+   - Insértalos en una plantilla de historia
+
+### 121 449e26a9
+**Qué hacen aquí las herramientas de IA.** Cuando le pides que "limpie" un texto, la IA encadena métodos de cadenas como `.strip()`, `.lower()` y `.title()`.
+
+### 122 b6364758
+**Lo que necesitas saber para revisarlas.** Qué le hace realmente cada método a los datos reales. `.title()`, por ejemplo, convierte "McDonald" en "Mcdonald" y "van der Berg" en "Van Der Berg".
+
+### 123 f6f5ff71
+**Pruébalo.** Pídele a una IA que limpie una lista de nombres que incluya "McDonald", "O'Neil", "José" y "van der Berg". ¿A quién le cambió el nombre su código? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 125 de026953
+✅ **Métodos de cadenas**: herramientas potentes para manipular texto
+✅ **Entrada del usuario**: siempre devuelve cadenas; valídala y conviértela
+✅ **F-strings**: formato moderno y limpio
+✅ **Caracteres de escape**: para necesidades de formato especiales
+✅ **Rebanado**: extrae partes de las cadenas con eficiencia
+
+### 126 555217ba
+**Siguiente:** ¡sigue practicando con más ejercicios!

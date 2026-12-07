@@ -1,0 +1,88 @@
+### 1 88f97a77
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week01/variables-and-naming.ipynb)
+
+### 2 e4222a0c
+<table width="75%">
+<tr>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/1920px-Python_logo_and_wordmark.svg.png" alt="Wikipedia: logotipo de Python" style="width: 200px;"/> </td>
+    <td><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Jupyter_logo.svg/1920px-Jupyter_logo.svg.png" alt="Wikipedia: logotipo de Jupyter" style="width: 200px;"/></td>
+</tr>
+</table>
+
+### 3 e5907968
+# Introducción
+
+### 4 00f1ab68
+## Te damos la bienvenida a tu primer cuaderno de Jupyter
+### Vamos a examinar la interfaz y a crear nuestro primer cuaderno
+
+### 5 a629c5ee
+El propósito de este cuaderno de Jupyter es familiarizarnos con el entorno de Jupyter Notebook y crear nuestro primer cuaderno, usando el lenguaje Markdown para agregar descripciones de texto y código de Python para mostrar ejemplos de lo que hemos aprendido.
+
+### 6 8a1a4669
+Consulta: https://realpython.com/jupyter-notebook-introduction/ (en inglés; ve directo a la sección CREATING A NOTEBOOK, ya que usamos Jupyter Notebook a través de Anaconda)
+
+### 7 b2a62aa2
+Aquí podemos describir lo que aprendemos cada semana y luego demostrar lo aprendido agregando celdas nuevas con código de Python y ejecutándolas.
+
+### 8 bb1fdf58
+Si no conoces Markdown, puedes encontrar más información aquí (en inglés):
+- [Markdown Cells](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html)
+- [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- [Markdown Cheatsheet](https://www.markdownguide.org/cheat-sheet)
+
+### 9 6f9092bc
+<div style="float:left;"><a href="http://www.youtube.com/watch?feature=player_embedded&v=-F4WS8o-G2A" target="_blank"><img src="http://img.youtube.com/vi/-F4WS8o-G2A/0.jpg" alt="Markdown" width="240" height="180" border="10" /></a></div>
+
+### 10 4c0a6204
+# Discusión
+## Primero veamos las *variables* en Python
+
+### 11 33e3a566
+En el código de abajo creé una variable llamada 'foo' y le *asigné* el valor de la cadena "Timothy". Puedes ver que la sintaxis es muy sencilla: un nombre de variable, seguido de un signo igual, seguido del valor que le asignas a la variable.
+
+### 12 c5cfde6e
+Si quiero comprobar que mi nueva variable 'foo' tiene el valor "Timothy", basta con escribir el nombre de la variable y se me muestra la salida.
+
+### 14 14c37c98
+Como ves claramente en las sentencias `print()`, ¡cada una de estas variables es distinta!
+
+### 15 0c11618b
+### Comentarios
+
+### 16 ff628f80
+Después, recuerda comentar **SIEMPRE** tu código. Es importantísimo por muchas razones; la más importante es que recuerdes por qué haces lo que haces en el código. Los comentarios nos ayudan a entender qué pasa mientras leemos el código, y nos permiten revisar con mucha más facilidad nuestro propio código y el de otras personas.
+
+### 17 5bb8458f
+Crea una lista de colores
+
+### 18 cbbade8a
+Prepara un contador
+
+### 19 7909c6b3
+Recorre una lista
+
+### 20 9e51a1b0
+Muestra un color
+
+### 21 63fe764e
+Suma 1 al contador
+
+### 22 d93b08ec
+El ejemplo anterior quizá no necesite comentarios porque es bastante sencillo; sin embargo, los comentarios nos ayudan a recordar que la variable `i` es un contador y que el bucle `while` la usa. Así vemos que la variable `i` se incrementa en cada vuelta del bucle while, donde tenemos `i += 1`
+
+### 23 07a8a5b9
+### Espaciado
+Recuerda que el espaciado es importante para la legibilidad. Repasa la guía de estilo PEP 8 de Python y asegúrate de conocer lo básico. Espero que te mantengas dentro de esas pautas todo el semestre; tu forma de programar refleja tu forma de organizarte y de comunicarte. Sigue las recomendaciones de sintaxis sobre líneas en blanco, saltos de línea y longitud máxima de línea.
+
+### 24 442dc638
+Consulta: https://www.python.org/dev/peps/pep-0008/#id16 (en inglés)
+
+### 25 39498db9
+### Convenciones de nombres
+
+### 26 a8675f45
+Por último, repasa la sección de convenciones de nombres. Quiero que mires "Naming Conventions" y "Naming Styles". Elige un estilo y mantenlo. Sigue también las recomendaciones sobre convenciones de nombres.
+
+### 27 e158ae31
+Consulta: https://www.python.org/dev/peps/pep-0008/#naming-conventions (en inglés)

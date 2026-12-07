@@ -1,0 +1,102 @@
+### 1 6171161b
+# Recorrido guiado de la semana 6: clasificar los títulos más prestados
+
+### 2 9465ffa7
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week06/walkthrough.ipynb)
+
+### 3 4e48c5a0
+**Tema:** listas, métodos de listas, rebanado, listas por comprensión, tuplas
+
+### 4 6da5d648
+Los datos de circulación llegan como un montón de registros. Los vamos a ordenar, a rebanar la parte de arriba de la lista y a construir listas nuevas a partir de otras, y veremos por qué algunos de esos datos deberían ser una tupla.
+
+### 6 96d49db6
+## Paso 1: una lista guarda una colección ordenada
+
+### 7 710e5130
+Corchetes. Los elementos conservan su orden y puedes cambiarlos después.
+
+### 8 e0996a37
+el primero
+
+### 9 213ed3ea
+el último
+
+### 10 f2a7ffde
+## Paso 2: las listas son mutables, y para eso sirven
+
+### 11 d4bd37de
+`append` agrega al final, `insert` pone un elemento en una posición, `remove` quita uno
+por su valor y `pop` quita uno por su posición y te lo devuelve.
+
+### 12 33f98bff
+## Paso 3: el rebanado toma una sección
+
+### 13 33bcf80a
+`list[start:stop]`: la misma regla que con las cadenas. Dejar un lado en blanco significa "hasta
+el final".
+
+### 14 36f44e88
+los tres primeros
+
+### 15 c22da0cb
+del índice 3 en adelante
+
+### 16 8b343d97
+los dos últimos
+
+### 17 941456ef
+uno de cada dos elementos
+
+### 18 83377ed7
+## Paso 4: sorted() frente a .sort()
+
+### 19 31c1f16b
+`sorted()` devuelve una lista **nueva** y deja intacta la original. `.sort()`
+reordena en su lugar y devuelve `None`. Confundirlos es un error clásico.
+
+### 20 57c47627
+## Paso 5: tuplas, registros fijos que no deben cambiar
+
+### 21 5f6c22da
+Paréntesis. Una vez construida, una tupla no se puede modificar, y por eso es lo correcto para
+un registro de forma fija, como *(title, count)*.
+
+### 22 4bc8a8a1
+desempaquetado
+
+### 23 dbdf0194
+record[1] = 50               # quita el comentario: TypeError, y de eso se trata
+
+### 24 64d233ad
+## Paso 6: ordena una lista de tuplas con una clave
+
+### 25 9664c9ab
+`key=` le dice a `sorted` qué comparar. Una `lambda` pequeñita es la forma habitual de decir
+"usa el segundo elemento".
+
+### 26 0fbc8620
+## Paso 7: las listas por comprensión construyen una lista a partir de otra
+
+### 27 bf8ea4c4
+Léela de derecha a izquierda: *para cada x de las cosas, quédate con las que pasan y dame
+la expresión.* Cuando le agarras el truco, cuesta volver atrás.
+
+### 30 bcc11745
+Tuplas para los registros, una lista para guardarlos, una comprensión para filtrar y una
+rebanada para quedarnos con los tres primeros.
+
+### 31 d64bff40
+Semana 6: informe de los más prestados
+
+### 34 74d03843
+**1.** Ordena por el apellido del autor en lugar de por la cantidad. ¿Qué parte de la lambda cambia?
+
+### 35 166abf18
+**2.** Construye, con una comprensión, una lista solo con los títulos prestados menos de 50 veces.
+
+### 36 54bbfc4f
+**3.** Agrega un título nuevo con `circulation.append((...))` y vuelve a ejecutar. ¿Hay que cambiar algo más?
+
+### 37 64e775d7
+**4.** Prueba `circulation[0][0] = 'Dune Messiah'`. Lee el error: explica exactamente por qué las tuplas son la opción correcta aquí.

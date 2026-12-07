@@ -1,70 +1,70 @@
-# Operators and String Manipulation
+# Operadores y manipulación de cadenas
 
-## Mathematical Operators
+## Operadores matemáticos
 
-Python supports all the standard mathematical operations you'd expect from a calculator - and more!
+Python admite todas las operaciones matemáticas que esperarías de una calculadora, ¡y más!
 
-### Basic Arithmetic Operators
+### Operadores aritméticos básicos
 
-| Operator | Name | Example | Result |
+| Operador | Nombre | Ejemplo | Resultado |
 |----------|------|---------|--------|
-| `+` | Addition | `5 + 3` | `8` |
-| `-` | Subtraction | `5 - 3` | `2` |
-| `*` | Multiplication | `5 * 3` | `15` |
-| `/` | Division | `5 / 2` | `2.5` |
-| `//` | Floor Division | `5 // 2` | `2` |
-| `%` | Modulus (remainder) | `5 % 2` | `1` |
-| `**` | Exponentiation | `5 ** 2` | `25` |
+| `+` | Suma | `5 + 3` | `8` |
+| `-` | Resta | `5 - 3` | `2` |
+| `*` | Multiplicación | `5 * 3` | `15` |
+| `/` | División | `5 / 2` | `2.5` |
+| `//` | División entera | `5 // 2` | `2` |
+| `%` | Módulo (resto) | `5 % 2` | `1` |
+| `**` | Potencia | `5 ** 2` | `25` |
 
-### Examples
+### Ejemplos
 
 ```python
-# Addition
+# Suma
 x = 10 + 5
-print(x)  # Output: 15
+print(x)  # Salida: 15
 
-# Subtraction  
+# Resta  
 y = 10 - 5
-print(y)  # Output: 5
+print(y)  # Salida: 5
 
-# Multiplication
+# Multiplicación
 z = 10 * 5
-print(z)  # Output: 50
+print(z)  # Salida: 50
 
-# Division (always returns a float)
+# División (siempre devuelve un float)
 w = 10 / 5
-print(w)  # Output: 2.0
+print(w)  # Salida: 2.0
 ```
 
-### Division: / vs //
+### División: / frente a //
 
 ```{important}
-Python has **two** division operators:
-- `/` - Regular division (returns a float)
-- `//` - Floor division (returns an integer, rounded down)
+Python tiene **dos** operadores de división:
+- `/`: división normal (devuelve un float)
+- `//`: división entera (devuelve un entero, redondeado hacia abajo)
 ```
 
 ```python
-# Regular division
-print(7 / 2)   # Output: 3.5
+# División normal
+print(7 / 2)   # Salida: 3.5
 
-# Floor division (rounds down)
-print(7 // 2)  # Output: 3
+# División entera (redondea hacia abajo)
+print(7 // 2)  # Salida: 3
 
-# Works with negative numbers too
-print(-7 // 2)  # Output: -4 (rounds down to more negative)
+# También funciona con números negativos
+print(-7 // 2)  # Salida: -4 (redondea hacia abajo, al número más negativo)
 ```
 
-### Modulus Operator %
+### El operador módulo %
 
-The modulus operator `%` gives you the **remainder** after division:
+El operador módulo `%` te da el **resto** de una división:
 
 ```python
-print(7 % 2)   # Output: 1 (7 divided by 2 is 3 remainder 1)
-print(10 % 3)  # Output: 1 (10 divided by 3 is 3 remainder 1)
-print(15 % 4)  # Output: 3 (15 divided by 4 is 3 remainder 3)
+print(7 % 2)   # Salida: 1 (7 entre 2 da 3 y sobra 1)
+print(10 % 3)  # Salida: 1 (10 entre 3 da 3 y sobra 1)
+print(15 % 4)  # Salida: 3 (15 entre 4 da 3 y sobran 3)
 
-# Common use: checking if a number is even or odd
+# Uso común: comprobar si un número es par o impar
 number = 8
 if number % 2 == 0:
     print("Even")
@@ -72,95 +72,95 @@ else:
     print("Odd")
 ```
 
-### Exponentiation **
+### Potencia **
 
-Use `**` to raise a number to a power:
+Usa `**` para elevar un número a una potencia:
 
 ```python
-# Square a number
-print(5 ** 2)  # Output: 25 (5 squared)
+# Elevar un número al cuadrado
+print(5 ** 2)  # Salida: 25 (5 al cuadrado)
 
-# Cube a number
-print(2 ** 3)  # Output: 8 (2 cubed)
+# Elevar un número al cubo
+print(2 ** 3)  # Salida: 8 (2 al cubo)
 
-# Square root (raise to power of 0.5)
-print(16 ** 0.5)  # Output: 4.0
+# Raíz cuadrada (elevar a la potencia 0.5)
+print(16 ** 0.5)  # Salida: 4.0
 ```
 
-## Order of Operations (PEMDAS)
+## Orden de las operaciones (jerarquía)
 
-Python follows the standard mathematical order of operations:
+Python sigue el orden estándar de las operaciones matemáticas (en inglés se recuerda con la sigla PEMDAS):
 
-1. **P**arentheses
-2. **E**xponentiation  
-3. **M**ultiplication and **D**ivision (left to right)
-4. **A**ddition and **S**ubtraction (left to right)
+1. **P**aréntesis
+2. **E**xponentes (potencias)  
+3. **M**ultiplicación y **D**ivisión (de izquierda a derecha)
+4. **A**dición (suma) y **S**ustracción (resta) (de izquierda a derecha)
 
-### Examples
+### Ejemplos
 
 ```python
-# Without parentheses
+# Sin paréntesis
 x = 1 + 2 * 3
-print(x)  # Output: 7 (multiplication first: 1 + 6)
+print(x)  # Salida: 7 (primero la multiplicación: 1 + 6)
 
-# With parentheses
+# Con paréntesis
 x = (1 + 2) * 3
-print(x)  # Output: 9 (parentheses first: 3 * 3)
+print(x)  # Salida: 9 (primero los paréntesis: 3 * 3)
 
-# Complex expression
+# Expresión compleja
 x = ((((13 + 5) * 2) - 4) / 2) - 13
-print(x)  # Output: 3.0
+print(x)  # Salida: 3.0
 ```
 
-**Step by step:**
+**Paso a paso:**
 ```
 ((((13 + 5) * 2) - 4) / 2) - 13
-(((18 * 2) - 4) / 2) - 13        # Innermost parentheses first
-((36 - 4) / 2) - 13              # Next parentheses
-(32 / 2) - 13                     # Division
-16 - 13                           # Subtraction
+(((18 * 2) - 4) / 2) - 13        # Primero los paréntesis más internos
+((36 - 4) / 2) - 13              # Los siguientes paréntesis
+(32 / 2) - 13                     # División
+16 - 13                           # Resta
 3
 ```
 
 ```{tip}
-**When in doubt, use parentheses!** They make your code more readable and ensure operations happen in the order you intend.
+**Si tienes dudas, ¡usa paréntesis!** Hacen tu código más legible y garantizan que las operaciones ocurran en el orden que quieres.
 ```
 
-## Comparison Operators
+## Operadores de comparación
 
-Comparison operators compare two values and return `True` or `False`:
+Los operadores de comparación comparan dos valores y devuelven `True` o `False`:
 
-| Operator | Meaning | Example | Result |
+| Operador | Significado | Ejemplo | Resultado |
 |----------|---------|---------|--------|
-| `==` | Equal to | `5 == 5` | `True` |
-| `!=` | Not equal to | `5 != 3` | `True` |
-| `>` | Greater than | `5 > 3` | `True` |
-| `<` | Less than | `5 < 3` | `False` |
-| `>=` | Greater than or equal | `5 >= 5` | `True` |
-| `<=` | Less than or equal | `5 <= 3` | `False` |
+| `==` | Igual a | `5 == 5` | `True` |
+| `!=` | Distinto de | `5 != 3` | `True` |
+| `>` | Mayor que | `5 > 3` | `True` |
+| `<` | Menor que | `5 < 3` | `False` |
+| `>=` | Mayor o igual que | `5 >= 5` | `True` |
+| `<=` | Menor o igual que | `5 <= 3` | `False` |
 
-### Common Mistake: = vs ==
+### Error común: = frente a ==
 
 ```{warning}
-**Don't confuse:**
-- `=` is for **assignment** (storing a value)
-- `==` is for **comparison** (checking equality)
+**No los confundas:**
+- `=` sirve para la **asignación** (guardar un valor)
+- `==` sirve para la **comparación** (comprobar igualdad)
 ```
 
 ```python
-# Assignment (=)
-x = 5  # Store the value 5 in variable x
+# Asignación (=)
+x = 5  # Guarda el valor 5 en la variable x
 
-# Comparison (==)
-if x == 5:  # Check if x equals 5
+# Comparación (==)
+if x == 5:  # Comprueba si x es igual a 5
     print("x is five")
 ```
 
-## Working with Different Data Types
+## Trabajar con distintos tipos de datos
 
-### Numbers (int and float)
+### Números (int y float)
 
-When you use operators on numbers, the result depends on the types:
+Cuando usas operadores con números, el resultado depende de los tipos:
 
 ```python
 # int + int = int
@@ -171,165 +171,165 @@ print(type(result))  # <class 'int'>
 result = 5.0 + 3.0
 print(type(result))  # <class 'float'>
 
-# int + float = float (Python converts to float)
+# int + float = float (Python convierte a float)
 result = 5 + 3.0
 print(type(result))  # <class 'float'>
 
-# Division always returns float
+# La división siempre devuelve un float
 result = 10 / 2
-print(type(result))  # <class 'float'> (even though it's 5.0)
+print(type(result))  # <class 'float'> (aunque sea 5.0)
 ```
 
-### Strings and the + Operator
+### Las cadenas y el operador +
 
-With strings, `+` means **concatenation** (joining strings together), NOT addition:
+Con cadenas, `+` significa **concatenación** (unir cadenas), NO suma:
 
 ```python
-# String concatenation
+# Concatenación de cadenas
 first_name = "John"
 last_name = "Doe"
 full_name = first_name + " " + last_name
-print(full_name)  # Output: John Doe
+print(full_name)  # Salida: John Doe
 
-# Multiple concatenations
+# Varias concatenaciones
 quote = "The sky above the port " + "was the color of television, " + \
         "tuned to a dead channel."
 print(quote)
 ```
 
-### String Repetition with *
+### Repetir cadenas con *
 
-You can use `*` to repeat strings:
+Puedes usar `*` para repetir cadenas:
 
 ```python
-print("Ha" * 3)     # Output: HaHaHa
-print("=" * 20)     # Output: ====================
-print("-" * 10)     # Output: ----------
+print("Ha" * 3)     # Salida: HaHaHa
+print("=" * 20)     # Salida: ====================
+print("-" * 10)     # Salida: ----------
 ```
 
-## Common Type Errors
+## Errores de tipo comunes
 
-### Cannot Concatenate String and Number
+### No se puede concatenar una cadena y un número
 
 ```python
-# This causes an ERROR:
+# Esto causa un ERROR:
 first_var = "The answer is: "
 second_var = 42
-print(first_var + second_var)  # TypeError!
+print(first_var + second_var)  # ¡TypeError!
 ```
 
-**Error message:**
+**Mensaje de error:**
 ```
 TypeError: can only concatenate str (not "int") to str
 ```
 
-Python won't let you add a string and a number directly - you must convert one type to match the other.
+Python no te deja sumar directamente una cadena y un número: tienes que convertir uno de los dos para que coincidan los tipos.
 
-## Type Conversion
+## Conversión de tipos
 
-Use these functions to convert between types:
+Usa estas funciones para convertir de un tipo a otro:
 
-| Function | Purpose | Example |
+| Función | Propósito | Ejemplo |
 |----------|---------|---------|
-| `str()` | Convert to string | `str(42)` → `"42"` |
-| `int()` | Convert to integer | `int("42")` → `42` |
-| `float()` | Convert to float | `float("3.14")` → `3.14` |
-| `bool()` | Convert to boolean | `bool(1)` → `True` |
+| `str()` | Convertir a cadena | `str(42)` → `"42"` |
+| `int()` | Convertir a entero | `int("42")` → `42` |
+| `float()` | Convertir a float | `float("3.14")` → `3.14` |
+| `bool()` | Convertir a booleano | `bool(1)` → `True` |
 
-### Converting Numbers to Strings
+### Convertir números en cadenas
 
 ```python
 first_var = "The answer is: "
 second_var = 42
 
-# Convert the number to a string
+# Convierte el número en cadena
 sentence = first_var + str(second_var)
-print(sentence)  # Output: The answer is: 42
+print(sentence)  # Salida: The answer is: 42
 ```
 
-### Converting Strings to Numbers
+### Convertir cadenas en números
 
 ```python
-# String to integer
+# De cadena a entero
 age_string = "25"
 age_number = int(age_string)
-print(age_number + 5)  # Output: 30
+print(age_number + 5)  # Salida: 30
 
-# String to float
+# De cadena a float
 price_string = "19.99"
 price_number = float(price_string)
-print(price_number * 2)  # Output: 39.98
+print(price_number * 2)  # Salida: 39.98
 ```
 
-### Conversion Errors
+### Errores de conversión
 
-Be careful - not all conversions are possible:
+Cuidado: no todas las conversiones son posibles:
 
 ```python
-# This works:
-int("42")  # Returns 42
+# Esto funciona:
+int("42")  # Devuelve 42
 
-# This causes an ERROR:
+# Esto causa un ERROR:
 int("Hello")  # ValueError: invalid literal for int()
 
-# This works:
-float("3.14")  # Returns 3.14
+# Esto funciona:
+float("3.14")  # Devuelve 3.14
 
-# This causes an ERROR:
+# Esto causa un ERROR:
 int("3.14")  # ValueError: invalid literal for int()
-# Use int(float("3.14")) instead
+# Usa int(float("3.14")) en su lugar
 ```
 
-## String Methods (Preview)
+## Métodos de cadenas (adelanto)
 
-Python has many built-in methods for working with strings. Here's a sneak peek (we'll cover these more in Week 3):
+Python tiene muchos métodos integrados para trabajar con cadenas. Aquí va un adelanto (los veremos con más detalle en la semana 3):
 
 ```python
 message = "Hello World"
 
-# Convert to uppercase
+# Convierte a mayúsculas
 print(message.upper())  # HELLO WORLD
 
-# Convert to lowercase
+# Convierte a minúsculas
 print(message.lower())  # hello world
 
-# Replace text
+# Reemplaza texto
 print(message.replace("World", "Python"))  # Hello Python
 
-# Split into words
+# Divide en palabras
 print(message.split())  # ['Hello', 'World']
 ```
 
 ## Ejemplos prácticos
 
-### Example 1: Calculating Averages
+### Ejemplo 1: calcular promedios
 
 ```python
-# Calculate average of three test scores
+# Calcula el promedio de tres calificaciones de examen
 score1 = 85
 score2 = 92
 score3 = 78
 
 average = (score1 + score2 + score3) / 3
-print("Average score:", average)  # Output: Average score: 85.0
+print("Average score:", average)  # Salida: Average score: 85.0
 ```
 
-### Example 2: Temperature Conversion
+### Ejemplo 2: conversión de temperatura
 
 ```python
-# Convert Fahrenheit to Celsius
-# Formula: C = (F - 32) * 5/9
+# Convierte de Fahrenheit a Celsius
+# Fórmula: C = (F - 32) * 5/9
 
 fahrenheit = 98.6
 celsius = (fahrenheit - 32) * 5 / 9
 print(fahrenheit, "°F is", celsius, "°C")
-# Output: 98.6 °F is 37.0 °C
+# Salida: 98.6 °F is 37.0 °C
 ```
 
-### Example 3: Building Messages
+### Ejemplo 3: construir mensajes
 
 ```python
-# Create a personalized greeting
+# Crea un saludo personalizado
 name = "Alice"
 age = 25
 city = "Chicago"
@@ -339,46 +339,46 @@ message = "Hello, " + name + "! " + \
           "and you live in " + city + "."
           
 print(message)
-# Output: Hello, Alice! You are 25 years old and you live in Chicago.
+# Salida: Hello, Alice! You are 25 years old and you live in Chicago.
 ```
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI writes calculations quickly, choosing between `/`, `//`, and `%` and converting types for you.
+**Qué hacen aquí las herramientas de IA.** La IA escribe cálculos rápidamente, elige entre `/`, `//` y `%` y convierte los tipos por ti.
 
-**What you need to know to check them.** Division versus floor division, the remainder, operator precedence, and what happens when you add a string to a number.
+**Lo que necesitas saber para revisarlas.** La división frente a la división entera, el resto, la precedencia de los operadores y qué pasa cuando sumas una cadena y un número.
 
-**Try it.** Ask an AI for code that splits a $100 fine evenly among 3 patrons. What happens to the leftover cent? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA código que reparta una multa de $100 en partes iguales entre 3 usuarios. ¿Qué pasa con el centavo que sobra? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-Key concepts:
+Conceptos clave:
 
-✅ **Arithmetic operators**: `+`, `-`, `*`, `/`, `//`, `%`, `**`  
-✅ **Order of operations**: PEMDAS (use parentheses for clarity)  
-✅ **Comparison operators**: `==`, `!=`, `>`, `<`, `>=`, `<=`  
-✅ **String concatenation**: Use `+` to join strings  
-✅ **Type conversion**: `str()`, `int()`, `float()` to convert types  
-✅ **Watch for type errors**: Can't mix strings and numbers without converting  
+✅ **Operadores aritméticos**: `+`, `-`, `*`, `/`, `//`, `%`, `**`  
+✅ **Orden de las operaciones**: jerarquía (usa paréntesis para mayor claridad)  
+✅ **Operadores de comparación**: `==`, `!=`, `>`, `<`, `>=`, `<=`  
+✅ **Concatenación de cadenas**: usa `+` para unir cadenas  
+✅ **Conversión de tipos**: `str()`, `int()`, `float()` para convertir tipos  
+✅ **Cuidado con los errores de tipo**: no puedes mezclar cadenas y números sin convertir  
 
 ## ¡Pruébalo tú!
 
 ```{admonition} Ejercicio de práctica
 :class: tip
 
-Create a Jupyter notebook cell and write code to:
+Crea una celda en un cuaderno de Jupyter y escribe código para:
 
-1. Calculate the area of a circle (π × r²) where radius = 5
-   - Hint: Use 3.14159 for π, or use `**` for squaring
-2. Convert a temperature from Celsius to Fahrenheit
-   - Formula: F = C × 9/5 + 32
-3. Create a string that says "I am [age] years old" using variables and concatenation
-4. Calculate what 15% tip would be on a $47.50 restaurant bill
+1. Calcular el área de un círculo (π × r²) con radio = 5
+   - Pista: usa 3.14159 para π, o `**` para elevar al cuadrado
+2. Convertir una temperatura de Celsius a Fahrenheit
+   - Fórmula: F = C × 9/5 + 32
+3. Crear una cadena que diga "I am [age] years old" con variables y concatenación
+4. Calcular cuánto sería una propina del 15 % sobre una cuenta de restaurante de $47.50
 
-Try to do each calculation and print the results with descriptive messages!
+¡Intenta hacer cada cálculo e imprime los resultados con mensajes descriptivos!
 ```
 
 ---
 
-**Next:** Practice with the [Interactive Data Types Notebook](data-types.ipynb)!
+**Siguiente:** ¡practica con el [cuaderno interactivo de tipos de datos](data-types.ipynb)!

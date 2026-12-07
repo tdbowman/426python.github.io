@@ -1,0 +1,93 @@
+### 1 13d13f20
+# Recorrido guiado de la semana 1: una tarjeta de bienvenida al curso
+
+### 2 f059fa76
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week01/walkthrough.ipynb)
+
+### 3 46b38d65
+**Tema:** variables, nombres, impresión, comentarios
+
+### 4 61cbebaa
+Vamos a construir un programa pequeñito que imprime una tarjeta de bienvenida ordenada para un estudiante. Al final son cuatro líneas de Python de verdad, y presentan todos los hábitos que usarás el resto del semestre: nombrar bien las cosas, comentar el porqué e imprimir algo que una persona pueda leer.
+
+### 6 64fc00b4
+## Paso 1: imprime algo
+
+### 7 4f57fc17
+`print()` pone texto en la pantalla. Eso es todo. El texto entre comillas es una **cadena** (*string*).
+
+### 8 e4f51d9f
+## Paso 2: guarda un valor en una variable
+
+### 9 37d06ce7
+Una **variable** es un nombre que apunta a un valor. El `=` no significa "es igual a":
+significa *"pon lo que está a la derecha en el nombre de la izquierda".*
+
+### 10 cf00bd5a
+## Paso 3: ponle nombres que tu yo del futuro entienda
+
+### 11 19ce1743
+Las dos funcionan. Solo una seguirá teniendo sentido dentro de tres semanas.
+
+### 12 804b60a5
+Estilo de Python: palabras en minúsculas unidas con guiones bajos, `snake_case`.
+
+### 13 5907c498
+¿qué es n?
+
+### 14 24ce7dfb
+ah, eso es
+
+### 15 8d83bb8e
+## Paso 4: combina valores con una f-string
+
+### 16 484c965f
+Pon una `f` delante de las comillas y podrás meter variables directamente en el
+texto, dentro de `{llaves}`.
+
+### 17 3dbcc030
+## Paso 5: los comentarios explican el *porqué*, no el *qué*
+
+### 18 de39886f
+Python ignora todo lo que va después de un `#`. Los buenos comentarios no repiten el
+código: explican el razonamiento que quien lee no puede ver.
+
+### 19 dc8a2a9f
+Malo: dice lo que el código ya dice
+
+### 20 412ca9bd
+pone las horas de crédito en 3
+
+### 21 4ca8801d
+Bueno: dice algo que el código no puede decir
+
+### 22 4d73738e
+carga estándar de los seminarios de posgrado en SOIS
+
+### 23 3e4e28c8
+## Paso 6: haz que parezca una tarjeta
+
+### 24 bdab76d2
+`\n` es un salto de línea. Un `*` repetido forma un borde. Detalles pequeños, gran
+diferencia en la legibilidad.
+
+### 27 478fcc96
+Fíjate cómo se lee de arriba abajo: primero se preparan los datos y luego se presentan.
+
+### 28 9e97ddde
+Semana 1: tarjeta de bienvenida al curso
+
+### 29 be5df458
+Imprime una bienvenida con formato para un estudiante.
+
+### 32 c73d40ef
+**1.** Cambia `student_name` por tu propio nombre y vuelve a ejecutar.
+
+### 33 e6798279
+**2.** Agrega una variable `instructor_name` e imprime una línea para ella.
+
+### 34 5c2efcbb
+**3.** Prueba `border = '-' * 52` y luego `'~' * 52`. ¿Cuál se lee mejor?
+
+### 35 aa9c5478
+**4.** Borra una de las comillas de cierre y ejecuta. Lee con atención el mensaje de error: lo vas a ver muchas veces, y te dice exactamente dónde buscar.

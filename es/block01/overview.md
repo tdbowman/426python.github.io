@@ -1,127 +1,127 @@
-# Block 1: Computational Thinking & Python Foundations
+# Bloque 1: Pensamiento computacional y fundamentos de Python
 
-**Duration:** Weeks 1-4  
-**Core Question:** *How do we tell computers to think?*
+**Duración:** semanas 1-4  
+**Pregunta central:** *¿Cómo le decimos a una computadora que piense?*
 
 ---
 
 ## 🎯 Temas del bloque
 
-This block introduces you to programming as a way of solving problems. You'll learn to break down complex tasks into logical steps and express them in Python code.
+Este bloque te presenta la programación como una forma de resolver problemas. Aprenderás a dividir tareas complejas en pasos lógicos y a expresarlos en código de Python.
 
-Programming isn't about memorizing syntax—it's about developing a new way of thinking. By the end of this block, you'll think like a programmer: breaking problems into steps, designing solutions, and expressing them in code.
+Programar no consiste en memorizar sintaxis: consiste en desarrollar una nueva forma de pensar. Al terminar este bloque pensarás como programador: dividirás los problemas en pasos, diseñarás soluciones y las expresarás en código.
 
 ---
 
 ## 📚 Lo que vas a aprender
 
-### Core Competencies
-- **Think procedurally and algorithmically** - Break problems into steps
-- **Write Python programs from scratch** - Express ideas in code
-- **Use variables, functions, and control flow** - Build program logic
-- **Debug and test your code** - Find and fix errors
-- **Build a foundation** - Everything that follows builds on this
+### Competencias centrales
+- **Pensar de forma procedimental y algorítmica**: dividir los problemas en pasos
+- **Escribir programas en Python desde cero**: expresar ideas en código
+- **Usar variables, funciones y control de flujo**: construir la lógica de un programa
+- **Depurar y probar tu código**: encontrar y corregir errores
+- **Construir una base**: todo lo que sigue se apoya en esto
 
-### Technical Skills
-✅ Variables and data types  
-✅ Operators and expressions  
-✅ String manipulation and formatting  
-✅ User input and validation  
-✅ Conditional statements  
-✅ Functions and parameters  
-✅ Code organization and style  
+### Habilidades técnicas
+✅ Variables y tipos de datos  
+✅ Operadores y expresiones  
+✅ Manipulación y formato de cadenas  
+✅ Entrada del usuario y validación  
+✅ Sentencias condicionales  
+✅ Funciones y parámetros  
+✅ Organización y estilo del código  
 
 ---
 
 ## 📅 Temas por semana
 
-### [Week 1: Course Introduction & Programming Basics](../week01/overview.md)
-- What is programming?
-- Setting up your environment (Anaconda, Jupyter)
-- Variables and naming conventions
-- Your first Python programs
+### [Semana 1: Introducción al curso y bases de la programación](../week01/overview.md)
+- ¿Qué es programar?
+- Preparar tu entorno (Anaconda, Jupyter)
+- Variables y convenciones de nombres
+- Tus primeros programas en Python
 
-**Key Concept:** Programming is communication with computers
+**Concepto clave:** programar es comunicarse con las computadoras
 
-### [Week 2: Syntax & Variables](../week02/overview.md)
-- Python syntax rules and indentation
-- Data types (integers, floats, strings, booleans)
-- Mathematical and comparison operators
-- Type conversion and conditionals
+### [Semana 2: Sintaxis y variables](../week02/overview.md)
+- Reglas de sintaxis e indentación de Python
+- Tipos de datos (enteros, números de punto flotante, cadenas, booleanos)
+- Operadores matemáticos y de comparación
+- Conversión de tipos y condicionales
 
-**Key Concept:** Python has rules, just like human languages
+**Concepto clave:** Python tiene reglas, igual que los idiomas humanos
 
-### [Week 3: Variables & Data Types (Advanced)](../week03/overview.md)
-- String methods and manipulation
-- Getting user input with `input()`
-- Input validation and conversion
-- F-strings and formatting
-- String slicing and escape characters
+### [Semana 3: Variables y tipos de datos (avanzado)](../week03/overview.md)
+- Métodos y manipulación de cadenas
+- Obtener la entrada del usuario con `input()`
+- Validación y conversión de la entrada
+- F-strings y formato
+- Rebanado de cadenas y caracteres de escape
 
-**Key Concept:** All input is strings—you must convert it
+**Concepto clave:** toda entrada es una cadena; tienes que convertirla
 
-### [Week 4: Functions](../week04/overview.md)
-- Defining and calling functions
-- Parameters and return values
-- Function documentation (docstrings)
-- Variable scope (local vs global)
-- Code organization and the DRY principle
+### [Semana 4: Funciones](../week04/overview.md)
+- Definir y llamar funciones
+- Parámetros y valores de retorno
+- Documentación de funciones (docstrings)
+- Alcance de las variables (local frente a global)
+- Organización del código y el principio DRY
 
-**Key Concept:** Functions let you reuse code and think modularly
+**Concepto clave:** las funciones te permiten reutilizar código y pensar de forma modular
 
 ---
 
 ## 📝 Tareas de este bloque
 
-### Interactive Exercises (Auto-Graded)
-- **Exercise 1** - Variables and Naming 
-- **Exercise 2** - Data Types and Operators 
-- **Exercise 3** - Strings and Formatting 
-- **Exercise 4** - Fun with Functions 
+### Ejercicios interactivos (con calificación automática)
+- **Ejercicio 1**: variables y nombres
+- **Ejercicio 2**: tipos de datos y operadores
+- **Ejercicio 3**: cadenas y formato
+- **Ejercicio 4**: diversión con funciones
 
-### Programming Assignment
-- **Assignment 1: Data Processing with Lists and Tuples** 
-  - Apply what you've learned to real data
-  - Practice functions, loops, and data structures
-  - Build a complete program from scratch
+### Tarea de programación
+- **Tarea 1: Procesamiento de datos con listas y tuplas**
+  - Aplica lo que has aprendido a datos reales
+  - Practica funciones, bucles y estructuras de datos
+  - Construye un programa completo desde cero
 
-### Reflection
-- **Personal Reflection #1** - What does it mean to "think like a programmer"?
+### Reflexión
+- **Reflexión personal n.º 1**: ¿qué significa "pensar como programador"?
 
 ---
 
 ## 🎯 Habilidades que vas a consolidar
 
-By the end of Block 1, you will be able to:
+Al terminar el Bloque 1, podrás:
 
-### Procedural Thinking
-- Break complex problems into smaller steps
-- Design algorithms before writing code
-- Think about edge cases and error handling
+### Pensamiento procedimental
+- Dividir problemas complejos en pasos más pequeños
+- Diseñar algoritmos antes de escribir código
+- Pensar en los casos límite y en el manejo de errores
 
-### Debugging Mindset
-- Read and understand error messages
-- Systematically test your code
-- Use print statements to debug
-- Fix syntax and logic errors
+### Mentalidad de depuración
+- Leer y comprender los mensajes de error
+- Probar tu código de forma sistemática
+- Usar sentencias print para depurar
+- Corregir errores de sintaxis y de lógica
 
-### Translation Skills
-- Convert problems → logic → code
-- Express ideas in Python syntax
-- Organize code for readability
-- Document your work clearly
+### Habilidades de traducción
+- Convertir problemas → lógica → código
+- Expresar ideas con la sintaxis de Python
+- Organizar el código para que se lea bien
+- Documentar tu trabajo con claridad
 
 ---
 
 ## 🌟 Por qué importa este bloque
 
-**Block 1 is your foundation.** Everything in Blocks 2-4 builds on these concepts:
+**El Bloque 1 es tu base.** Todo lo de los bloques 2-4 se apoya en estos conceptos:
 
-- **Block 2** uses functions to process data structures
-- **Block 3** uses functions to integrate with systems
-- **Block 4** uses functions to control virtual robots
+- El **Bloque 2** usa funciones para procesar estructuras de datos
+- El **Bloque 3** usa funciones para integrarse con otros sistemas
+- El **Bloque 4** usa funciones para controlar robots virtuales
 
-If you master Block 1, the rest of the course becomes much easier!
+¡Si dominas el Bloque 1, el resto del curso se vuelve mucho más fácil!
 
 ---
 
@@ -129,32 +129,32 @@ If you master Block 1, the rest of the course becomes much easier!
 
 ### Estrategia semana a semana
 
-**Week 1:** Focus on understanding concepts, not memorizing syntax  
-**Week 2:** Practice daily—even 15 minutes helps  
-**Week 3:** Start thinking in functions—every problem is a function  
-**Week 4:** Review Weeks 1-3 to see how everything connects  
+**Semana 1:** concéntrate en entender los conceptos, no en memorizar la sintaxis  
+**Semana 2:** practica a diario; incluso 15 minutos ayudan  
+**Semana 3:** empieza a pensar en funciones; cada problema es una función  
+**Semana 4:** repasa las semanas 1-3 para ver cómo se conecta todo  
 
-### Study Habits
-1. **Type all code yourself** - Don't copy-paste
-2. **Experiment** - Change values and see what happens
-3. **Ask questions early** - Don't wait until you're stuck
-4. **Form study groups** - Explain concepts to each other
-5. **Complete exercises** - They give instant feedback
+### Hábitos de estudio
+1. **Escribe todo el código tú mismo**: no copies y pegues
+2. **Experimenta**: cambia valores y observa qué pasa
+3. **Pregunta pronto**: no esperes a estar atascado
+4. **Forma grupos de estudio**: explíquense los conceptos unos a otros
+5. **Haz los ejercicios**: te dan retroalimentación inmediata
 
-### Common Mistakes to Avoid
-❌ Skipping exercises (you need the practice!)  
-❌ Not reading error messages (they tell you what's wrong!)  
-❌ Trying to memorize everything (focus on understanding)  
-❌ Giving up when stuck (debugging is part of learning)  
-❌ Working alone (programming is collaborative)  
+### Errores comunes que debes evitar
+❌ Saltarte ejercicios (¡necesitas la práctica!)  
+❌ No leer los mensajes de error (¡te dicen qué está mal!)  
+❌ Intentar memorizarlo todo (concéntrate en entender)  
+❌ Rendirte cuando te atascas (depurar es parte de aprender)  
+❌ Trabajar siempre solo (programar es colaborativo)  
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Para empezar
 
-Ready to begin your programming journey?
+¿Lista o listo para empezar tu recorrido por la programación?
 
-**Start here:** [Week 1: Course Introduction](../week01/overview.md)
+**Empieza aquí:** [Semana 1: Introducción al curso](../week01/overview.md)
 
 ---
 
@@ -172,6 +172,6 @@ Next: Block 2 → Data Structures & Computation
 
 ---
 
-**Remember:** You're not just learning Python—you're learning to think computationally. This skill transfers to any programming language and any problem-solving context.
+**Recuerda:** no solo estás aprendiendo Python; estás aprendiendo a pensar computacionalmente. Esa habilidad sirve para cualquier lenguaje de programación y cualquier contexto de resolución de problemas.
 
-**Let's begin!** 🎉
+**¡Empecemos!** 🎉

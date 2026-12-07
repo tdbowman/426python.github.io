@@ -1,0 +1,123 @@
+### 1 3bf065cf
+# Semana 8: Módulos
+
+### 3 b0659830
+¡Te damos la bienvenida a la semana 8! Los módulos te permiten organizar el código en archivos reutilizables y acceder a la enorme biblioteca estándar de Python. Aprenderás a importar módulos existentes y a crear los tuyos.
+
+### 4 1a7f6410
+## Mira: módulos
+
+### 5 9553115a
+**Animación de la semana 8 (1:01).** Repartir un programa en varios archivos y reutilizar código con import. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
+
+### 7 053fc79e
+**Escribe un módulo**
+
+### 8 c7984ea1
+- Cualquier archivo .py puede ser un módulo. Este es fines.py: una tarifa diaria, una multa máxima y una función que calcula la multa por retraso.
+
+### 9 ad5835f1
+**Impórtalo**
+
+### 10 7d39ee8b
+- En otro archivo, main.py, import fines carga ese módulo para que podamos usarlo.
+- import ejecuta fines.py una vez y guarda todo lo que definió dentro de un objeto módulo llamado fines.
+- fines.calculate significa "calculate, de dentro de fines". 6 días × 0.25 = 1.5.
+- 60 días serían 15.0, pero `min()` lo limita a MAX_FINE: 10.0.
+
+### 11 bae6b626
+**Un descuido común**
+
+### 12 5e392aaa
+- Un descuido común: olvidar el nombre del módulo.
+- calculate vive dentro de fines, no en main.py, así que Python no lo encuentra por sí solo.
+
+### 13 12b8f610
+**from … import**
+
+### 14 f44dcf2e
+- O importa solo el nombre que necesitas. from fines import calculate te permite llamarla directamente.
+- Los mismos resultados. Ahora calculate es un nombre del propio main.py.
+
+### 15 1351f1ad
+**Idea clave:** un módulo es simplemente un archivo .py que puedes importar. Usa module.name para llegar a lo que tiene dentro, o from module import name para traer un solo nombre. Tus propios archivos y la biblioteca estándar de Python (math, datetime, …) funcionan igual.
+
+### 18 35b2727c
+- Comprender qué son los módulos y por qué son útiles
+- Importar y usar módulos de la biblioteca estándar de Python
+- Usar las distintas sintaxis de importación (import, from...import, as)
+- Crear tus propios módulos
+- Organizar el código en varios archivos
+- Usar las funciones `dir()` y `help()`
+- Comprender las rutas de búsqueda de módulos
+
+### 20 5be1b7c0
+1. **Lo básico de los módulos**
+   - ¿Qué son los módulos?
+   - ¿Por qué usarlos?
+   - La sentencia import
+
+### 21 4e083912
+2. **Módulos de la biblioteca estándar**
+   - `math`: funciones matemáticas
+   - `random`: generación de números aleatorios
+   - `datetime`: manejo de fechas y horas
+   - `os`: interfaz con el sistema operativo
+   - `sys`: parámetros propios del sistema
+
+### 22 b0d1314b
+3. **Variantes de import**
+   - `import module`
+   - `from module import function`
+   - `import module as alias`
+   - `from module import *` (¡evítalo!)
+
+### 23 7c87ef1f
+4. **Crear tus propios módulos**
+   - Escribir un archivo de módulo
+   - Usar tus módulos
+   - `if __name__ == "__main__":`
+   - Buenas prácticas con los módulos
+
+### 24 055994d3
+5. **Paquetes**
+   - ¿Qué son los paquetes?
+   - Estructura de un paquete
+   - Los archivos `__init__.py`
+
+### 27 dc873dde
+- **Tarea 2**: se asigna esta semana
+- **Ejercicio 5**: se entrega esta semana (de la semana 7)
+- **Discusión semanal**: participa en el foro
+
+### 29 819eacb9
+**Obligatorias:**
+- Speight: capítulo 13
+- Mastrodomenico: capítulo 16
+   - Repasa los materiales del curso sobre módulos
+
+### 30 92b9bcba
+**Recomendadas:**
+- [Documentación de Python: módulos](https://docs.python.org/es/3/tutorial/modules.html)
+- [Documentación de Python: biblioteca estándar](https://docs.python.org/es/3/library/)
+- [RealPython - Modules/Packages](https://realpython.com/python-modules-packages/) (en inglés)
+
+### 32 0075ec81
+**Los módulos son archivos de Python.** Cualquier archivo `.py` se puede importar como módulo.
+Esto te permite organizar programas grandes en piezas manejables.
+
+### 33 1d755f56
+### Por qué importan los módulos
+
+### 34 a748d301
+- **Reutilización del código**: escribe una vez, úsalo en todas partes
+- **Organización**: divide los programas grandes en archivos
+- **Espacios de nombres**: evitan los choques de nombres
+- **Biblioteca estándar**: acceso a miles de funciones ya hechas
+- **Paquetes de terceros**: usa código de la comunidad
+
+### 35 745d0311
+¡Empecemos con [Lo básico de los módulos](modules-basics.md)!
+
+### 37 4f96506e
+La IA sugiere paquetes para instalar, y algunos no existen. Saber cómo funcionan las importaciones y los paquetes es la forma de comprobarlo antes de instalar. Los capítulos de esta semana terminan con una **comprobación de IA**.

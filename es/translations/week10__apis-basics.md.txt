@@ -1,0 +1,303 @@
+### 1 ed82266f
+# Trabajar con API web en Python
+
+### 2 0dcdff28
+## ¿Qué es una API?
+
+### 3 de069873
+Una **API** (interfaz de programación de aplicaciones) es una puerta que un programa abre para que otros programas le pidan cosas. Cuando consultas el clima en tu teléfono, la app no es dueña de los datos del clima: se los pide a la API de un servicio meteorológico y muestra la respuesta.
+
+### 4 dd6fdc90
+Ya has usado API sin saber que se llamaban así. `len()` forma parte de la API de Python. Lo nuevo de esta semana es que el programa al que le preguntas vive en **la computadora de otra persona**, y llegas a él por internet.
+
+### 5 1d546c3c
+Hasta ahora: datos que escribiste o leíste de un archivo
+
+### 6 5a1eb3e5
+Esta semana: datos en vivo, que no creaste tú
+
+### 7 b8cc2e12
+(obtenido de un servicio meteorológico por internet)
+
+### 8 96f7fea1
+Una **API web** es simplemente una URL que devuelve datos en lugar de una página web. Ábrela en tu navegador y verás texto en bruto, normalmente JSON.
+
+### 9 d602008b
+## Cómo funciona una petición
+
+### 10 cae18ccc
+Toda llamada a una API son los mismos cuatro pasos:
+
+### 11 494f3855
+1. Tu programa **envía una petición** a una URL
+2. El servidor **hace algo** (busca datos, ejecuta una búsqueda)
+3. El servidor **devuelve una respuesta**: un código de estado y un cuerpo
+4. Tu programa **lee la respuesta** y usa los datos
+
+### 12 c2f5cb85
+### Métodos HTTP
+
+### 13 5444778a
+| Método | Significa | Lo usarás para |
+|--------|-------|------------------|
+| `GET` | "Dame esto" | Obtener datos: el 95 % de lo que harás esta semana |
+| `POST` | "Aquí va algo nuevo" | Crear un registro, enviar un formulario |
+| `PUT` | "Reemplaza esto" | Actualizar un registro existente |
+| `DELETE` | "Quita esto" | Eliminar un registro |
+
+### 14 71a6903d
+### Códigos de estado
+
+### 15 cacf8bb7
+El servidor siempre te dice cómo le fue. Aprende estos cinco:
+
+### 16 38ccb7c8
+| Código | Significado | Qué hacer |
+|------|---------|------------|
+| `200` | OK: funcionó | Lee los datos |
+| `400` | Petición incorrecta | Enviaste algo mal formado. Revisa tus parámetros |
+| `401` / `403` | No autorizado / Prohibido | Falta la clave de API o es incorrecta |
+| `404` | No encontrado | Revisa la URL y el ID que pediste |
+| `429` | Demasiadas peticiones | Llegaste a un límite de uso. Ve más despacio |
+| `500` | Error del servidor | Es problema de ellos, no tuyo. Vuelve a intentarlo más tarde |
+
+### 17 1b900e92
+El primer dígito te dice a quién culpar: `2xx` éxito, `4xx` error tuyo, `5xx` error de ellos.
+
+### 18 95df64f9
+## Instalar requests
+
+### 19 9e51659c
+Las herramientas integradas de Python para HTTP son torpes. Todo el mundo usa en su lugar la biblioteca `requests`.
+
+### 20 e3d4592c
+## Tu primera petición
+
+### 21 b666ab38
+Empezaremos con **JSONPlaceholder**, una API gratuita para practicar que no necesita clave ni registro.
+
+### 22 30a05501
+un diccionario de Python
+
+### 23 7cd9ae99
+Ese es todo el patrón. `requests.get()` va y trae; `.json()` convierte el cuerpo de la respuesta en un diccionario o una lista de Python, con los que ya sabes trabajar.
+
+### 24 484bef6c
+## Leer la respuesta
+
+### 25 2e096130
+El objeto respuesta trae más que los datos:
+
+### 26 df2a1113
+200: el código numérico
+
+### 27 ea04c75e
+True si el estado es menor que 400
+
+### 28 ccebb3b2
+el cuerpo en bruto, como cadena
+
+### 29 01c3ea14
+el cuerpo convertido en objetos de Python
+
+### 30 29db9b9c
+diccionario con los encabezados de la respuesta
+
+### 31 91c5d3ad
+la URL completa que realmente se pidió
+
+### 32 30ca9026
+**Revisa siempre antes de analizar.** Una página 404 no es JSON, y `.json()` lanzará un error con ella:
+
+### 33 c663da01
+## Parámetros de consulta
+
+### 34 5f1af5c8
+La mayoría de las API te permiten acotar lo que pides. Podrías pegar los valores en la URL a mano:
+
+### 35 0b7e3780
+Funciona, pero es frágil: los espacios y los caracteres especiales la rompen
+
+### 36 6668011d
+Mejor: dale a `requests` un diccionario y deja que construya la URL.
+
+### 37 c001cece
+10 publicaciones del usuario 1
+
+### 38 7c8996b3
+Usa `params=` en lugar de construir tú las cadenas de la URL. `requests` se encarga de la codificación (espacios, signos &, caracteres con acento), que de otro modo estropearía tu petición sin avisar.
+
+### 39 1110208b
+## Trabajar con el JSON que recibes
+
+### 40 80287a53
+Las respuestas de las API son diccionarios y listas anidados unos dentro de otros. Todo lo que aprendiste en las semanas 6 y 7 se aplica directamente.
+
+### 41 ee76afd3
+Valores del nivel superior
+
+### 42 d014406f
+Leanne Graham
+
+### 43 2331533f
+Sincere@april.biz
+
+### 44 cebd7923
+Diccionario anidado
+
+### 45 517cc128
+Gwenborough
+
+### 46 0b7e73f4
+Romaguera-Crona
+
+### 47 fc907517
+Cuando la respuesta es una **lista**, recórrela con un bucle:
+
+### 48 9c73db9d
+### Cuando no conoces la forma
+
+### 49 7f3f5a26
+Imprime las claves antes de adivinarlas:
+
+### 50 16077aed
+¿diccionario o lista?
+
+### 51 32b57626
+¿qué campos existen?
+
+### 52 6c45bbfd
+¿qué campos tiene cada elemento?
+
+### 53 2e68c493
+`import json` y luego `print(json.dumps(data, indent=2))` imprime el JSON anidado con una forma legible e indentada. Es la forma más rápida de entender una respuesta desconocida.
+
+### 54 5fd1f1ab
+## Claves de API y autenticación
+
+### 55 9ac5d428
+Muchas API útiles quieren saber quién llama. Te dan una **clave**: una cadena larga que identifica tu cuenta.
+
+### 56 1aebe798
+Dos formas comunes de enviarla:
+
+### 57 fadef38a
+Como parámetro de consulta
+
+### 58 f4ab7aaf
+Como encabezado (más común en las API recientes)
+
+### 59 454e79cd
+**Nunca pegues una clave de API en código que subas a GitHub.** Hay bots que buscan claves en los repositorios públicos a los pocos minutos de cada cambio, y tú eres responsable de lo que se cobre a tu cuenta.
+
+### 60 fdb491d1
+Mantén la clave fuera de tu código, en una variable de entorno:
+
+### 61 8c4ecaed
+Defínela en tu terminal antes de ejecutar:
+
+### 62 b25d302d
+macOS / Linux
+
+### 63 26d9c28d
+Windows
+
+### 64 8803dadc
+## Errores, tiempos de espera y fallos
+
+### 65 bd5ac2db
+Tu código de lectura de archivos de la semana 9 fallaba por una sola razón: el archivo no estaba. El código de red falla por muchas más: se cae el wifi, el servidor no funciona, la respuesta tarda una eternidad, el JSON viene mal formado.
+
+### 66 6c9c2b13
+date por vencido a los 5 segundos
+
+### 67 f18b939e
+convierte los 4xx/5xx en una excepción
+
+### 68 9e538df6
+**Pasa siempre `timeout=`.** Sin él, una petición puede quedarse colgada indefinidamente y tu programa simplemente se detiene, sin error y sin salida.
+
+### 69 8b733d76
+## Límites de uso y ser un buen ciudadano
+
+### 70 4bd2d02a
+Las API las mantienen personas que pagan servidores. Bombardear una con mil peticiones por segundo es de mala educación, y hará que te bloqueen.
+
+### 71 186f499c
+pausa de medio segundo entre llamadas
+
+### 72 af948bbc
+Tres hábitos que vale la pena formar:
+
+### 73 baf0de07
+- **Haz pausas entre peticiones** dentro de un bucle: `time.sleep()` no te cuesta nada
+- **Guarda lo que obtienes** en un archivo, para que volver a ejecutar tu análisis no vuelva a llamar a la API
+- **Lee en la documentación el límite de uso** antes de escribir el bucle, no después de recibir un `429`
+
+### 75 b2010b21
+### Ejemplo 1: el clima en vivo, sin clave de API
+
+### 76 4810e697
+[Open-Meteo](https://open-meteo.com/) es una API del clima gratuita que no requiere registro: buena para el trabajo de clase.
+
+### 77 3c258514
+River Forest, Illinois
+
+### 78 a91e6e08
+### Ejemplo 2: obtener, filtrar, informar
+
+### 79 fc1fe45c
+¿Qué usuarios escriben más?
+
+### 80 223d793e
+### Ejemplo 3: datos de una API en un CSV
+
+### 81 cf426443
+Aquí es donde se encuentran la semana 9 y la semana 10: obtienes datos en vivo y luego los guardas para analizarlos más tarde sin volver a llamar a la API.
+
+### 82 615b241f
+## Errores comunes
+
+### 83 9f39cb0c
+| Error | Qué pasa | Solución |
+|---------|--------------|-----|
+| Llamar a `.json()` sin revisar el estado | `JSONDecodeError` con una página de error | Revisa primero `response.ok` |
+| No poner `timeout=` | El programa se cuelga para siempre | Pasa siempre un tiempo de espera |
+| Construir URL con `+` y f-strings | Se rompe con espacios y símbolos | Usa `params=` |
+| Escribir la clave de API en el código | La clave se filtra al subir a GitHub | Léela de una variable de entorno |
+| Hacer bucles sin pausas | Te limitan y luego te bloquean | `time.sleep()` entre llamadas |
+| Adivinar las claves de la respuesta | `KeyError` | Imprime primero las claves |
+
+### 84 2975d493
+## Dónde encontrar API para practicar
+
+### 85 d56e1d4f
+Estas no necesitan clave y es seguro experimentar con ellas:
+
+### 86 c45ca971
+- **[JSONPlaceholder](https://jsonplaceholder.typicode.com/)**: publicaciones, usuarios y comentarios falsos; perfecta para practicar
+- **[Open-Meteo](https://open-meteo.com/)**: datos reales del clima y pronósticos
+- **[REST Countries](https://restcountries.com/)**: población, moneda e idiomas de cada país
+- **[Open Library](https://openlibrary.org/developers/api)**: registros de libros por ISBN, título y autor
+- **[CoinGecko](https://www.coingecko.com/en/api)**: precios de criptomonedas
+
+### 87 a7a5a100
+Vale la pena que cualquiera que estudie en un programa de información mire la API de Open Library: devuelve registros bibliográficos reales, el mismo tipo de metadatos estructurados que encontrarás en el trabajo de catalogación.
+
+### 89 9d545ddf
+**Qué hacen aquí las herramientas de IA.** La IA escribe código de API con mucha seguridad, a veces con direcciones o campos JSON que no existen, y a menudo con la clave de API escrita directamente en el código.
+
+### 90 7e14ac11
+**Lo que necesitas saber para revisarlas.** Cómo leer la documentación de una API, cómo examinar el JSON que realmente recibes y dónde van las claves (en variables de entorno, no en el código).
+
+### 91 97d5d944
+**Pruébalo.** Pídele a una IA código que obtenga la temperatura actual de Open-Meteo. Compara su URL y los nombres de los campos con la respuesta que recibes, y fíjate en dónde pondría una clave. (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 93 f134fa7f
+✅ **API**: un programa al que puedes pedirle datos por internet
+✅ **requests.get()**: obtiene una URL; `params=` para las cadenas de consulta
+✅ **response.ok / .status_code**: revisa antes de analizar
+✅ **response.json()**: convierte el cuerpo en diccionarios y listas
+✅ **timeout= y try/except**: las redes fallan; prepárate para ello
+✅ **Claves de API**: en variables de entorno, nunca escritas en el código
+✅ **time.sleep()**: haz pausas entre llamadas y guarda lo que obtienes

@@ -1,149 +1,151 @@
-# Getting Started 📘
+# Primeros pasos 📘
 
 *Timothy D. Bowman, Dominican University*
 
-This is the online textbook for **INF 426 / LIS 826: Introduction to Programming
-in Python** at Dominican University's School of Information Studies. Everything
-you need to read for the course is here, free, and open in your browser.
+Este es el libro de texto en línea de **INF 426 / LIS 826: Introducción a la
+programación en Python** de la Escuela de Estudios de la Información de Dominican
+University. Todo lo que necesitas leer para el curso está aquí, gratis y abierto
+en tu navegador.
 
 ---
 
-## Why an Open Textbook?
+## ¿Por qué un libro de texto abierto?
 
-1. **Cost.** A single introductory programming textbook runs \$80 to \$150. You are
-   already paying tuition. Asking you to also buy a book that will be out of date
-   in three years is hard to justify when the language itself is free and its
-   documentation is excellent.
+1. **Costo.** Un solo libro de introducción a la programación cuesta entre \$80 y \$150. Ya
+   pagas la colegiatura. Pedirte además que compres un libro que en tres años
+   estará desactualizado es difícil de justificar cuando el lenguaje es gratuito
+   y su documentación es excelente.
 
-2. **Currency.** Python changes. So do the libraries, the tools, and the good
-   advice about how to use them. A printed book locks in whatever was true at
-   press time. This one gets edited the week something changes, and you always
-   see the current version.
+2. **Actualidad.** Python cambia. También cambian las bibliotecas, las herramientas
+   y los buenos consejos sobre cómo usarlas. Un libro impreso congela lo que era
+   cierto el día que se imprimió. Este se edita la misma semana en que algo cambia,
+   y siempre ves la versión actual.
 
-3. **Fit.** Commercial textbooks are written for everyone, which means they are
-   written for no one in particular. This book is written for *you* — students in
-   an information school, most of whom have never programmed, who will use these
-   skills on catalogs, collections, datasets, and systems rather than on
-   shipping software products. The examples reflect that.
-
----
-
-## How It Was Built
-
-The book is written in **MyST Markdown** and built with **[MyST](https://mystmd.org/)**,
-an open publishing toolchain from the Jupyter community. The source lives in a
-public GitHub repository, and every push rebuilds and redeploys the site
-automatically through GitHub Actions.
-
-Pages that teach code are **Jupyter notebooks**, not screenshots of code. That
-means you can download any walkthrough, open it in Jupyter, and run it yourself.
-Every code example in this book was executed before publication — if it appears
-here, it ran.
-
-I use AI tools as part of my drafting and editing process, the same way I use a
-spell-checker and a search engine. Everything published here has been read,
-checked, and corrected by me, and I remain responsible for all of it. I mention
-this because I ask you to be transparent about your own AI use, and that rule
-should run in both directions.
+3. **Ajuste.** Los libros comerciales se escriben para todo el mundo, lo que
+   significa que no se escriben para nadie en particular. Este libro está escrito
+   para *ti*: estudiantes de una escuela de información, la mayoría sin experiencia
+   en programación, que usarán estas habilidades en catálogos, colecciones,
+   conjuntos de datos y sistemas, más que en vender productos de software. Los
+   ejemplos lo reflejan.
 
 ---
 
-## What You Need Before Week 1
+## Cómo se construyó
 
-Install these before our first meeting. All three are free, and all three run on
-Windows, macOS, and Linux.
+El libro está escrito en **MyST Markdown** y se construye con **[MyST](https://mystmd.org/)**,
+una herramienta de publicación abierta de la comunidad Jupyter. El código fuente
+está en un repositorio público de GitHub, y cada cambio vuelve a construir y a
+publicar el sitio automáticamente mediante GitHub Actions.
 
-| Tool | What it's for | Where |
+Las páginas que enseñan código son **cuadernos de Jupyter**, no capturas de pantalla
+de código. Eso significa que puedes descargar cualquier recorrido guiado, abrirlo en
+Jupyter y ejecutarlo tú mismo. Cada ejemplo de código de este libro se ejecutó antes
+de publicarse: si aparece aquí, funcionó.
+
+Uso herramientas de IA como parte de mi proceso de redacción y edición, igual que
+uso un corrector ortográfico y un buscador. Todo lo que se publica aquí lo he leído,
+revisado y corregido yo, y sigo siendo responsable de todo. Lo menciono porque te
+pido que seas transparente sobre tu propio uso de la IA, y esa regla debe valer en
+ambas direcciones.
+
+---
+
+## Lo que necesitas antes de la semana 1
+
+Instala esto antes de nuestra primera sesión. Las tres herramientas son gratuitas y
+funcionan en Windows, macOS y Linux.
+
+| Herramienta | Para qué sirve | Dónde |
 |---|---|---|
-| **Anaconda Distribution** | Python plus Jupyter Notebook, in one installer | [anaconda.com](https://www.anaconda.com/) |
-| **Visual Studio Code** | A proper code editor for when notebooks aren't enough | [code.visualstudio.com](https://code.visualstudio.com/) |
-| **GitHub account** | Where you'll store and share code | [github.com](https://github.com/) |
+| **Anaconda Distribution** | Python y Jupyter Notebook en un solo instalador | [anaconda.com](https://www.anaconda.com/) |
+| **Visual Studio Code** | Un editor de código de verdad para cuando los cuadernos no basten | [code.visualstudio.com](https://code.visualstudio.com/) |
+| **Cuenta de GitHub** | Donde guardarás y compartirás tu código | [github.com](https://github.com/) |
 
-You do not need a powerful computer. Any laptop that can run a web browser
-comfortably can run everything in this course.
+No necesitas una computadora potente. Cualquier laptop que ejecute un navegador
+web sin problemas puede ejecutar todo lo de este curso.
 
-### Two ways to run the code
+### Dos formas de ejecutar el código
 
-Every notebook in this book runs in two places:
+Todos los cuadernos de este libro funcionan en dos lugares:
 
-1. **On your own computer**, in Jupyter Notebook (from Anaconda) or VS Code. This is where you'll do your exercises and assignments, and where your files and databases stay between sessions.
-2. **On Google Colab**, in your browser with nothing to install. Click **Open in Colab** at the top of any notebook page and sign in with a Google account. Good for practicing on a library or lab computer. Colab sessions are temporary, so download your work (*File → Download → Download .ipynb*) before you close the tab.
+1. **En tu propia computadora**, en Jupyter Notebook (de Anaconda) o en VS Code. Aquí harás tus ejercicios y tareas, y aquí se conservan tus archivos y bases de datos de una sesión a otra.
+2. **En Google Colab**, en tu navegador y sin instalar nada. Haz clic en **Open in Colab** al principio de cualquier cuaderno e inicia sesión con una cuenta de Google. Sirve para practicar en una computadora de la biblioteca o del laboratorio. Las sesiones de Colab son temporales, así que descarga tu trabajo (*File → Download → Download .ipynb*) antes de cerrar la pestaña.
 
-The code examples on the reading pages run in either place too: copy a code block into a notebook cell and run it.
+Los ejemplos de código de las páginas de lectura también funcionan en ambos lugares: copia un bloque de código en una celda de un cuaderno y ejecútalo.
 
 ```{tip}
-Install early, and open Jupyter once before Week 1 — just to confirm it launches.
-Installation problems are much easier to solve on a quiet Tuesday than fifteen
-minutes before class.
+Instala todo con tiempo y abre Jupyter una vez antes de la semana 1, solo para
+confirmar que arranca. Los problemas de instalación se resuelven mucho mejor un
+martes tranquilo que quince minutos antes de clase.
 ```
 
 ---
 
-## How to Read This Book
+## Cómo leer este libro
 
-The course is organized into **four thematic blocks** rather than fifteen
-disconnected weekly topics. Each block answers one question, and each one builds
-on the last:
+El curso está organizado en **cuatro bloques temáticos** en lugar de quince temas
+semanales sueltos. Cada bloque responde una pregunta, y cada uno se apoya en el
+anterior:
 
-| Block | Weeks | Core question |
+| Bloque | Semanas | Pregunta central |
 |---|---|---|
-| [Block 1](block01/overview.md) — Computational Thinking & Foundations | 1–4 | How do we tell computers to think? |
-| [Block 2](block02/overview.md) — Data Structures & Meaningful Computation | 5–7 | How do programs manage and interpret information? |
-| [Block 3](block03/overview.md) — Systems, APIs, AI & Object Thinking | 8–12 | How do programs interact with other systems? |
-| [Block 4](block04/overview.md) — Python + Robotics Capstone | 13–15 | How do software systems perceive, decide, and act? |
+| [Bloque 1](block01/overview.md): Pensamiento computacional y fundamentos | 1–4 | ¿Cómo le decimos a una computadora que piense? |
+| [Bloque 2](block02/overview.md): Estructuras de datos y cómputo con sentido | 5–7 | ¿Cómo manejan e interpretan la información los programas? |
+| [Bloque 3](block03/overview.md): Sistemas, API, IA y pensamiento en objetos | 8–12 | ¿Cómo interactúan los programas con otros sistemas? |
+| [Bloque 4](block04/overview.md): Python + robótica, proyecto final | 13–15 | ¿Cómo perciben, deciden y actúan los sistemas de software? |
 
-Inside each week you'll usually find:
+Dentro de cada semana normalmente encontrarás:
 
-- an **overview** — objectives, topics, readings, and a quick reference guide
-- one or more **lesson pages** — the concepts, explained with worked examples
-- a **walkthrough notebook** — one small program built step by step, which you
-  can run and modify
-- **exercises**, some of which grade themselves in the browser
+- una **descripción general**: objetivos, temas, lecturas y una guía de referencia rápida
+- una o más **páginas de lección**: los conceptos, explicados con ejemplos resueltos
+- un **cuaderno de recorrido guiado**: un programa pequeño construido paso a paso, que
+  puedes ejecutar y modificar
+- **ejercicios**, algunos de los cuales se califican solos en el navegador
 
-Read the overview first, then the lesson, then run the walkthrough. The
-walkthroughs are where the material stops being abstract.
+Lee primero la descripción general, luego la lección y después ejecuta el recorrido
+guiado. En los recorridos es donde el material deja de ser abstracto.
 
 ```{important}
-**Type the code. Don't copy and paste it, and don't paste it in from an AI.**
-The muscle memory of typing `for item in collection:` a hundred times is a real
-part of learning to program, and skipping it is the single most reliable way to
-reach Week 8 feeling lost.
+**Escribe el código. No lo copies y pegues, ni lo pegues desde una IA.**
+La memoria muscular de escribir `for item in collection:` cien veces es una parte
+real de aprender a programar, y saltártela es la forma más segura de llegar a la
+semana 8 sintiéndote perdido.
 ```
 
 ---
 
-## A Living Document
+## Un documento vivo
 
-I edit this book during the semester. If you find an error — a broken link, code
-that doesn't run, an explanation that doesn't land — tell me. That is genuinely
-useful, and fixing it helps everyone in the room after you.
+Edito este libro durante el semestre. Si encuentras un error (un enlace roto, código
+que no funciona, una explicación que no se entiende), dímelo. De verdad es útil, y
+corregirlo ayuda a todos los que vienen después de ti.
 
-Where this book and a primary source disagree, **the primary source wins**. The
-[official Python documentation](https://docs.python.org/3/) is the authority on
-what Python does; I am only the authority on what we're doing this semester.
-
----
-
-## Relationship to Canvas
-
-Three places, three jobs. Keeping them straight will save you a lot of confusion:
-
-- **This book** is the *content*. Lessons, examples, walkthroughs, reference
-  material. It has no due dates in it on purpose, so it doesn't go stale.
-- **Canvas** is the *authority on logistics*. Due dates, submissions, grades,
-  announcements, and the discussion board. If a date here ever disagrees with a
-  date in Canvas, **Canvas is correct**.
-- **Your own computer** is where the work actually happens. Notebooks you
-  downloaded, code you wrote, projects you built. Back it up — GitHub is right
-  there.
+Cuando este libro y una fuente primaria no coincidan, **gana la fuente primaria**. La
+[documentación oficial de Python](https://docs.python.org/3/) es la autoridad sobre
+lo que hace Python; yo solo soy la autoridad sobre lo que hacemos este semestre.
 
 ---
 
-## One Last Thing
+## Relación con Canvas
 
-You are going to spend a lot of this semester being stuck. That is not a sign
-that you're bad at this; it is what programming *is*. Professionals are stuck
-most of the day. The difference is that they've learned to read the error
-message, try something small, and ask for help early.
+Tres lugares, tres funciones. Tenerlos claros te ahorrará muchas confusiones:
 
-Office hours exist for exactly this. Use them in Week 3, not Week 13.
+- **Este libro** es el *contenido*: lecciones, ejemplos, recorridos guiados, material
+  de referencia. A propósito no tiene fechas de entrega, para que no se desactualice.
+- **Canvas** es la *autoridad en la logística*: fechas de entrega, entregas,
+  calificaciones, anuncios y el foro de discusión. Si una fecha de aquí no coincide
+  con una fecha de Canvas, **Canvas tiene la razón**.
+- **Tu propia computadora** es donde de verdad ocurre el trabajo: cuadernos que
+  descargaste, código que escribiste, proyectos que construiste. Haz copias de
+  seguridad; para eso está GitHub.
+
+---
+
+## Una última cosa
+
+Vas a pasar buena parte de este semestre atascado. Eso no significa que seas malo
+para esto; programar *es* eso. Los profesionales pasan atascados casi todo el día.
+La diferencia es que aprendieron a leer el mensaje de error, probar algo pequeño y
+pedir ayuda a tiempo.
+
+Las horas de consulta existen justo para esto. Úsalas en la semana 3, no en la semana 13.

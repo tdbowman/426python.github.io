@@ -1,87 +1,87 @@
-# Week 2: Syntax & Variables
+# Semana 2: Sintaxis y variables
 
 ## Descripción general
 
-Welcome to Week 2! This week builds on what you learned in Week 1 by diving deeper into Python syntax and exploring the different data types available in Python. You'll learn how Python interprets your code and how to work with numbers, text, and logical values.
+¡Te damos la bienvenida a la semana 2! Esta semana se apoya en lo que aprendiste en la semana 1: profundizamos en la sintaxis de Python y exploramos los distintos tipos de datos que ofrece. Aprenderás cómo interpreta Python tu código y cómo trabajar con números, texto y valores lógicos.
 
-## Watch: Variables & Data Types
+## Mira: variables y tipos de datos
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week02.html
 :width: 100%
 :label: week02-animation
 
-**Week 2 animation (1:14).** Names, values, and the kinds of data Python can store. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 2 (1:14).** Nombres, valores y los tipos de datos que Python puede guardar. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Write it**
+**Escríbelo**
 
-- Four facts about one book in our catalog, each stored in a variable. The name goes on the left, the value on the right.
+- Cuatro datos sobre un libro de nuestro catálogo, cada uno guardado en una variable. El nombre va a la izquierda y el valor a la derecha.
 
 **Ejecútalo**
 
-- Line 1 assigns "Dune" to title. Text in quotes is a string, type str.
-- A whole number with no decimal point is an int.
-- A number with a decimal point is a float.
-- True and False are booleans, type bool. They must be capitalized.
+- La línea 1 asigna "Dune" a title. El texto entre comillas es una cadena, de tipo str.
+- Un número entero, sin punto decimal, es un int.
+- Un número con punto decimal es un float.
+- True y False son booleanos, de tipo bool. Deben ir con mayúscula inicial.
 
-**Is assigned**
+**Se asigna**
 
-- Someone checks out our only copy. As math, copies = copies - 1 is impossible. In Python, = means “is assigned.”
-- Python works out the right side first: copies - 1 is 1 - 1, which is 0. Then it stores 0 in copies, replacing the old value.
-- A comparison like copies > 0 produces a bool. We use it to update on_shelf.
-- 0 > 0 is False, so on_shelf now holds False.
-- `print()` looks up each name and shows its current value.
+- Alguien se lleva nuestro único ejemplar. En matemáticas, copies = copies - 1 es imposible. En Python, = significa "se asigna".
+- Python calcula primero el lado derecho: copies - 1 es 1 - 1, que da 0. Luego guarda 0 en copies y reemplaza el valor anterior.
+- Una comparación como copies > 0 produce un bool. La usamos para actualizar on_shelf.
+- 0 > 0 es False, así que ahora on_shelf vale False.
+- `print()` busca cada nombre y muestra su valor actual.
 
-**Case matters**
+**Las mayúsculas importan**
 
-- Now one small change: a capital T in Title.
-- Python is case-sensitive. Title and title are different names, and only title exists in memory.
+- Ahora un cambio pequeño: una T mayúscula en Title.
+- Python distingue mayúsculas de minúsculas. Title y title son nombres distintos, y en la memoria solo existe title.
 
-**Key idea:** A variable is a name for a value. Read = as “is assigned.” Every value has a type (str, int, float, bool). Python works out the right side first, then stores the result under the name on the left.
+**Idea clave:** una variable es un nombre para un valor. Lee = como "se asigna". Todo valor tiene un tipo (str, int, float, bool). Python calcula primero el lado derecho y luego guarda el resultado con el nombre de la izquierda.
 :::
 
 ## Objetivos de aprendizaje
 
 Al terminar esta semana, podrás:
 
-- Understand Python's indentation rules and why they matter
-- Identify and use the four basic data types: integers, floats, strings, and booleans
-- Check the type of any variable using the `type()` function
-- Perform mathematical operations with proper order of operations
-- Use comparison operators to make decisions
-- Concatenate strings and convert between data types
-- Write conditional statements using if/elif/else
-- Debug common syntax and type errors
+- Comprender las reglas de indentación de Python y por qué importan
+- Identificar y usar los cuatro tipos de datos básicos: enteros, números de punto flotante, cadenas y booleanos
+- Consultar el tipo de cualquier variable con la función `type()`
+- Hacer operaciones matemáticas respetando el orden de las operaciones
+- Usar operadores de comparación para tomar decisiones
+- Concatenar cadenas y convertir entre tipos de datos
+- Escribir sentencias condicionales con if/elif/else
+- Depurar errores comunes de sintaxis y de tipos
 
 ## Temas
 
-1. **Python Syntax Fundamentals**
-   - Indentation rules
-   - Code blocks
-   - Common syntax errors and how to fix them
+1. **Fundamentos de la sintaxis de Python**
+   - Reglas de indentación
+   - Bloques de código
+   - Errores de sintaxis comunes y cómo corregirlos
 
-2. **Data Types**
-   - Integers (int)
-   - Floating-point numbers (float)
-   - Strings (str)
-   - Booleans (bool)
-   - Type checking and conversion
+2. **Tipos de datos**
+   - Enteros (int)
+   - Números de punto flotante (float)
+   - Cadenas (str)
+   - Booleanos (bool)
+   - Consulta y conversión de tipos
 
-3. **Mathematical Operations**
-   - Basic arithmetic operators (+, -, *, /)
-   - Order of operations (PEMDAS)
-   - Working with mixed data types
+3. **Operaciones matemáticas**
+   - Operadores aritméticos básicos (+, -, *, /)
+   - Orden de las operaciones (jerarquía de operaciones)
+   - Trabajar con tipos de datos mezclados
 
-4. **String Manipulation**
-   - String concatenation
-   - Combining strings with other types
-   - Common string errors
+4. **Manipulación de cadenas**
+   - Concatenación de cadenas
+   - Combinar cadenas con otros tipos
+   - Errores comunes con cadenas
 
-5. **Conditional Logic**
-   - if/elif/else statements
-   - Comparison operators (==, !=, >, <, >=, <=)
-   - Logical flow control
+5. **Lógica condicional**
+   - Sentencias if/elif/else
+   - Operadores de comparación (==, !=, >, <, >=, <=)
+   - Control del flujo lógico
 
 ## Tareas de esta semana
 
@@ -89,18 +89,18 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Exercise 2** - Variable data types and operations (assigned this week)
-- **Intro Video** - Due this week (from Week 1)
-- **Exercise 1** - Due this week (from Week 1)
-- **Weekly Discussion** - Participate in the discussion forum
+- **Ejercicio 2**: tipos de datos y operaciones con variables (se asigna esta semana)
+- **Video de presentación**: se entrega esta semana (de la semana 1)
+- **Ejercicio 1**: se entrega esta semana (de la semana 1)
+- **Discusión semanal**: participa en el foro de discusión
 
 ## Lecturas
 
-**Required:**
-- Speight, A. (2020) - Chapters 5-7
-   - Parker, J. R. (2021) - Chapter 1
+**Obligatorias:**
+- Speight, A. (2020): capítulos 5-7
+   - Parker, J. R. (2021): capítulo 1
   
-**Supplemental:**
+**Complementarias (en inglés):**
 - [Python Data Types - W3Schools](https://www.w3schools.com/python/python_datatypes.asp)
 - [Python Operators - Real Python](https://realpython.com/python-operators-expressions/)
 - [A Quick Tour of Python Language Syntax](https://jakevdp.github.io/WhirlwindTourOfPython/02-basic-python-syntax.html)
@@ -108,57 +108,57 @@ Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indi
 ## Conceptos clave
 
 ```{important}
-**Python is a dynamically-typed language** - This means you don't have to declare what type of data a variable holds. Python figures it out automatically! This is different from languages like Java or C++.
+**Python es un lenguaje de tipado dinámico**: no tienes que declarar qué tipo de dato guarda una variable. ¡Python lo deduce solo! En esto es distinto de lenguajes como Java o C++.
 ```
 
-### Why Data Types Matter
+### Por qué importan los tipos de datos
 
-When you design applications, you often expect certain types of data from users or other sources (databases, files, etc.). Understanding data types helps you:
+Cuando diseñas aplicaciones, a menudo esperas ciertos tipos de datos de los usuarios o de otras fuentes (bases de datos, archivos, etc.). Comprender los tipos de datos te ayuda a:
 
-- Prevent errors in your programs
-- Perform the right operations on your data
-- Convert data between formats when needed
-- Debug issues more effectively
+- Evitar errores en tus programas
+- Hacer las operaciones correctas con tus datos
+- Convertir datos de un formato a otro cuando haga falta
+- Depurar problemas con más eficacia
 
 ## ¿Qué cambia esta semana?
 
-Week 1 introduced you to variables and basic naming. This week you'll learn:
+La semana 1 te presentó las variables y los nombres básicos. Esta semana aprenderás:
 
-- **HOW** Python interprets your code (syntax rules)
-- **WHAT** kinds of data you can store (data types)
-- **WHY** mixing data types can cause errors
-- **WHEN** to convert between types
+- **CÓMO** interpreta Python tu código (reglas de sintaxis)
+- **QUÉ** tipos de datos puedes guardar (tipos de datos)
+- **POR QUÉ** mezclar tipos de datos puede causar errores
+- **CUÁNDO** convertir de un tipo a otro
 
 ## Consejos para tener éxito
 
-1. **Practice with the interactive notebooks** - Run every code example yourself
-2. **Experiment with errors** - Try breaking the code to understand error messages
-3. **Use type()** frequently - Check what type your variables are
-4. **Comment your code** - Explain what each section does
-5. **Ask questions** - If you're confused, post in the discussion forum!
+1. **Practica con los cuadernos interactivos**: ejecuta tú mismo cada ejemplo de código
+2. **Experimenta con los errores**: intenta romper el código para entender los mensajes de error
+3. **Usa type()** a menudo: comprueba de qué tipo son tus variables
+4. **Comenta tu código**: explica qué hace cada sección
+5. **Haz preguntas**: si algo te confunde, ¡publícalo en el foro de discusión!
 
 ## Errores comunes que debes evitar
 
 ```{warning}
-**Watch out for these common errors:**
-- Forgetting to indent code blocks
-- Mixing up `=` (assignment) with `==` (comparison)
-- Trying to concatenate strings with numbers directly
-- Case sensitivity: `myVar` ≠ `myvar` ≠ `MyVar`
+**Cuidado con estos errores comunes:**
+- Olvidar indentar los bloques de código
+- Confundir `=` (asignación) con `==` (comparación)
+- Intentar concatenar cadenas con números directamente
+- Las mayúsculas importan: `myVar` ≠ `myvar` ≠ `MyVar`
 ```
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI rarely makes syntax errors, but it makes logic errors. Reading error messages and understanding types and operators is how you catch them. This week's chapters end with an **AI check**.
+La IA casi nunca comete errores de sintaxis, pero sí errores de lógica. Leer los mensajes de error y comprender los tipos y los operadores es la forma de detectarlos. Los capítulos de esta semana terminan con una **comprobación de IA**.
 
 ## ¿Qué sigue?
 
-After completing Week 2, you'll be ready for Week 3 where we'll explore:
-- More advanced variable operations
-- User input and output
-- String methods and formatting
-- Working with multiple variables
+Después de la semana 2 estarás listo para la semana 3, donde exploraremos:
+- Operaciones más avanzadas con variables
+- Entrada y salida del usuario
+- Métodos y formato de cadenas
+- Trabajar con varias variables
 
 ---
 
-Let's get started with [Python Syntax](syntax.md)!
+¡Empecemos con la [Sintaxis de Python](syntax.md)!

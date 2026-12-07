@@ -1,460 +1,460 @@
-# Week 14: Robotics Capstone Project
+# Semana 14: Proyecto final de robótica
 
 ## Descripción general
 
-Welcome to Week 14 - the culmination of your Python journey! This week you'll complete and present your virtual robot capstone project that demonstrates everything you've learned.
+¡Te damos la bienvenida a la semana 14, la culminación de tu recorrido con Python! Esta semana terminarás y presentarás el proyecto final del robot virtual, que demuestra todo lo que has aprendido.
 
-## Watch: Capstone: Putting It Together
+## Mira: el proyecto final, juntarlo todo
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week14.html
 :width: 100%
 :label: week14-animation
 
-**Week 14 animation (0:55).** One small robot program that uses every block of the course. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 14 (0:55).** Un pequeño programa de robot que usa cada bloque del curso. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Block 3: objects**
+**Bloque 3: objetos**
 
-- Line 1: a Robot object (Week 12) in the Week 13 grid world, with its own row, col, and heading.
+- Línea 1: un objeto Robot (semana 12) en el mundo de cuadrícula de la semana 13, con su propia fila, columna y orientación.
 
-**Block 2: data**
+**Bloque 2: datos**
 
-- A list (Week 6) records why the robot did each thing. Each entry is an f-string (Week 3) with the tick number.
+- Una lista (semana 6) registra por qué el robot hizo cada cosa. Cada entrada es una f-string (semana 3) con el número de paso.
 
-**Block 1–2: logic**
+**Bloques 1–2: lógica**
 
-- A for loop (Week 5) with if/else decisions (Week 2): the sense-decide-act cycle from Week 13.
+- Un bucle for (semana 5) con decisiones if/else (semana 2): el ciclo de percibir, decidir y actuar de la semana 13.
 
 **Ejecútalo**
 
-- Tick 0: clear, so move, and log the reason.
-- Tick 1: clear again.
-- Tick 2: a shelf ahead. Turn right, and record that it was blocked.
-- Tick 3: move.
-- Tick 4: move onto the goal. On tick 5, `at_goal()` is True and the loop breaks.
+- Paso 0: despejado, así que avanza y anota el motivo.
+- Paso 1: despejado otra vez.
+- Paso 2: hay una estantería delante. Gira a la derecha y anota que estaba bloqueado.
+- Paso 3: avanza.
+- Paso 4: avanza hasta la meta. En el paso 5, `at_goal()` es True y el bucle se interrumpe.
 
-**Block 3: files**
+**Bloque 3: archivos**
 
-- Finally, save the log to a file (Week 9). `"\n".join()` puts each reason on its own line. Now anyone can see what the robot did, and why.
+- Por último, guarda el registro en un archivo (semana 9). `"\n".join()` pone cada motivo en su propia línea. Ahora cualquiera puede ver qué hizo el robot, y por qué.
 
-**Key idea:** Your capstone is every week, working together. Objects hold the robot's state, loops and if/else make its decisions, lists remember why, and files keep a record you can read later. A robot that explains itself is easier to debug and to trust.
+**Idea clave:** tu proyecto final es todas las semanas trabajando juntas. Los objetos guardan el estado del robot, los bucles y los if/else toman sus decisiones, las listas recuerdan el porqué y los archivos guardan un registro que puedes leer después. Un robot que se explica a sí mismo es más fácil de depurar y de confiar.
 :::
 
 ## Objetivos de aprendizaje
 
-- Complete a comprehensive robotics simulation project
-- Demonstrate mastery of course concepts
-- Present your work professionally
-- Reflect on your learning journey
-- Plan next steps in programming
+- Completar un proyecto integral de simulación robótica
+- Demostrar dominio de los conceptos del curso
+- Presentar tu trabajo de forma profesional
+- Reflexionar sobre tu recorrido de aprendizaje
+- Planificar tus próximos pasos en la programación
 
-## Reading: Who Does Your Code Serve?
+## Lectura: ¿a quién sirve tu código?
 
-Before you finish your capstone, read [Who Does Your Code Serve? Python, Equity, and Justice](code-and-society.md). It uses the Python you already know (strings, lists, dictionaries, `if` statements, and files) to show how programs decide who fits, hide gaps behind averages, and remember more about people than they need to. Then apply its checklist to your own robot.
+Antes de terminar tu proyecto final, lee [¿A quién sirve tu código? Python, equidad y justicia](code-and-society.md). Usa el Python que ya conoces (cadenas, listas, diccionarios, sentencias `if` y archivos) para mostrar cómo los programas deciden quién encaja, esconden brechas detrás de los promedios y recuerdan más de lo que necesitan sobre las personas. Luego aplica su lista de comprobación a tu propio robot.
 
-## Capstone Project: Virtual Robot Challenge
+## Proyecto final: el reto del robot virtual
 
-### Project Prompt
+### Consigna del proyecto
 
-> **Design and implement a Python-controlled virtual robot that operates in a simulated environment and performs a meaningful task using principles from programming, data structures, systems integration, and autonomous behavior.**
-
----
-
-## 🤖 Project Options
-
-Choose ONE of the following project types:
-
-### Option 1: Autonomous Library Robot 📚 (Perfect for LIS students!)
-**Task:** Navigate a library, locate books, avoid obstacles
-
-**Features:**
-- Navigate library floor grid
-- Find books on virtual shelves
-- Avoid obstacles (tables, patrons, walls)
-- Respond to "search queries"
-- Log all actions to file
-- Return to home base
-
-**Technical Requirements:**
-- Grid-based navigation
-- Path planning algorithm
-- Collision detection
-- File I/O for logging
-- Search functionality
+> **Diseña e implementa un robot virtual controlado con Python que funcione en un entorno simulado y realice una tarea significativa usando principios de la programación, las estructuras de datos, la integración de sistemas y el comportamiento autónomo.**
 
 ---
 
-### Option 2: Emergency Response Navigator 🚑
-**Task:** Find exits in emergency situations
+## 🤖 Opciones de proyecto
 
-**Features:**
-- Navigate building layout
-- Find shortest path to exits
-- Prioritize escape routes
-- Handle blocked paths
-- Make decisions under constraints
-- Report status continuously
+Elige UNO de los siguientes tipos de proyecto:
 
-**Technical Requirements:**
-- Pathfinding algorithm
-- Priority system
-- Dynamic replanning
-- Status reporting
+### Opción 1: robot autónomo de biblioteca 📚 (¡ideal para estudiantes de LIS!)
+**Tarea:** recorrer una biblioteca, localizar libros y esquivar obstáculos
 
----
+**Funciones:**
+- Recorrer la cuadrícula del piso de la biblioteca
+- Encontrar libros en estanterías virtuales
+- Esquivar obstáculos (mesas, usuarios, paredes)
+- Responder a "consultas de búsqueda"
+- Registrar todas las acciones en un archivo
+- Volver a la base
 
-### Option 3: AI-Guided Exploration Robot 🧭
-**Task:** Explore unknown territory and map it
-
-**Features:**
-- Autonomous exploration
-- Map unknown environment
-- Use decision algorithm to choose paths
-- Adapt behavior based on findings
-- Learn from experience
-- Generate map visualization
-
-**Technical Requirements:**
-- Exploration strategy
-- Mapping data structure
-- Decision-making logic
-- Data visualization
+**Requisitos técnicos:**
+- Navegación en una cuadrícula
+- Un algoritmo de planificación de rutas
+- Detección de colisiones
+- Lectura y escritura de archivos para el registro
+- Función de búsqueda
 
 ---
 
-### Option 4: Ethics-Aware Robot 🧠
-**Task:** Make decisions with ethical considerations
+### Opción 2: navegador de respuesta a emergencias 🚑
+**Tarea:** encontrar las salidas en situaciones de emergencia
 
-**Features:**
-- Encounter ethical dilemmas
-- Explain decision reasoning
-- Demonstrate fairness considerations
-- Log all decisions and reasons
-- Handle conflicting priorities
-- Report on ethical trade-offs
+**Funciones:**
+- Recorrer el plano de un edificio
+- Encontrar el camino más corto a las salidas
+- Dar prioridad a las rutas de evacuación
+- Manejar caminos bloqueados
+- Tomar decisiones con restricciones
+- Informar continuamente de su estado
 
-**Technical Requirements:**
-- Decision framework
-- Logging with reasoning
-- Priority system
-- Explanation generation
-
----
-
-## 📋 Technical Requirements
-
-### Undergraduate (INF 426)
-
-**Required:**
-- ✅ Working robot navigation (move, turn, sense)
-- ✅ OOP design (Robot class and methods)
-- ✅ Grid-based environment
-- ✅ Obstacle detection and avoidance
-- ✅ Goal-seeking behavior
-- ✅ Code documentation (comments, docstrings)
-
-**Optional (for extra credit):**
-- File I/O for logging
-- Data visualization
-- AI/ML component
-- Advanced pathfinding
-
-### Graduate (LIS 826)
-
-**Required (all UG requirements plus):**
-- ✅ Advanced algorithms (A*, Dijkstra, or similar)
-- ✅ Data persistence (save/load robot state)
-- ✅ Comprehensive error handling
-- ✅ Professional documentation
-- ✅ Theoretical analysis in reflection
-
-**Optional (for exceptional work):**
-- Machine learning integration
-- Multi-robot coordination
-- Real-time visualization
-- Web interface
+**Requisitos técnicos:**
+- Un algoritmo de búsqueda de rutas
+- Un sistema de prioridades
+- Volver a planificar sobre la marcha
+- Informes de estado
 
 ---
 
-## 📦 Deliverables
+### Opción 3: robot de exploración guiado por IA 🧭
+**Tarea:** explorar un territorio desconocido y hacer su mapa
 
-### 1. Python Code
-**File:** `robot_capstone.py` (or organized as package)
+**Funciones:**
+- Exploración autónoma
+- Hacer el mapa de un entorno desconocido
+- Usar un algoritmo de decisión para elegir caminos
+- Adaptar su comportamiento según lo que encuentra
+- Aprender de la experiencia
+- Generar una visualización del mapa
 
-**Must include:**
-- Well-organized, readable code
-- OOP design (classes and methods)
-- Comprehensive docstrings
-- Inline comments for complex logic
-- Test/demo function
-- Usage instructions in header
-
-**Code Quality Checklist:**
-- [ ] Follows PEP 8 style guidelines
-- [ ] All functions have docstrings
-- [ ] Variables have descriptive names
-- [ ] No hardcoded magic numbers
-- [ ] Error handling included
-- [ ] Code runs without errors
+**Requisitos técnicos:**
+- Una estrategia de exploración
+- Una estructura de datos para el mapa
+- Lógica de toma de decisiones
+- Visualización de datos
 
 ---
 
-### 2. Demo Video (2-3 minutes)
-**File:** `demo_video.mp4` (or link to YouTube/Vimeo)
+### Opción 4: robot consciente de la ética 🧠
+**Tarea:** tomar decisiones teniendo en cuenta la ética
 
-**Must show:**
-- Robot in action
-- Key features demonstrated
-- Problem-solving in action
-- Decision-making process
-- Brief code walkthrough
+**Funciones:**
+- Enfrentarse a dilemas éticos
+- Explicar el razonamiento de sus decisiones
+- Mostrar consideraciones de equidad
+- Registrar todas las decisiones y sus motivos
+- Manejar prioridades en conflicto
+- Informar sobre las compensaciones éticas
 
-**Tips:**
-- Screen record your code running
-- Add voice narration explaining what's happening
-- Show 2-3 different scenarios
-- Keep it concise and focused
-
----
-
-### 3. README Documentation
-**File:** `README.md`
-
-**Must include:**
-- Project title and description
-- What problem does the robot solve?
-- How to run the program
-- Required dependencies
-- Example usage
-- Features implemented
-- Known limitations
-- Your name and date
-
-**Template provided in textbook**
+**Requisitos técnicos:**
+- Un marco de decisión
+- Registro con el razonamiento
+- Un sistema de prioridades
+- Generación de explicaciones
 
 ---
 
-### 4. Reflection Paper (2-3 pages)
-**File:** `reflection.pdf` or `.docx`
+## 📋 Requisitos técnicos
 
-**Must address:**
+### Pregrado (INF 426)
 
-**For Undergraduates:**
-- What did you learn through this project?
-- What was most challenging?
-- How did you solve problems?
-- How does this connect to concepts from the course?
-- What would you improve with more time?
+**Obligatorio:**
+- ✅ Navegación del robot que funcione (avanzar, girar, percibir)
+- ✅ Diseño con POO (la clase Robot y sus métodos)
+- ✅ Un entorno de cuadrícula
+- ✅ Detección y evasión de obstáculos
+- ✅ Comportamiento de búsqueda de la meta
+- ✅ Documentación del código (comentarios, docstrings)
 
-**For Graduates (add):**
-- How does this relate to information science?
-- What are the ethical implications?
-- How could this be applied in libraries/information settings?
-- What theoretical frameworks connect?
+**Opcional (para puntos extra):**
+- Lectura y escritura de archivos para el registro
+- Visualización de datos
+- Un componente de IA o aprendizaje automático
+- Búsqueda de rutas avanzada
+
+### Posgrado (LIS 826)
+
+**Obligatorio (todos los requisitos de pregrado, más):**
+- ✅ Algoritmos avanzados (A*, Dijkstra o similares)
+- ✅ Persistencia de datos (guardar y cargar el estado del robot)
+- ✅ Manejo de errores completo
+- ✅ Documentación profesional
+- ✅ Análisis teórico en la reflexión
+
+**Opcional (para un trabajo excepcional):**
+- Integración de aprendizaje automático
+- Coordinación de varios robots
+- Visualización en tiempo real
+- Interfaz web
 
 ---
 
-## 🎯 Grading Rubric
+## 📦 Entregables
 
-| Category | UG Points | Grad Points | Criteria |
+### 1. Código en Python
+**Archivo:** `robot_capstone.py` (u organizado como paquete)
+
+**Debe incluir:**
+- Código bien organizado y legible
+- Diseño con POO (clases y métodos)
+- Docstrings completos
+- Comentarios en línea para la lógica compleja
+- Una función de prueba o demostración
+- Instrucciones de uso en el encabezado
+
+**Lista de comprobación de la calidad del código:**
+- [ ] Sigue la guía de estilo PEP 8
+- [ ] Todas las funciones tienen docstrings
+- [ ] Las variables tienen nombres descriptivos
+- [ ] No hay números mágicos escritos a mano
+- [ ] Incluye manejo de errores
+- [ ] El código se ejecuta sin errores
+
+---
+
+### 2. Video de demostración (2-3 minutos)
+**Archivo:** `demo_video.mp4` (o un enlace a YouTube/Vimeo)
+
+**Debe mostrar:**
+- El robot en acción
+- Sus funciones principales
+- La resolución de problemas en acción
+- El proceso de toma de decisiones
+- Un breve recorrido por el código
+
+**Consejos:**
+- Graba la pantalla mientras se ejecuta tu código
+- Agrega una narración que explique lo que pasa
+- Muestra 2-3 escenarios distintos
+- Que sea conciso y centrado
+
+---
+
+### 3. Documentación en un README
+**Archivo:** `README.md`
+
+**Debe incluir:**
+- El título y la descripción del proyecto
+- ¿Qué problema resuelve el robot?
+- Cómo ejecutar el programa
+- Las dependencias necesarias
+- Un ejemplo de uso
+- Las funciones implementadas
+- Las limitaciones conocidas
+- Tu nombre y la fecha
+
+**Hay una plantilla en el libro**
+
+---
+
+### 4. Ensayo de reflexión (2-3 páginas)
+**Archivo:** `reflection.pdf` o `.docx`
+
+**Debe tratar:**
+
+**Para estudiantes de pregrado:**
+- ¿Qué aprendiste con este proyecto?
+- ¿Qué fue lo más difícil?
+- ¿Cómo resolviste los problemas?
+- ¿Cómo se relaciona con los conceptos del curso?
+- ¿Qué mejorarías con más tiempo?
+
+**Para estudiantes de posgrado (agrega):**
+- ¿Cómo se relaciona esto con las ciencias de la información?
+- ¿Cuáles son las implicaciones éticas?
+- ¿Cómo se podría aplicar en bibliotecas u otros entornos de información?
+- ¿Qué marcos teóricos se relacionan?
+
+---
+
+## 🎯 Rúbrica de calificación
+
+| Categoría | Puntos pregrado | Puntos posgrado | Criterios |
 |----------|-----------|-------------|----------|
-| **Functionality** | 30 | 25 | Robot works as intended |
-| **OOP Design** | 20 | 20 | Proper use of classes/methods |
-| **Robotics Concepts** | 20 | 15 | Demonstrates sense-think-act |
-| **Code Quality** | 10 | 15 | Clean, documented code |
-| **Documentation** | 10 | 10 | README and comments |
-| **Presentation** | 10 | 10 | Demo video quality |
-| **Reflection** | - | 5 | Theoretical depth (grad only) |
+| **Funcionalidad** | 30 | 25 | El robot funciona como se pretende |
+| **Diseño con POO** | 20 | 20 | Uso adecuado de clases y métodos |
+| **Conceptos de robótica** | 20 | 15 | Demuestra el ciclo de percibir, pensar y actuar |
+| **Calidad del código** | 10 | 15 | Código limpio y documentado |
+| **Documentación** | 10 | 10 | README y comentarios |
+| **Presentación** | 10 | 10 | Calidad del video de demostración |
+| **Reflexión** | - | 5 | Profundidad teórica (solo posgrado) |
 | **Total** | **100** | **100** | |
 
-**Bonus Points (+10 max):**
-- Exceptional features
-- Creative approach
-- Advanced algorithms
-- Outstanding presentation
-- Publication-worthy work
+**Puntos extra (+10 como máximo):**
+- Funciones excepcionales
+- Un enfoque creativo
+- Algoritmos avanzados
+- Una presentación sobresaliente
+- Un trabajo digno de publicarse
 
 ---
 
-## 📅 Timeline
+## 📅 Calendario
 
-### This Week's Tasks:
+### Las tareas de esta semana:
 
-**Monday-Tuesday:**
-- Finalize robot design
-- Complete core functionality
-- Test thoroughly
+**Lunes y martes:**
+- Termina el diseño del robot
+- Completa la funcionalidad central
+- Haz pruebas a fondo
 
-**Wednesday-Thursday:**
-- Add polish and features
-- Create documentation
-- Record demo video
+**Miércoles y jueves:**
+- Pule y agrega funciones
+- Crea la documentación
+- Graba el video de demostración
 
-**Friday:**
-- Final testing
-- Complete reflection
-- Submit all files
+**Viernes:**
+- Pruebas finales
+- Termina la reflexión
+- Entrega todos los archivos
 
-**Presentation Day:**
-- 5-minute live demo
-- Q&A with class
-- Celebrate! 🎉
+**Día de las presentaciones:**
+- Demostración en vivo de 5 minutos
+- Preguntas y respuestas con la clase
+- ¡A celebrar! 🎉
 
 ---
 
 ## 💡 Consejos para tener éxito
 
-### Development Strategy
-1. **Start with basics** - Get a simple robot moving first
-2. **Test incrementally** - Don't write everything at once
-3. **Commit often** - Use Git to save versions
-4. **Document as you go** - Don't leave it to the end
-5. **Ask for help** - Use office hours and forums
+### Estrategia de desarrollo
+1. **Empieza por lo básico**: primero haz que un robot sencillo se mueva
+2. **Prueba poco a poco**: no lo escribas todo de una vez
+3. **Haz commits a menudo**: usa Git para guardar versiones
+4. **Documenta sobre la marcha**: no lo dejes para el final
+5. **Pide ayuda**: usa las horas de consulta y los foros
 
-### Common Pitfalls to Avoid
-❌ Trying to implement everything at once  
-❌ Not testing edge cases  
-❌ Waiting until the last day  
-❌ Forgetting to document  
-❌ Not handling errors  
-❌ Making code too complex  
+### Errores frecuentes que debes evitar
+❌ Intentar implementarlo todo de una vez  
+❌ No probar los casos límite  
+❌ Esperar hasta el último día  
+❌ Olvidar la documentación  
+❌ No manejar los errores  
+❌ Hacer el código demasiado complejo  
 
-### Success Patterns
-✅ Break project into small tasks  
-✅ Test each component separately  
-✅ Start simple, add features gradually  
-✅ Get feedback early  
-✅ Use print statements to debug  
-✅ Keep code organized and clean  
-
----
-
-## 🚀 Submission
-
-### Where to Submit
-- Upload all files to Canvas
-- Due: SEE CANVAS**
-
-### File Checklist
-- [ ] `robot_capstone.py` (your code)
-- [ ] `demo_video.mp4` (or link)
-- [ ] `README.md` (documentation)
-- [ ] `reflection.pdf` (or .docx)
-- [ ] Any additional files (world maps, data, etc.)
-
-### Naming Convention
-`LastName_FirstName_RobotCapstone.zip`
+### Patrones que funcionan
+✅ Divide el proyecto en tareas pequeñas  
+✅ Prueba cada componente por separado  
+✅ Empieza sencillo y agrega funciones poco a poco  
+✅ Pide comentarios pronto  
+✅ Usa print para depurar  
+✅ Mantén el código organizado y limpio  
 
 ---
 
-## 🎓 Graduate Students Only
+## 🚀 Entrega
 
-### Additional Deliverable: Theoretical Analysis
+### Dónde entregar
+- Sube todos los archivos a Canvas
+- Fecha de entrega: CONSULTA CANVAS**
 
-**1-page supplement addressing:**
-- Connection to information science theory
-- Relevant literature (3+ citations)
-- Ethical considerations specific to LIS context
-- Potential real-world applications in libraries
+### Lista de archivos
+- [ ] `robot_capstone.py` (tu código)
+- [ ] `demo_video.mp4` (o un enlace)
+- [ ] `README.md` (documentación)
+- [ ] `reflection.pdf` (o .docx)
+- [ ] Cualquier archivo adicional (mapas del mundo, datos, etc.)
 
----
-
-## 🌟 Example Projects (For Inspiration)
-
-### Simple but Complete
-- Library robot that navigates aisles
-- Uses basic right-hand rule
-- Logs all movements
-- Finds books by coordinates
-
-### Medium Complexity
-- Emergency navigator with pathfinding
-- Handles dynamic obstacles
-- Visualizes paths
-- Saves routes to file
-
-### Advanced
-- AI robot that learns optimal paths
-- Multi-robot coordination
-- Real-time web visualization
-- Database integration
+### Cómo nombrar el archivo
+`Apellido_Nombre_RobotCapstone.zip`
 
 ---
 
-## 📚 Resources
+## 🎓 Solo para estudiantes de posgrado
 
-### From the Course
-- Week 12: OOP concepts
-- Week 13: Robotics simulation basics
-- All previous weeks' concepts
+### Entregable adicional: análisis teórico
 
-### External Resources
-- Python documentation
+**Un complemento de 1 página que trate:**
+- La relación con la teoría de las ciencias de la información
+- Bibliografía pertinente (3 citas o más)
+- Consideraciones éticas propias del contexto de LIS
+- Posibles aplicaciones reales en bibliotecas
+
+---
+
+## 🌟 Proyectos de ejemplo (para inspirarte)
+
+### Sencillo pero completo
+- Un robot de biblioteca que recorre los pasillos
+- Usa la regla básica de la mano derecha
+- Registra todos sus movimientos
+- Encuentra libros por coordenadas
+
+### Complejidad media
+- Un navegador de emergencias con búsqueda de rutas
+- Maneja obstáculos que cambian
+- Visualiza las rutas
+- Guarda las rutas en un archivo
+
+### Avanzado
+- Un robot con IA que aprende las rutas óptimas
+- Coordinación de varios robots
+- Visualización web en tiempo real
+- Integración con una base de datos
+
+---
+
+## 📚 Recursos
+
+### Del curso
+- Semana 12: conceptos de POO
+- Semana 13: fundamentos de la simulación robótica
+- Los conceptos de todas las semanas anteriores
+
+### Recursos externos
+- La documentación de Python
 - Stack Overflow
-- Office hours (Tuesday 2:30-3:30pm)
-- Discussion forums
+- Horas de consulta (martes de 2:30 a 3:30 p. m.)
+- Foros de discusión
 
 ---
 
-## 🎉 After This Course
+## 🎉 Después de este curso
 
-### You Can Now:
-✅ Write complete Python programs from scratch  
-✅ Use all major data structures  
-✅ Connect to databases and APIs  
-✅ Apply OOP principles  
-✅ Build autonomous systems  
-✅ Debug complex code  
-✅ Think computationally  
+### Ahora puedes:
+✅ Escribir programas completos en Python desde cero  
+✅ Usar todas las estructuras de datos principales  
+✅ Conectarte a bases de datos y API  
+✅ Aplicar los principios de la POO  
+✅ Construir sistemas autónomos  
+✅ Depurar código complejo  
+✅ Pensar de forma computacional  
 
-### Next Steps:
-- **Advanced Python** - Decorators, generators, async
-- **Data Science** - Pandas, NumPy, scikit-learn
-- **Web Development** - Flask, Django
-- **AI/ML** - TensorFlow, PyTorch
-- **Contribute to open source**
+### Próximos pasos:
+- **Python avanzado**: decoradores, generadores, async
+- **Ciencia de datos**: Pandas, NumPy, scikit-learn
+- **Desarrollo web**: Flask, Django
+- **IA y aprendizaje automático**: TensorFlow, PyTorch
+- **Contribuye al código abierto**
 
-### Career Paths:
-- Data Analyst
-- Software Developer
-- Information Systems Designer
-- Digital Librarian
-- Automation Specialist
-- Research Programmer
-
----
-
-## 🙏 Thank You!
-
-Thank you for your hard work and dedication this semester. Programming is a journey, not a destination. Keep coding, keep learning, and keep building!
-
-**You're now a Python programmer who can build robots!** 🤖
+### Trayectorias profesionales:
+- Analista de datos
+- Desarrollador de software
+- Diseñador de sistemas de información
+- Bibliotecario digital
+- Especialista en automatización
+- Programador de investigación
 
 ---
 
-**Ready to build?** Review [Week 13: Robotics Basics](../week13/overview.md) for help!
+## 🙏 ¡Gracias!
 
-**Questions?** Attend office hours or post in the discussion forum!
+Gracias por tu esfuerzo y tu dedicación este semestre. Programar es un camino, no un destino. ¡Sigue programando, sigue aprendiendo y sigue construyendo!
 
-**Good luck!** 🚀
+**¡Ahora eres un programador de Python que puede construir robots!** 🤖
+
+---
+
+**¿Listo para construir?** ¡Repasa la [Semana 13: Fundamentos de la robótica](../week13/overview.md) si necesitas ayuda!
+
+**¿Preguntas?** ¡Ven a las horas de consulta o escribe en el foro de discusión!
+
+**¡Mucha suerte!** 🚀
 
 ---
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-By now you can read, test, and question code, whoever wrote it. That is the skill that makes AI coding tools useful instead of risky.
+A estas alturas puedes leer, probar y cuestionar el código, lo haya escrito quien lo haya escrito. Esa es la habilidad que hace que las herramientas de IA para programar sean útiles en lugar de riesgosas.
 
-## Final Submission Checklist
+## Lista de comprobación de la entrega final
 
-Before submitting, verify:
-- [ ] Code runs without errors
-- [ ] All features work as described
-- [ ] Documentation is complete
-- [ ] Demo video is clear and concise
-- [ ] Reflection addresses all prompts
-- [ ] Files are properly named
-- [ ] Everything is in ONE zip file
-- [ ] Submitted to Canvas before deadline
+Antes de entregar, comprueba que:
+- [ ] El código se ejecuta sin errores
+- [ ] Todas las funciones trabajan como se describe
+- [ ] La documentación está completa
+- [ ] El video de demostración es claro y conciso
+- [ ] La reflexión responde a todas las preguntas
+- [ ] Los archivos tienen el nombre correcto
+- [ ] Todo está en UN solo archivo zip
+- [ ] Lo entregaste en Canvas antes de la fecha límite
 
-**Now go build an amazing robot!** 🎉
+**¡Ahora ve a construir un robot increíble!** 🎉

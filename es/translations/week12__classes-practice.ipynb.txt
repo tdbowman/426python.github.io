@@ -1,0 +1,113 @@
+### 1 c0dd3b51
+# Práctica de la semana 12: clases, objetos y un robot
+
+### 2 0a373c80
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week12/classes-practice.ipynb)
+
+### 3 1897685f
+Ejecuta cada celda en orden, luego cambia cosas y vuelve a ejecutar. La última sección construye la clase que ampliarás en el proyecto final del Bloque 4.
+
+### 4 28f30b2c
+## 1. ¿Para qué molestarse?
+
+### 5 eb18c77c
+Aquí están los mismos datos de dos formas. Prueba a ordenar `titles` en la primera versión y mira cómo los autores dejan de coincidir.
+
+### 6 4be41ba2
+Listas paralelas: frágiles
+
+### 7 f198796a
+Un objeto por libro: cada libro mantiene juntos sus propios datos
+
+### 8 25617eb3
+## 2. `__init__` y `self`
+
+### 9 4aadc75d
+`__init__` se ejecuta automáticamente cuando creas un objeto. `self` es el objeto con el que se está trabajando.
+
+### 10 83d2dddd
+todos los estudiantes empiezan aquí
+
+### 11 36d7f187
+## 3. Métodos
+
+### 12 c4aa18f7
+Un método es una función que pertenece a la clase y puede ver `self`.
+
+### 13 cfb1fb52
+## 4. `__str__` hace que los objetos se puedan imprimir
+
+### 14 60536d4f
+Sin él obtienes `<__main__.Student object at 0x...>`. Agrega uno a cada clase que escribas.
+
+### 15 4d9b0791
+## 5. Herencia
+
+### 16 1efd8bcb
+`DVD` y `ReferenceBook` reutilizan todo lo de `LibraryItem` y cambian solo lo que es distinto.
+
+### 17 70f291b7
+Al bucle no le importa de qué clase es cada elemento, ni lo sabe
+
+### 18 d6b4346d
+## 6. `super()` amplía en lugar de reemplazar
+
+### 19 48e2568c
+primero la preparación del padre
+
+### 20 5e32d098
+## 7. Las propiedades protegen tus datos
+
+### 21 754f2678
+La última línea lanza un `ValueError` a propósito. Ese es el punto: el objeto se niega a entrar en un estado no válido.
+
+### 22 aac70df6
+Quita el comentario para ver la protección en acción
+
+### 23 4ce17769
+t.celsius = -300
+
+### 24 c2481faf
+## 8. Composición: objetos que contienen objetos
+
+### 25 f21b060c
+Un DVD **es un** material de la biblioteca (herencia). Una biblioteca **tiene** materiales (composición).
+
+### 26 43056fe4
+## 9. Mirando hacia el Bloque 4
+
+### 27 921d3432
+Esta es la semilla del robot de tu proyecto final. Ejecútala y luego intenta agregar `turn_left()`.
+
+### 28 8e10e153
+## Tu turno
+
+### 29 fda0f29e
+**Ejercicio 1.** Agrega un método `turn_left()` a `Robot`. Comprueba que cuatro giros a la izquierda lo dejan mirando de nuevo al norte.
+
+### 30 96aed709
+**Ejercicio 2.** Escribe una clase `Playlist` con `add(song)`, `remove(song)`, un `__len__` y un `__str__` que se lea como `"Study Mix (3 songs)"`.
+
+### 31 5067a7e4
+**Ejercicio 3.** Escribe una clase `BankAccount` en la que `withdraw()` se niegue a dejar la cuenta en negativo y cada transacción se agregue a `self.history`. Imprime un estado de cuenta al final.
+
+### 32 e8a16142
+**Ejercicio 4.** Parte de `LibraryItem` y agrega una subclase nueva, `Periodical`, con un periodo de préstamo de 3 días y un atributo `issue_date`. Agrega una a la lista `items` de arriba y vuelve a ejecutar el bucle: debería funcionar sin cambiar el bucle en absoluto.
+
+### 33 7f3486a1
+**Ejercicio 5.** Dale a `Robot` un atributo `battery` que empiece en 100 y baje 5 con cada movimiento. Haz que `move_forward()` se niegue a moverse cuando la batería llegue a cero.
+
+### 34 fa10a254
+Ejercicio 1
+
+### 35 64d44af9
+Ejercicio 2
+
+### 36 f0079a4c
+Ejercicio 3
+
+### 37 9926b337
+Ejercicio 4
+
+### 38 64f17ce0
+Ejercicio 5

@@ -1,8 +1,8 @@
-# Object-Oriented Programming in Python
+# Programación orientada a objetos en Python
 
-## Why Classes?
+## ¿Por qué clases?
 
-Suppose you're tracking books in a small library. With what you know so far, you might reach for parallel lists:
+Imagina que llevas el registro de los libros de una biblioteca pequeña. Con lo que sabes hasta ahora, quizá recurras a listas paralelas:
 
 ```python
 titles  = ["Dune", "Beloved", "Neuromancer"]
@@ -10,13 +10,13 @@ authors = ["Herbert", "Morrison", "Gibson"]
 years   = [1965, 1987, 1984]
 checked_out = [False, True, False]
 
-# Who wrote the second book?
+# ¿Quién escribió el segundo libro?
 print(authors[1])
 ```
 
-This works until it doesn't. Sort one list and the others no longer line up. Insert a book in the middle and you must remember to insert into all four. Add a fifth attribute and every function that touches a book needs another parameter.
+Esto funciona hasta que deja de funcionar. Ordena una lista y las demás ya no coinciden. Inserta un libro en medio y tienes que acordarte de insertarlo en las cuatro. Agrega un quinto atributo y cada función que toca un libro necesita otro parámetro.
 
-The problem is that one book's data has been scattered across four places. A **class** lets you keep it together:
+El problema es que los datos de un libro quedaron repartidos en cuatro lugares. Una **clase** te permite mantenerlos juntos:
 
 ```python
 class Book:
@@ -30,13 +30,13 @@ dune = Book("Dune", "Herbert", 1965)
 print(dune.author)      # Herbert
 ```
 
-Now a book is one thing. It cannot fall out of sync with itself.
+Ahora un libro es una sola cosa. No puede desincronizarse consigo mismo.
 
 ```{note}
-A **class** is the blueprint. An **object** (or *instance*) is a thing built from that blueprint. `Book` is the class; `dune` is an object.
+Una **clase** es el plano. Un **objeto** (o *instancia*) es algo construido a partir de ese plano. `Book` es la clase; `dune` es un objeto.
 ```
 
-## Your First Class
+## Tu primera clase
 
 ```python
 class Dog:
@@ -55,15 +55,15 @@ print(maisie.bark())    # Maisie says Woof!
 print(maisie.age)       # 7
 ```
 
-Three things to notice:
+Tres cosas en las que fijarte:
 
-- `class Dog:` — class names use `CapitalCase` by convention
-- `__init__` runs automatically when you write `Dog(...)`
-- Every method's first parameter is `self`
+- `class Dog:`: por convención, los nombres de clase usan `CapitalCase` (mayúscula inicial en cada palabra)
+- `__init__` se ejecuta automáticamente cuando escribes `Dog(...)`
+- El primer parámetro de todo método es `self`
 
-## `__init__` and `self`
+## `__init__` y `self`
 
-`__init__` is the **constructor**. Python calls it for you the moment an object is created, and its job is to set up the object's starting state.
+`__init__` es el **constructor**. Python lo llama por ti en el momento en que se crea un objeto, y su trabajo es preparar el estado inicial del objeto.
 
 ```python
 class Student:
@@ -71,19 +71,19 @@ class Student:
         print(f"Creating a student record for {name}")
         self.name = name
         self.program = program
-        self.credits = 0        # every new student starts at zero
+        self.credits = 0        # cada estudiante nuevo empieza en cero
 
-s = Student("Ana", "MLIS")     # prints "Creating a student record for Ana"
+s = Student("Ana", "MLIS")     # imprime "Creating a student record for Ana"
 print(s.credits)               # 0
 ```
 
-`self` is the object the method was called on. When you write `s.name`, Python passes `s` in as `self` behind the scenes. That's why you write `def bark(self)` with a parameter, but call `buddy.bark()` without one.
+`self` es el objeto sobre el que se llamó el método. Cuando escribes `s.name`, Python pasa `s` como `self` tras bambalinas. Por eso escribes `def bark(self)` con un parámetro, pero llamas a `buddy.bark()` sin ninguno.
 
 ```{important}
-Assigning `self.name = name` stores the value **on the object**. A plain `name = name` inside a method creates a local variable that vanishes when the method ends — one of the most common beginner bugs in OOP.
+Asignar `self.name = name` guarda el valor **en el objeto**. Un simple `name = name` dentro de un método crea una variable local que desaparece cuando el método termina: uno de los errores más comunes de quien empieza con la POO.
 ```
 
-### Default Values
+### Valores predeterminados
 
 ```python
 class Student:
@@ -93,40 +93,40 @@ class Student:
         self.credits = credits
 
 a = Student("Ana", "MLIS", 12)
-b = Student("Ben")                  # program and credits use the defaults
+b = Student("Ben")                  # program y credits usan los valores predeterminados
 
 print(b.program)    # Undeclared
 ```
 
-## Instance Attributes vs Class Attributes
+## Atributos de instancia frente a atributos de clase
 
-An **instance attribute** belongs to one object. A **class attribute** is shared by every object of that class.
+Un **atributo de instancia** pertenece a un objeto. Un **atributo de clase** lo comparten todos los objetos de esa clase.
 
 ```python
 class Dog:
-    species = "Canis familiaris"        # class attribute — shared
+    species = "Canis familiaris"        # atributo de clase: compartido
 
     def __init__(self, name):
-        self.name = name                # instance attribute — per object
+        self.name = name                # atributo de instancia: uno por objeto
 
 buddy = Dog("Buddy")
 maisie = Dog("Maisie")
 
 print(buddy.species)     # Canis familiaris
-print(maisie.species)    # Canis familiaris — same value, one copy
+print(maisie.species)    # Canis familiaris: el mismo valor, una sola copia
 print(buddy.name)        # Buddy
-print(maisie.name)       # Maisie — different values
+print(maisie.name)       # Maisie: valores distintos
 ```
 
-Class attributes are good for constants and for counters:
+Los atributos de clase sirven para constantes y para contadores:
 
 ```python
 class Robot:
-    count = 0                    # how many robots exist
+    count = 0                    # cuántos robots existen
 
     def __init__(self, name):
         self.name = name
-        Robot.count += 1         # note: Robot.count, not self.count
+        Robot.count += 1         # fíjate: Robot.count, no self.count
 
 r1 = Robot("Wall-E")
 r2 = Robot("Eve")
@@ -134,12 +134,12 @@ print(Robot.count)               # 2
 ```
 
 ```{warning}
-Never use a mutable value (a list or dictionary) as a class attribute unless you mean to share it. `history = []` at class level gives *every* object the same list, and appending from one object changes it for all of them. Put mutable state in `__init__` instead: `self.history = []`.
+Nunca uses un valor mutable (una lista o un diccionario) como atributo de clase, salvo que quieras compartirlo. `history = []` a nivel de clase les da a *todos* los objetos la misma lista, y agregar algo desde un objeto lo cambia para todos. Pon el estado mutable en `__init__`: `self.history = []`.
 ```
 
-## Methods
+## Métodos
 
-A **method** is a function that lives on a class and knows about the object it was called on.
+Un **método** es una función que vive en una clase y conoce el objeto sobre el que se llamó.
 
 ```python
 class BankAccount:
@@ -174,7 +174,7 @@ account.withdraw(200)
 print(account.statement())
 ```
 
-Methods can call other methods on the same object through `self`:
+Los métodos pueden llamar a otros métodos del mismo objeto a través de `self`:
 
 ```python
 class Rectangle:
@@ -191,16 +191,16 @@ class Rectangle:
 print(Rectangle(3, 4).describe())    # 3x4 rectangle, area 12
 ```
 
-## `__str__`: Making Objects Printable
+## `__str__`: objetos que se pueden imprimir
 
-By default, printing an object gives you something useless:
+De forma predeterminada, imprimir un objeto te da algo inútil:
 
 ```python
 book = Book("Dune", "Herbert", 1965)
 print(book)      # <__main__.Book object at 0x104f2e910>
 ```
 
-`__str__` tells Python how to turn your object into readable text:
+`__str__` le dice a Python cómo convertir tu objeto en texto legible:
 
 ```python
 class Book:
@@ -218,12 +218,12 @@ print(f"Reading {book}") # Reading 'Dune' by Herbert (1965)
 ```
 
 ```{tip}
-Write a `__str__` for every class you create. It takes thirty seconds and makes debugging enormously easier — every `print()` starts telling you something useful.
+Escribe un `__str__` para cada clase que crees. Toma treinta segundos y facilita muchísimo la depuración: cada `print()` empieza a decirte algo útil.
 ```
 
-## Other Special Methods
+## Otros métodos especiales
 
-Methods named with double underscores hook your class into Python's built-in syntax.
+Los métodos con doble guion bajo en el nombre conectan tu clase con la sintaxis integrada de Python.
 
 ```python
 class Playlist:
@@ -250,23 +250,23 @@ mix = Playlist("Study Mix")
 mix.add("Clair de Lune")
 mix.add("Blue in Green")
 
-print(len(mix))                    # 2      — because of __len__
-print("Blue in Green" in mix)      # True   — because of __contains__
+print(len(mix))                    # 2      : gracias a __len__
+print("Blue in Green" in mix)      # True   : gracias a __contains__
 print(mix)                         # Study Mix (2 songs)
 ```
 
-| Method | Enables |
+| Método | Permite |
 |--------|---------|
 | `__str__` | `print(obj)`, `str(obj)`, f-strings |
-| `__repr__` | How the object shows in the interpreter and inside lists |
+| `__repr__` | Cómo se muestra el objeto en el intérprete y dentro de las listas |
 | `__len__` | `len(obj)` |
 | `__eq__` | `obj1 == obj2` |
 | `__contains__` | `item in obj` |
 | `__getitem__` | `obj[0]` |
 
-## Inheritance
+## Herencia
 
-Inheritance lets a class start from another class and change only what's different.
+La herencia permite que una clase parta de otra clase y cambie solo lo que es distinto.
 
 ```python
 class LibraryItem:
@@ -282,7 +282,7 @@ class LibraryItem:
         return f"Checked out: {self.title}"
 
     def loan_period(self):
-        return 21        # days
+        return 21        # días
 
     def __str__(self):
         return f"[{self.item_id}] {self.title}"
@@ -290,7 +290,7 @@ class LibraryItem:
 
 class DVD(LibraryItem):
     def loan_period(self):
-        return 7         # DVDs go out for one week, not three
+        return 7         # los DVD se prestan por una semana, no por tres
 
 
 class ReferenceBook(LibraryItem):
@@ -311,15 +311,15 @@ for item in items:
     print("  ", f"{item.loan_period()} day loan")
 ```
 
-`DVD` and `ReferenceBook` never define `__init__` or `__str__` — they inherit them. Each **overrides** only the one method that differs.
+`DVD` y `ReferenceBook` nunca definen `__init__` ni `__str__`: los heredan. Cada una **sobrescribe** solo el método que cambia.
 
 ```{note}
-This is **polymorphism**: the loop above calls `item.check_out()` without knowing or caring which class each item is. Each object supplies its own behavior.
+Esto es el **polimorfismo**: el bucle de arriba llama a `item.check_out()` sin saber ni importarle de qué clase es cada elemento. Cada objeto aporta su propio comportamiento.
 ```
 
-### `super()` — Extending Instead of Replacing
+### `super()`: ampliar en lugar de reemplazar
 
-When a child class needs everything the parent does *plus* something extra, call `super()`:
+Cuando una clase hija necesita todo lo que hace la clase padre *más* algo extra, llama a `super()`:
 
 ```python
 class Vehicle:
@@ -333,8 +333,8 @@ class Vehicle:
 
 class ElectricCar(Vehicle):
     def __init__(self, make, model, range_miles):
-        super().__init__(make, model)      # run the parent's setup first
-        self.range_miles = range_miles     # then add our own
+        super().__init__(make, model)      # ejecuta primero la preparación del padre
+        self.range_miles = range_miles     # y luego agrega lo nuestro
 
     def describe(self):
         return f"{super().describe()} — {self.range_miles} mile range"
@@ -342,28 +342,28 @@ class ElectricCar(Vehicle):
 
 car = ElectricCar("Tesla", "Model 3", 272)
 print(car.describe())     # Tesla Model 3 — 272 mile range
-print(car.make)           # Tesla — inherited attribute
+print(car.make)           # Tesla: atributo heredado
 ```
 
 ```{important}
-If a child class defines `__init__` and forgets to call `super().__init__(...)`, the parent's attributes are never created — and you get an `AttributeError` later, far from the real cause.
+Si una clase hija define `__init__` y olvida llamar a `super().__init__(...)`, los atributos del padre nunca se crean, y más adelante obtienes un `AttributeError`, lejos de la causa real.
 ```
 
-## Encapsulation
+## Encapsulamiento
 
-Encapsulation means hiding an object's internals so that outside code can't put it into an invalid state.
+Encapsular significa ocultar el interior de un objeto para que el código de fuera no pueda dejarlo en un estado no válido.
 
-Python has no truly private attributes. Instead there's a convention: **a leading underscore means "internal, don't touch."**
+Python no tiene atributos realmente privados. En cambio, hay una convención: **un guion bajo al principio significa "interno, no lo toques".**
 
 ```python
 class Thermostat:
     def __init__(self, temperature):
-        self._temperature = temperature      # internal by convention
+        self._temperature = temperature      # interno por convención
 ```
 
-### Properties
+### Propiedades
 
-A `@property` lets you run code when an attribute is read or written, while still using plain attribute syntax:
+Una `@property` te permite ejecutar código cuando se lee o se escribe un atributo, sin dejar de usar la sintaxis normal de atributos:
 
 ```python
 class Thermostat:
@@ -387,25 +387,25 @@ class Thermostat:
 
 
 t = Thermostat(20)
-print(t.celsius)       # 20        — calls the getter
-print(t.fahrenheit)    # 68.0      — computed
-t.celsius = 25         # calls the setter, which validates
-print(t.fahrenheit)    # 77.0      — automatically consistent
+print(t.celsius)       # 20        : llama al getter
+print(t.fahrenheit)    # 68.0      : calculado
+t.celsius = 25         # llama al setter, que valida
+print(t.fahrenheit)    # 77.0      : coherente automáticamente
 
 t.celsius = -300       # ValueError: Below absolute zero
 ```
 
-The payoff: `fahrenheit` can never disagree with `celsius`, because it isn't stored separately.
+La recompensa: `fahrenheit` nunca puede contradecir a `celsius`, porque no se guarda por separado.
 
-## Composition: Objects Inside Objects
+## Composición: objetos dentro de objetos
 
-Inheritance says a DVD **is a** library item. Composition says a library **has** items. Most real designs need more composition than inheritance.
+La herencia dice que un DVD **es un** material de la biblioteca. La composición dice que una biblioteca **tiene** materiales. La mayoría de los diseños reales necesitan más composición que herencia.
 
 ```python
 class Library:
     def __init__(self, name):
         self.name = name
-        self.items = []          # a list of LibraryItem objects
+        self.items = []          # una lista de objetos LibraryItem
 
     def add(self, item):
         self.items.append(item)
@@ -427,25 +427,25 @@ print(f"{crown.name}: {len(crown)} items, {len(crown.available())} available")
 ```
 
 ```{tip}
-When you're deciding between the two, say it out loud. "A DVD **is a** library item" — inheritance. "A library **has** items" — composition. If neither sentence sounds right, you probably want a plain function.
+Cuando dudes entre las dos, dilo en voz alta. "Un DVD **es un** material de la biblioteca": herencia. "Una biblioteca **tiene** materiales": composición. Si ninguna de las dos oraciones suena bien, probablemente quieras una función sencilla.
 ```
 
-## Designing a Class
+## Diseñar una clase
 
-Before you write `class`, answer four questions:
+Antes de escribir `class`, responde cuatro preguntas:
 
-1. **What is this thing?** One noun. `Book`, `Robot`, `Playlist` — not `BookManagerHelper`.
-2. **What does it know?** Those become attributes set in `__init__`.
-3. **What can it do?** Those become methods.
-4. **What must always be true about it?** A balance is never negative; a temperature is never below absolute zero. Enforce it in the setter or the method.
+1. **¿Qué es esta cosa?** Un sustantivo. `Book`, `Robot`, `Playlist`; no `BookManagerHelper`.
+2. **¿Qué sabe?** Eso se convierte en los atributos que se ponen en `__init__`.
+3. **¿Qué puede hacer?** Eso se convierte en los métodos.
+4. **¿Qué debe cumplirse siempre?** Un saldo nunca es negativo; una temperatura nunca está por debajo del cero absoluto. Hazlo cumplir en el setter o en el método.
 
 ```{note}
-If a class has only data and no behavior, a dictionary may serve you better. If it has only behavior and no data, a function may serve you better. Classes earn their keep when data and behavior belong together.
+Si una clase solo tiene datos y ningún comportamiento, quizá te sirva mejor un diccionario. Si solo tiene comportamiento y ningún dato, quizá te sirva mejor una función. Las clases valen la pena cuando los datos y el comportamiento van juntos.
 ```
 
-## Practical Example: A Catalog Search
+## Ejemplo práctico: una búsqueda en el catálogo
 
-Everything so far, in one small program:
+Todo lo anterior, en un programa pequeño:
 
 ```python
 class CatalogRecord:
@@ -499,19 +499,19 @@ Herbert, Frank (1965). Dune.
 Carson, Rachel (1962). Silent Spring.
 ```
 
-## Looking Ahead: Your Robot Is an Object
+## Mirando hacia adelante: tu robot es un objeto
 
-Block 4 asks you to build a virtual robot. Everything on this page is what makes that possible:
+El Bloque 4 te pide construir un robot virtual. Todo lo de esta página es lo que lo hace posible:
 
 ```python
 class Robot:
     def __init__(self, x, y):
-        self.x = x                  # what it knows: position
+        self.x = x                  # lo que sabe: su posición
         self.y = y
         self.direction = "north"
-        self.log = []               # and its own history
+        self.log = []               # y su propio historial
 
-    def move_forward(self):         # what it can do
+    def move_forward(self):         # lo que puede hacer
         if self.direction == "north":
             self.y += 1
         elif self.direction == "south":
@@ -539,35 +539,35 @@ print(robot)                    # Robot at (1, 1) facing east
 print(len(robot.log), "moves logged")
 ```
 
-A robot is a textbook object: it has state that changes over time, behavior that depends on that state, and a job that would be miserable to write with loose variables.
+Un robot es un objeto de manual: tiene un estado que cambia con el tiempo, un comportamiento que depende de ese estado y una tarea que sería un tormento escribir con variables sueltas.
 
-## Common Mistakes
+## Errores comunes
 
-| Mistake | Symptom | Fix |
+| Error | Síntoma | Solución |
 |---------|---------|-----|
-| Forgetting `self` in a method definition | `TypeError: takes 0 positional arguments but 1 was given` | `def method(self):` |
-| Writing `name = name` instead of `self.name = name` | Attribute doesn't exist later | Assign to `self` |
-| Mutable class attribute (`items = []`) | All objects share one list | Set it in `__init__` |
-| Child `__init__` without `super().__init__()` | `AttributeError` on inherited attributes | Call `super()` first |
-| No `__str__` | `<object at 0x7f...>` when printing | Add `__str__` |
-| Inheriting when you meant composition | Awkward, deep hierarchies | Say "is a" vs "has a" out loud |
+| Olvidar `self` al definir un método | `TypeError: takes 0 positional arguments but 1 was given` | `def method(self):` |
+| Escribir `name = name` en lugar de `self.name = name` | El atributo no existe después | Asígnalo a `self` |
+| Atributo de clase mutable (`items = []`) | Todos los objetos comparten una lista | Ponlo en `__init__` |
+| `__init__` de la clase hija sin `super().__init__()` | `AttributeError` en los atributos heredados | Llama primero a `super()` |
+| Sin `__str__` | `<object at 0x7f...>` al imprimir | Agrega `__str__` |
+| Heredar cuando querías composición | Jerarquías incómodas y profundas | Di en voz alta "es un" o "tiene un" |
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI generates classes quickly, sometimes elaborate hierarchies where a dictionary and a function would do.
+**Qué hacen aquí las herramientas de IA.** La IA genera clases rápidamente, a veces jerarquías elaboradas donde bastaría un diccionario y una función.
 
-**What you need to know to check them.** When a class helps, what `self` and `__init__` do, and the mutable default argument trap (`def __init__(self, books=[])`).
+**Lo que necesitas saber para revisarlas.** Cuándo ayuda una clase, qué hacen `self` y `__init__`, y la trampa del argumento predeterminado mutable (`def __init__(self, books=[])`).
 
-**Try it.** Ask an AI for a `Patron` class that keeps a list of checked-out books. Make two patrons and check out a book for one. Does the other patron "have" it too? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA una clase `Patron` que guarde una lista de libros prestados. Crea dos usuarios y préstale un libro a uno. ¿El otro usuario también lo "tiene"? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **Class** — a blueprint; **object** — a thing built from it  
-✅ **`__init__`** — runs on creation, sets up starting state  
-✅ **`self`** — the object the method was called on  
-✅ **Instance vs class attributes** — per object vs shared  
-✅ **`__str__`** — make your objects printable  
-✅ **Inheritance + `super()`** — reuse a parent, override what differs  
-✅ **Properties** — validate on assignment, compute on read  
-✅ **Composition** — "has a" is more often right than "is a"
+✅ **Clase**: un plano; **objeto**: algo construido a partir de él  
+✅ **`__init__`**: se ejecuta al crear el objeto y prepara su estado inicial  
+✅ **`self`**: el objeto sobre el que se llamó el método  
+✅ **Atributos de instancia frente a atributos de clase**: uno por objeto o compartidos  
+✅ **`__str__`**: hace que tus objetos se puedan imprimir  
+✅ **Herencia + `super()`**: reutiliza al padre y sobrescribe lo que cambia  
+✅ **Propiedades**: validan al asignar y calculan al leer  
+✅ **Composición**: "tiene un" suele ser más acertado que "es un"

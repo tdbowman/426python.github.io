@@ -1,139 +1,139 @@
-# Block 2: Data Structures & Meaningful Computation
+# Bloque 2: Estructuras de datos y cómputo con sentido
 
-**Duration:** Weeks 5-7  
-**Core Question:** *How do programs manage and interpret information?*
+**Duración:** semanas 5-7  
+**Pregunta central:** *¿Cómo manejan e interpretan la información los programas?*
 
 ---
 
 ## 🎯 Temas del bloque
 
-This block shifts from "how to write code" to "how to work with data." You'll learn to organize, store, and process information using Python's powerful data structures.
+Este bloque pasa de "cómo escribir código" a "cómo trabajar con datos". Aprenderás a organizar, guardar y procesar información con las potentes estructuras de datos de Python.
 
-Data is everywhere—in files, databases, APIs, and user input. Block 2 teaches you to structure, manipulate, and extract meaning from data, which is the foundation of real-world programming.
+Los datos están en todas partes: en archivos, bases de datos, API y en lo que escriben los usuarios. El Bloque 2 te enseña a estructurar, manipular y sacar sentido de los datos, que es la base de la programación en el mundo real.
 
 ---
 
 ## 📚 Lo que vas a aprender
 
-### Core Competencies
-- **Work with real data** - Not just toy examples
-- **Pattern recognition** - See structure in information
-- **Data-driven logic** - Make decisions based on data
-- **Choose appropriate structures** - Lists, tuples, or dictionaries?
-- **Organize complex programs** - Multiple files and modules
+### Competencias centrales
+- **Trabajar con datos reales**: no solo con ejemplos de juguete
+- **Reconocer patrones**: ver la estructura de la información
+- **Lógica basada en datos**: tomar decisiones a partir de los datos
+- **Elegir las estructuras adecuadas**: ¿listas, tuplas o diccionarios?
+- **Organizar programas complejos**: varios archivos y módulos
 
-### Technical Skills
-✅ Loops (for and while)  
-✅ Lists and list methods  
-✅ Tuples and immutability  
-✅ Dictionaries and key-value pairs  
-✅ Nested data structures  
-✅ Importing and creating modules  
-✅ File I/O operations  
+### Habilidades técnicas
+✅ Bucles (for y while)  
+✅ Listas y métodos de listas  
+✅ Tuplas e inmutabilidad  
+✅ Diccionarios y pares clave-valor  
+✅ Estructuras de datos anidadas  
+✅ Importar y crear módulos  
+✅ Lectura y escritura de archivos  
 
 ---
 
 ## 📅 Temas por semana
 
-### [Week 5: Loops](../week05/overview.md)
-- For loops with `range()` and `enumerate()`
-- While loops for conditional repetition
-- Loop control (`break`, `continue`, `else`)
-- Nested loops
-- Common patterns (accumulator, search, filter)
+### [Semana 5: Bucles](../week05/overview.md)
+- Bucles for con `range()` y `enumerate()`
+- Bucles while para repetir según una condición
+- Control de bucles (`break`, `continue`, `else`)
+- Bucles anidados
+- Patrones comunes (acumulador, búsqueda, filtro)
 
-**Key Concept:** Loops automate repetition—computers excel at this
+**Concepto clave:** los bucles automatizan la repetición, y en eso las computadoras son excelentes
 
-### [Week 6: Lists & Tuples](../week06/overview.md)
-- Creating and manipulating lists
-- List methods (`append`, `insert`, `remove`, `pop`, `sort`)
-- List comprehensions
-- Tuples and when to use them
-- Choosing between lists and tuples
+### [Semana 6: Listas y tuplas](../week06/overview.md)
+- Crear y manipular listas
+- Métodos de listas (`append`, `insert`, `remove`, `pop`, `sort`)
+- Listas por comprensión
+- Las tuplas y cuándo usarlas
+- Elegir entre listas y tuplas
 
-**Key Concept:** Lists are mutable (changeable), tuples are immutable (fixed)
+**Concepto clave:** las listas son mutables (se pueden cambiar) y las tuplas son inmutables (fijas)
 
-### [Week 7: Dictionaries](../week07/overview.md)
-- Key-value pairs and dictionary operations
-- Dictionary methods (`.get()`, `.keys()`, `.values()`, `.items()`)
-- Nested dictionaries
-- Dictionary comprehensions
-- Combining dictionaries with lists
-- **MIDTERM EXAM** (covers Blocks 1-2)
+### [Semana 7: Diccionarios](../week07/overview.md)
+- Pares clave-valor y operaciones con diccionarios
+- Métodos de diccionarios (`.get()`, `.keys()`, `.values()`, `.items()`)
+- Diccionarios anidados
+- Diccionarios por comprensión
+- Combinar diccionarios con listas
+- **EXAMEN PARCIAL** (abarca los bloques 1-2)
 
-**Key Concept:** Dictionaries connect related information using meaningful keys
+**Concepto clave:** los diccionarios conectan información relacionada mediante claves con significado
 
 ---
 
 ## 📝 Tareas de este bloque
 
-### Interactive Exercises
-- **Exercise 4** - Loop the Loop
-- **Exercise 5** - Dictionary Delve 
+### Ejercicios interactivos
+- **Ejercicio 4**: bucle tras bucle
+- **Ejercicio 5**: a fondo con los diccionarios
 
-### Programming Assignments
-- **Assignment 2**
-  - Apply data structures to real problems
-  - Work with files and structured data
+### Tareas de programación
+- **Tarea 2**
+  - Aplica las estructuras de datos a problemas reales
+  - Trabaja con archivos y datos estructurados
 
-### Projects
-- **Group Project Idea** 
-  - Propose a data-driven project
-  - Form teams and plan approach
+### Proyectos
+- **Idea del proyecto en grupo**
+  - Propón un proyecto basado en datos
+  - Forma equipos y planifica el enfoque
 
-### Assessments
-- **MIDTERM EXAM** 
-  - Covers Blocks 1-2 (Weeks 1-6)
-  - Programming fundamentals
-  - Data structures and loops
+### Evaluaciones
+- **EXAMEN PARCIAL**
+  - Abarca los bloques 1-2 (semanas 1-6)
+  - Fundamentos de programación
+  - Estructuras de datos y bucles
 
 ---
 
 ## 🎯 Habilidades que vas a consolidar
 
-By the end of Block 2, you will be able to:
+Al terminar el Bloque 2, podrás:
 
-### Working with Real Data
-- Read data from multiple sources
-- Clean and validate data
-- Transform data between formats
-- Extract insights from structured information
+### Trabajar con datos reales
+- Leer datos de distintas fuentes
+- Limpiar y validar datos
+- Transformar datos de un formato a otro
+- Extraer conclusiones de información estructurada
 
-### Pattern Recognition
-- Identify repeating structures
-- Design loops for different scenarios
-- Choose appropriate data structures
-- Optimize data organization
+### Reconocer patrones
+- Identificar estructuras que se repiten
+- Diseñar bucles para distintas situaciones
+- Elegir las estructuras de datos adecuadas
+- Optimizar la organización de los datos
 
-### Data-Driven Logic
-- Make decisions based on data
-- Filter and search collections
-- Aggregate and summarize information
-- Connect related data meaningfully
+### Lógica basada en datos
+- Tomar decisiones a partir de los datos
+- Filtrar y buscar en colecciones
+- Agregar y resumir información
+- Conectar datos relacionados de forma significativa
 
 ---
 
 ## 🌟 Por qué importa este bloque
 
-**Block 2 makes your programs useful.** Real applications process data:
+**El Bloque 2 hace útiles tus programas.** Las aplicaciones reales procesan datos:
 
-### Real-World Examples
-- **Web apps** store user data in dictionaries
-- **Data science** analyzes lists of measurements
-- **APIs** return JSON (which maps to Python dicts)
-- **Databases** organize data in structured formats
+### Ejemplos del mundo real
+- Las **aplicaciones web** guardan los datos de los usuarios en diccionarios
+- La **ciencia de datos** analiza listas de mediciones
+- Las **API** devuelven JSON (que se corresponde con los diccionarios de Python)
+- Las **bases de datos** organizan los datos en formatos estructurados
 
-### Building on Block 1
-You now have the foundation (Block 1). Block 2 gives you the tools to:
-- Store collections of information (lists, tuples, dicts)
-- Process data at scale (loops)
-- Organize complex programs (modules)
+### Sobre la base del Bloque 1
+Ya tienes la base (Bloque 1). El Bloque 2 te da las herramientas para:
+- Guardar colecciones de información (listas, tuplas, diccionarios)
+- Procesar datos a gran escala (bucles)
+- Organizar programas complejos (módulos)
 
-### Preparing for Block 3
-Block 3 connects to external systems. You'll need to:
-- Parse JSON data (uses dictionaries!)
-- Query databases (returns lists of records!)
-- Process API responses (loops through results!)
+### Preparación para el Bloque 3
+El Bloque 3 se conecta con sistemas externos. Vas a necesitar:
+- Analizar datos JSON (¡usa diccionarios!)
+- Consultar bases de datos (¡devuelven listas de registros!)
+- Procesar las respuestas de las API (¡recorres los resultados con bucles!)
 
 ---
 
@@ -141,39 +141,39 @@ Block 3 connects to external systems. You'll need to:
 
 ### Estrategia semana a semana
 
-**Week 5:** Master loops before moving on—everything uses them  
-**Week 6:** Practice list methods until they're second nature  
-**Week 7:** Prepare for midterm by reviewing Blocks 1-2  
+**Semana 5:** domina los bucles antes de seguir; todo los usa  
+**Semana 6:** practica los métodos de listas hasta que te salgan solos  
+**Semana 7:** prepárate para el parcial repasando los bloques 1-2  
 
-### Study Habits
-1. **Work with real data** - Download CSV files, process text files
-2. **Draw diagrams** - Visualize data structures on paper
-3. **Practice selecting structures** - When to use list vs dict vs tuple?
-4. **Build mini-projects** - Grade calculator, contact list, todo app
-5. **Prepare for midterm** - Review all exercises from Weeks 1-6
+### Hábitos de estudio
+1. **Trabaja con datos reales**: descarga archivos CSV, procesa archivos de texto
+2. **Dibuja diagramas**: visualiza las estructuras de datos en papel
+3. **Practica la elección de estructuras**: ¿cuándo usar lista, diccionario o tupla?
+4. **Construye miniproyectos**: calculadora de calificaciones, lista de contactos, lista de tareas
+5. **Prepárate para el parcial**: repasa todos los ejercicios de las semanas 1-6
 
-### Common Patterns to Master
+### Patrones comunes que debes dominar
 
-**Accumulator Pattern** (counting/summing):
+**Patrón acumulador** (contar/sumar):
 ```python
 total = 0
 for item in items:
     total += item
 ```
 
-**Search Pattern** (finding items):
+**Patrón de búsqueda** (encontrar elementos):
 ```python
 for item in items:
     if item meets criteria:
         return item
 ```
 
-**Filter Pattern** (selecting items):
+**Patrón de filtro** (seleccionar elementos):
 ```python
 results = [item for item in items if condition]
 ```
 
-**Dictionary Pattern** (grouping):
+**Patrón de diccionario** (agrupar):
 ```python
 groups = {}
 for item in items:
@@ -185,45 +185,45 @@ for item in items:
 
 ---
 
-## 🎓 Midterm Preparation Guide
+## 🎓 Guía de preparación para el parcial
 
-### Topics Covered (Weeks 1-6)
+### Temas que abarca (semanas 1-6)
 
-**Week 1-2:** Foundations
-- Variables, data types, operators
-- Conditionals (if/elif/else)
-- String manipulation
+**Semanas 1-2:** fundamentos
+- Variables, tipos de datos, operadores
+- Condicionales (if/elif/else)
+- Manipulación de cadenas
 
-**Week 3-4:** Functions
-- Function definition and calls
-- Parameters and returns
-- Scope and documentation
+**Semanas 3-4:** funciones
+- Definición y llamada de funciones
+- Parámetros y valores de retorno
+- Alcance y documentación
 
-**Week 5-6:** Data Structures
-- Loops (for and while)
-- Lists and tuples
-- List methods and operations
+**Semanas 5-6:** estructuras de datos
+- Bucles (for y while)
+- Listas y tuplas
+- Métodos y operaciones de listas
 
-### How to Prepare
-1. **Review all exercises** - Make sure you can solve them
-2. **Practice writing functions** - Common exam task
-3. **Master loops** - Be able to write them from scratch
-4. **Understand data structures** - Know when to use each type
-5. **Work through past problems** - See patterns in questions
+### Cómo prepararte
+1. **Repasa todos los ejercicios**: asegúrate de poder resolverlos
+2. **Practica escribir funciones**: es una tarea común del examen
+3. **Domina los bucles**: debes poder escribirlos desde cero
+4. **Comprende las estructuras de datos**: sabe cuándo usar cada tipo
+5. **Resuelve problemas anteriores**: identifica los patrones de las preguntas
 
-### Study Resources
-- Textbook exercises (with auto-grading!)
-- Programming assignments
-- Weekly discussion examples
-- Instructor office hours
+### Recursos de estudio
+- Ejercicios del libro (¡con calificación automática!)
+- Tareas de programación
+- Ejemplos de las discusiones semanales
+- Horas de consulta del profesor
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Para empezar
 
-**Continue from Block 1:** [Week 5: Loops](../week05/overview.md)
+**Continúa desde el Bloque 1:** [Semana 5: Bucles](../week05/overview.md)
 
-**Or review:** [Block 1: Foundations](../block01/overview.md)
+**O repasa:** [Bloque 1: Fundamentos](../block01/overview.md)
 
 ---
 
@@ -241,6 +241,6 @@ Next: Block 3 → Systems & Integration
 
 ---
 
-**Remember:** Data structures aren't just syntax—they're ways of thinking about information. Choosing the right structure makes everything easier.
+**Recuerda:** las estructuras de datos no son solo sintaxis: son formas de pensar la información. Elegir la estructura correcta lo facilita todo.
 
-**Ready to work with data?** Let's go! 📊
+**¿Lista o listo para trabajar con datos?** ¡Vamos! 📊

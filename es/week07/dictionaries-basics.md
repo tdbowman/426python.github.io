@@ -1,76 +1,76 @@
-# Dictionaries in Python
+# Diccionarios en Python
 
-## What Are Dictionaries?
+## ¿Qué son los diccionarios?
 
-Dictionaries store data as **key-value pairs**. Instead of accessing items by position (like lists), you access them by a meaningful key.
+Los diccionarios guardan datos como **pares clave-valor**. En lugar de acceder a los elementos por su posición (como en las listas), accedes a ellos con una clave que tiene significado.
 
 ```python
-# List - access by position
+# Lista: acceso por posición
 student_list = ["Alice", 20, "CS"]
-print(student_list[0])  # "Alice" - but what does position 0 mean?
+print(student_list[0])  # "Alice"; pero ¿qué significa la posición 0?
 
-# Dictionary - access by key
+# Diccionario: acceso por clave
 student_dict = {
     "name": "Alice",
     "age": 20,
     "major": "CS"
 }
-print(student_dict["name"])  # "Alice" - self-documenting!
+print(student_dict["name"])  # "Alice"; ¡se explica solo!
 ```
 
-## Creating Dictionaries
+## Crear diccionarios
 
-### Basic Syntax
+### Sintaxis básica
 
 ```python
-# Empty dictionary
+# Diccionario vacío
 empty_dict = {}
 also_empty = dict()
 
-# Dictionary with items
+# Diccionario con elementos
 person = {
     "name": "Bob",
     "age": 25,
     "city": "Chicago"
 }
 
-# Keys and values can be different types
+# Las claves y los valores pueden ser de distintos tipos
 mixed = {
-    "name": "Alice",      # string key, string value
-    "age": 30,            # string key, int value
-    "scores": [95, 87],   # string key, list value
-    "active": True        # string key, bool value
+    "name": "Alice",      # clave de cadena, valor de cadena
+    "age": 30,            # clave de cadena, valor entero
+    "scores": [95, 87],   # clave de cadena, valor de lista
+    "active": True        # clave de cadena, valor booleano
 }
 ```
 
-### Key Rules
+### Reglas de las claves
 
 ```{important}
-**Keys must be:**
-- **Unique** - duplicate keys overwrite previous values
-- **Immutable** - strings, numbers, tuples OK; lists NOT OK
+**Las claves deben ser:**
+- **Únicas**: una clave repetida sobrescribe el valor anterior
+- **Inmutables**: cadenas, números y tuplas, SÍ; listas, NO
 
-**Values can be:**
-- **Any type** - strings, numbers, lists, even other dictionaries!
+**Los valores pueden ser:**
+- **De cualquier tipo**: cadenas, números, listas, ¡incluso otros diccionarios!
 ```
 
 ```python
-# Valid keys
+# Claves válidas
 valid = {
-    "name": "Alice",      # string key ✓
-    42: "answer",         # number key ✓
-    (1, 2): "coords"      # tuple key ✓
+    "name": "Alice",      # clave de cadena ✓
+    42: "answer",         # clave numérica ✓
+    (1, 2): "coords"      # clave de tupla ✓
 }
 
-# Invalid key
+# Clave no válida
 # invalid = {
-#     [1, 2]: "value"   # list key ✗ ERROR!
+#     [1, 2]: "value"   # clave de lista ✗ ¡ERROR!
 # }
 ```
 
-## Accessing Dictionary Values
+## Acceder a los valores de un diccionario
 
-### Bracket Notation
+### Con corchetes
 
 ```python
 person = {
@@ -79,56 +79,56 @@ person = {
     "city": "Boston"
 }
 
-# Access by key
+# Accede por clave
 print(person["name"])  # "Alice"
 print(person["age"])   # 25
 
-# ERROR if key doesn't exist
-# print(person["email"])  # KeyError!
+# ERROR si la clave no existe
+# print(person["email"])  # ¡KeyError!
 ```
 
-### The .get() Method (Safer!)
+### El método .get() (¡más seguro!)
 
 ```python
 person = {"name": "Alice", "age": 25}
 
-# get() returns None if key missing
+# get() devuelve None si falta la clave
 email = person.get("email")
 print(email)  # None
 
-# get() with default value
+# get() con valor predeterminado
 email = person.get("email", "No email")
 print(email)  # "No email"
 
-# Compare with bracket notation
-# person["email"]  # Would crash!
+# Compáralo con los corchetes
+# person["email"]  # ¡Fallaría!
 ```
 
 ```{tip}
-**Use .get() when you're not sure if a key exists!** It prevents crashes and lets you provide default values.
+**¡Usa .get() cuando no estés seguro de que una clave exista!** Evita que el programa falle y te permite dar valores predeterminados.
 ```
 
-## Modifying Dictionaries
+## Modificar diccionarios
 
-### Adding and Updating Items
+### Agregar y actualizar elementos
 
 ```python
 person = {"name": "Alice"}
 
-# Add new key-value pair
+# Agrega un nuevo par clave-valor
 person["age"] = 25
 print(person)  # {"name": "Alice", "age": 25}
 
-# Update existing value
+# Actualiza un valor existente
 person["age"] = 26
 print(person)  # {"name": "Alice", "age": 26}
 
-# Add multiple items
+# Agrega varios elementos
 person["city"] = "Boston"
 person["job"] = "Engineer"
 ```
 
-### Deleting Items
+### Eliminar elementos
 
 ```python
 person = {
@@ -137,27 +137,27 @@ person = {
     "city": "Boston"
 }
 
-# del - remove item by key
+# del: quita un elemento por su clave
 del person["city"]
 print(person)  # {"name": "Alice", "age": 25}
 
-# pop() - remove and return value
+# pop(): quita el elemento y devuelve su valor
 age = person.pop("age")
 print(age)     # 25
 print(person)  # {"name": "Alice"}
 
-# pop() with default (no error if missing)
+# pop() con valor predeterminado (sin error si falta)
 email = person.pop("email", "Not found")
 print(email)   # "Not found"
 
-# clear() - remove all items
+# clear(): quita todos los elementos
 person.clear()
 print(person)  # {}
 ```
 
-## Dictionary Methods
+## Métodos de diccionarios
 
-### Getting Keys, Values, and Items
+### Obtener claves, valores y elementos
 
 ```python
 student = {
@@ -167,78 +167,78 @@ student = {
     "gpa": 3.7
 }
 
-# Get all keys
+# Obtén todas las claves
 keys = student.keys()
 print(keys)  # dict_keys(['name', 'age', 'major', 'gpa'])
 
-# Get all values
+# Obtén todos los valores
 values = student.values()
 print(values)  # dict_values(['Bob', 20, 'CS', 3.7])
 
-# Get all key-value pairs
+# Obtén todos los pares clave-valor
 items = student.items()
 print(items)  # dict_items([('name', 'Bob'), ('age', 20), ...])
 
-# Convert to lists
+# Convierte en listas
 key_list = list(student.keys())
 value_list = list(student.values())
 ```
 
-### update() - Merge Dictionaries
+### update(): combina diccionarios
 
 ```python
 person = {"name": "Alice", "age": 25}
 additional = {"city": "Boston", "job": "Engineer"}
 
-# Add all items from additional to person
+# Agrega a person todos los elementos de additional
 person.update(additional)
 print(person)
 # {"name": "Alice", "age": 25, "city": "Boston", "job": "Engineer"}
 
-# update() overwrites existing keys
+# update() sobrescribe las claves existentes
 person.update({"age": 26, "state": "MA"})
-print(person["age"])  # 26 (updated)
+print(person["age"])  # 26 (actualizado)
 ```
 
-### setdefault() - Add if Missing
+### setdefault(): agrega si falta
 
 ```python
 person = {"name": "Alice"}
 
-# Add key only if it doesn't exist
+# Agrega la clave solo si no existe
 person.setdefault("age", 25)
 print(person)  # {"name": "Alice", "age": 25}
 
-# If key exists, does nothing
+# Si la clave existe, no hace nada
 person.setdefault("age", 30)
-print(person["age"])  # Still 25, not changed!
+print(person["age"])  # ¡Sigue en 25, no cambió!
 ```
 
-## Checking Membership
+## Comprobar si algo pertenece
 
 ```python
 person = {"name": "Alice", "age": 25, "city": "Boston"}
 
-# Check if key exists
+# Comprueba si la clave existe
 if "age" in person:
     print(f"Age is {person['age']}")
 
 if "email" not in person:
     print("No email on file")
 
-# This checks KEYS, not values
-print("Alice" in person)  # False (Alice is a value, not a key)
-print("name" in person)   # True (name is a key)
+# Esto comprueba CLAVES, no valores
+print("Alice" in person)  # False (Alice es un valor, no una clave)
+print("name" in person)   # True (name es una clave)
 ```
 
-## Iterating Through Dictionaries
+## Recorrer diccionarios con bucles
 
-### Loop Through Keys
+### Recorrer las claves
 
 ```python
 person = {"name": "Alice", "age": 25, "city": "Boston"}
 
-# Default: iterate over keys
+# Lo predeterminado: recorre las claves
 for key in person:
     print(key)
 # Salida:
@@ -246,12 +246,12 @@ for key in person:
 # age
 # city
 
-# More explicit
+# Más explícito
 for key in person.keys():
     print(f"{key}: {person[key]}")
 ```
 
-### Loop Through Values
+### Recorrer los valores
 
 ```python
 person = {"name": "Alice", "age": 25, "city": "Boston"}
@@ -264,12 +264,12 @@ for value in person.values():
 # Boston
 ```
 
-### Loop Through Items (Keys AND Values)
+### Recorrer los elementos (claves Y valores)
 
 ```python
 person = {"name": "Alice", "age": 25, "city": "Boston"}
 
-# Best way to get both key and value
+# La mejor forma de obtener la clave y el valor
 for key, value in person.items():
     print(f"{key}: {value}")
 
@@ -279,12 +279,12 @@ for key, value in person.items():
 # city: Boston
 ```
 
-## Nested Dictionaries
+## Diccionarios anidados
 
-Dictionaries can contain other dictionaries:
+Los diccionarios pueden contener otros diccionarios:
 
 ```python
-# Company with departments
+# Empresa con departamentos
 company = {
     "engineering": {
         "manager": "Alice",
@@ -298,11 +298,11 @@ company = {
     }
 }
 
-# Access nested values
+# Accede a los valores anidados
 print(company["engineering"]["manager"])  # "Alice"
 print(company["marketing"]["budget"])     # 800000
 
-# Add nested dictionary
+# Agrega un diccionario anidado
 company["sales"] = {
     "manager": "Charlie",
     "employees": 30,
@@ -310,50 +310,50 @@ company["sales"] = {
 }
 ```
 
-## Lists of Dictionaries
+## Listas de diccionarios
 
-Common pattern for storing multiple records:
+Un patrón común para guardar varios registros:
 
 ```python
-# List of student records
+# Lista de registros de estudiantes
 students = [
     {"name": "Alice", "age": 20, "major": "CS", "gpa": 3.8},
     {"name": "Bob", "age": 22, "major": "Math", "gpa": 3.6},
     {"name": "Charlie", "age": 21, "major": "CS", "gpa": 3.9}
 ]
 
-# Process all students
+# Procesa todos los estudiantes
 for student in students:
     print(f"{student['name']} - GPA: {student['gpa']}")
 
-# Find specific students
+# Encuentra estudiantes concretos
 cs_students = [s for s in students if s["major"] == "CS"]
 print(f"CS students: {len(cs_students)}")
 ```
 
-## Dictionary Comprehensions
+## Diccionarios por comprensión
 
-Create dictionaries concisely:
+Crea diccionarios de forma concisa:
 
 ```python
-# Create dictionary from two lists
+# Crea un diccionario a partir de dos listas
 keys = ["name", "age", "city"]
 values = ["Alice", 25, "Boston"]
 person = {k: v for k, v in zip(keys, values)}
 print(person)  # {"name": "Alice", "age": 25, "city": "Boston"}
 
-# Create dictionary with calculation
+# Crea un diccionario con un cálculo
 squares = {x: x**2 for x in range(5)}
 print(squares)  # {0: 0, 1: 1, 2: 4, 3: 9, 4: 16}
 
-# With condition
+# Con condición
 even_squares = {x: x**2 for x in range(10) if x % 2 == 0}
 print(even_squares)  # {0: 0, 2: 4, 4: 16, 6: 36, 8: 64}
 ```
 
 ## Ejemplos prácticos
 
-### Example 1: Contact Manager
+### Ejemplo 1: gestor de contactos
 
 ```python
 contacts = {}
@@ -380,18 +380,18 @@ add_contact("Bob", "555-5678", "bob@email.com")
 find_contact("Alice")
 ```
 
-### Example 2: Word Counter
+### Ejemplo 2: contador de palabras
 
 ```python
 text = "the quick brown fox jumps over the lazy dog the fox"
 words = text.split()
 
-# Count word frequencies
+# Cuenta la frecuencia de las palabras
 word_count = {}
 for word in words:
     word_count[word] = word_count.get(word, 0) + 1
 
-# Display results
+# Muestra los resultados
 for word, count in word_count.items():
     print(f"{word}: {count}")
 
@@ -403,7 +403,7 @@ for word, count in word_count.items():
 # ...
 ```
 
-### Example 3: Gradebook
+### Ejemplo 3: libro de calificaciones
 
 ```python
 gradebook = {
@@ -412,19 +412,19 @@ gradebook = {
     "Charlie": [92, 94, 88, 90]
 }
 
-# Calculate averages
+# Calcula los promedios
 for student, grades in gradebook.items():
     average = sum(grades) / len(grades)
     print(f"{student}: {average:.1f}")
 
-# Add new grade
+# Agrega una calificación nueva
 gradebook["Alice"].append(90)
 
-# Add new student
+# Agrega un estudiante nuevo
 gradebook["Diana"] = [88, 92, 85]
 ```
 
-### Example 4: Configuration Settings
+### Ejemplo 4: ajustes de configuración
 
 ```python
 config = {
@@ -440,20 +440,20 @@ config = {
     }
 }
 
-# Access settings
+# Accede a los ajustes
 db_host = config["database"]["host"]
 debug_mode = config["app"]["debug"]
 
-# Update settings
+# Actualiza los ajustes
 config["app"]["timeout"] = 60
 ```
 
-## Common Patterns
+## Patrones comunes
 
-### Default Dictionary Pattern
+### Patrón de diccionario con valor predeterminado
 
 ```python
-# Count items using get()
+# Cuenta elementos usando get()
 categories = {}
 items = ["apple", "banana", "apple", "cherry", "banana", "apple"]
 
@@ -463,10 +463,10 @@ for item in items:
 print(categories)  # {"apple": 3, "banana": 2, "cherry": 1}
 ```
 
-### Grouping Pattern
+### Patrón de agrupación
 
 ```python
-# Group students by major
+# Agrupa a los estudiantes por carrera
 students = [
     {"name": "Alice", "major": "CS"},
     {"name": "Bob", "major": "Math"},
@@ -487,24 +487,24 @@ print(by_major)
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI combines and updates dictionaries in one line.
+**Qué hacen aquí las herramientas de IA.** La IA combina y actualiza diccionarios en una sola línea.
 
-**What you need to know to check them.** Keys are unique, so merging two dictionaries silently replaces values; `.get()` with a default avoids `KeyError`.
+**Lo que necesitas saber para revisarlas.** Las claves son únicas, así que combinar dos diccionarios reemplaza valores sin avisar; `.get()` con un valor predeterminado evita el `KeyError`.
 
-**Try it.** Ask an AI to combine two dictionaries of checkouts per branch. Does it add the counts together, or does one dictionary overwrite the other? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA que combine dos diccionarios de préstamos por sucursal. ¿Suma las cuentas, o uno de los diccionarios sobrescribe al otro? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **Dictionaries** - Key-value pairs for associative data  
-✅ **Keys** - Must be unique and immutable  
-✅ **Values** - Can be any type  
-✅ **.get()** - Safe access with defaults  
-✅ **Methods** - keys(), values(), items(), update(), pop()  
-✅ **Iteration** - Loop through keys, values, or items  
-✅ **Nesting** - Dictionaries can contain dictionaries  
-✅ **Real-world use** - Contacts, configs, data records  
+✅ **Diccionarios**: pares clave-valor para datos asociativos  
+✅ **Claves**: deben ser únicas e inmutables  
+✅ **Valores**: pueden ser de cualquier tipo  
+✅ **.get()**: acceso seguro con valores predeterminados  
+✅ **Métodos**: keys(), values(), items(), update(), pop()  
+✅ **Recorrido**: con bucles sobre claves, valores o elementos  
+✅ **Anidamiento**: los diccionarios pueden contener diccionarios  
+✅ **Uso en el mundo real**: contactos, configuraciones, registros de datos  
 
 ---
 
-**Next:** Practice with exercises!
+**Siguiente:** ¡practica con los ejercicios!

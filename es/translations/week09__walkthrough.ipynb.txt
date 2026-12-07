@@ -1,0 +1,85 @@
+### 1 d6f0ad64
+# Recorrido guiado de la semana 9: de un CSV a un informe
+
+### 2 a053d747
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week09/walkthrough.ipynb)
+
+### 3 f4f0e5bf
+**Tema:** leer y escribir archivos, la sentencia with, CSV, manejo de errores
+
+### 4 e48172f0
+Los datos viven en archivos. Vamos a escribir uno, volver a leerlo, manejar el caso en que no exista y convertirlo en un informe impreso: el recorrido completo de ida y vuelta, con el módulo `csv` encargándose de las partes delicadas.
+
+### 6 f2968c9c
+## Paso 1: escribir un archivo de texto
+
+### 7 fb0fca6d
+`with open(...)` abre el archivo y lo cierra por ti, aunque algo salga mal
+entre medias. Úsalo siempre.
+
+### 8 335a1878
+## Paso 2: volver a leerlo
+
+### 9 df7df349
+Tres formas: todo de una vez, línea por línea como lista, o recorriéndolo. La tercera
+suele ser la mejor: no carga el archivo completo en la memoria.
+
+### 10 59603895
+## Paso 3: los modos importan; 'w' destruye
+
+### 11 66680c73
+`'w'` deja el archivo vacío antes de escribir. `'a'` agrega al final. Equivocarse en
+esto es la forma en que la gente pierde datos.
+
+### 12 3b1bad89
+## Paso 4: escribe un CSV como se debe
+
+### 13 c25f49df
+*Podrías* unir los valores con comas tú mismo. No lo hagas: en cuanto un título
+contenga una coma, tu archivo se rompe. El módulo `csv` se encarga de las comillas.
+
+### 14 ba2ef0cd
+## Paso 5: vuelve a leer un CSV
+
+### 15 d1c5dd47
+`csv.reader` te da una lista por fila. Recuerda que la fila de encabezado es solo otra
+fila: sáltatela con `next()`.
+
+### 16 b928f574
+## Paso 6: DictReader suele ser más cómodo
+
+### 17 fca9c244
+Usa la fila de encabezado para darte un diccionario por registro, así te refieres a las
+columnas por su nombre en lugar de contar posiciones.
+
+### 18 50bcf6ab
+## Paso 7: todo lo que viene de un archivo es una cadena
+
+### 19 9120e7b8
+`record['loans']` es `'42'`, no `42`. Conviértelo antes de calcular.
+
+### 20 fb9b5984
+## Paso 8: maneja el caso de que el archivo no exista
+
+### 21 d1ec3809
+Los archivos se pierden, cambian de nombre o están en la carpeta equivocada. Di qué debe pasar
+en lugar de dejar que el programa se caiga.
+
+### 24 9d5b375a
+Lee los datos, calcula, escribe un archivo de informe y luego muéstralo. Esa es la forma de
+una cantidad enorme de trabajo real.
+
+### 25 a80ba036
+Semana 9: entra un CSV, sale un informe
+
+### 28 6773552e
+**1.** Agrega a `circulation.csv` una fila con un título que contenga una coma. Vuelve a leerlo con `csv.DictReader`: el módulo maneja las comillas por ti.
+
+### 29 854a6eef
+**2.** Cambia `load` para que se salte cualquier fila donde `loans` no sea un número, en lugar de rendirse con todo el archivo.
+
+### 30 5e6ca4d3
+**3.** Escribe el informe como CSV en lugar de texto plano, con una columna `rank`.
+
+### 31 ac1b3ddf
+**4.** Abre `circulation_report.txt` en un editor de texto para confirmar que de verdad está en el disco.

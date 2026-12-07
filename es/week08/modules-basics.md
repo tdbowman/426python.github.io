@@ -1,11 +1,11 @@
-# Python Modules
+# Módulos de Python
 
-## What Are Modules?
+## ¿Qué son los módulos?
 
-A module is simply a Python file (`.py`) containing functions, variables, and classes. Modules let you organize code and reuse it across projects.
+Un módulo es simplemente un archivo de Python (`.py`) que contiene funciones, variables y clases. Los módulos te permiten organizar el código y reutilizarlo en distintos proyectos.
 
 ```python
-# This entire file could be a module!
+# ¡Todo este archivo podría ser un módulo!
 # my_module.py
 
 def greet(name):
@@ -17,77 +17,77 @@ def circle_area(radius):
     return PI * radius ** 2
 ```
 
-## Importing Modules
+## Importar módulos
 
-### Basic Import
+### Importación básica
 
 ```python
-# Import entire module
+# Importa el módulo completo
 import math
 
-# Use module.function()
+# Usa module.function()
 result = math.sqrt(16)
 print(result)  # 4.0
 
 print(math.pi)  # 3.141592653589793
 ```
 
-### From Import
+### from … import
 
 ```python
-# Import specific items
+# Importa elementos concretos
 from math import sqrt, pi
 
-# Use directly without module name
+# Úsalos directamente, sin el nombre del módulo
 result = sqrt(16)
 print(result)  # 4.0
 print(pi)      # 3.141592653589793
 ```
 
-### Import with Alias
+### Importar con un alias
 
 ```python
-# Give module a shorter name
+# Dale al módulo un nombre más corto
 import datetime as dt
 
 now = dt.datetime.now()
 print(now)
 
-# Or for specific imports
+# O para importaciones concretas
 from datetime import datetime as DateTime
 now = DateTime.now()
 ```
 
-### Import Everything (Not Recommended!)
+### Importar todo (¡no se recomienda!)
 
 ```python
-# Import all items
+# Importa todos los elementos
 from math import *
 
-# Can use everything without prefix
+# Puedes usarlo todo sin prefijo
 print(sqrt(16))  # 4.0
 print(pi)        # 3.141592653589793
 
-# BUT: Can cause name conflicts!
+# PERO: ¡puede causar choques de nombres!
 ```
 
 ```{warning}
-**Avoid `from module import *`**  
-It's unclear what names you're importing and can overwrite your variables!
+**Evita `from module import *`**  
+No queda claro qué nombres importas, ¡y puede sobrescribir tus variables!
 ```
 
-## Popular Standard Library Modules
+## Módulos populares de la biblioteca estándar
 
-### math - Mathematical Functions
+### math: funciones matemáticas
 
 ```python
 import math
 
-# Constants
+# Constantes
 print(math.pi)     # 3.141592653589793
 print(math.e)      # 2.718281828459045
 
-# Functions
+# Funciones
 print(math.sqrt(16))      # 4.0
 print(math.ceil(4.3))     # 5
 print(math.floor(4.7))    # 4
@@ -96,98 +96,98 @@ print(math.sin(math.pi/2))  # 1.0
 print(math.log(10))       # 2.302585092994046
 ```
 
-### random - Random Numbers
+### random: números aleatorios
 
 ```python
 import random
 
-# Random float between 0 and 1
+# Número de punto flotante aleatorio entre 0 y 1
 print(random.random())
 
-# Random integer in range
-print(random.randint(1, 10))  # 1 to 10 inclusive
+# Entero aleatorio dentro de un rango
+print(random.randint(1, 10))  # de 1 a 10, ambos incluidos
 
-# Random choice from list
+# Elección aleatoria de una lista
 colors = ["red", "green", "blue"]
 print(random.choice(colors))
 
-# Shuffle a list
+# Baraja una lista
 cards = [1, 2, 3, 4, 5]
 random.shuffle(cards)
 print(cards)
 
-# Random sample (multiple choices)
+# Muestra aleatoria (varias elecciones)
 print(random.sample([1, 2, 3, 4, 5], 3))
 ```
 
-### datetime - Dates and Times
+### datetime: fechas y horas
 
 ```python
 from datetime import datetime, date, timedelta
 
-# Current date and time
+# Fecha y hora actuales
 now = datetime.now()
 print(now)  # 2024-12-21 14:30:45.123456
 
-# Current date only
+# Solo la fecha actual
 today = date.today()
 print(today)  # 2024-12-21
 
-# Create specific date
+# Crea una fecha concreta
 birthday = date(1990, 5, 15)
 print(birthday)
 
-# Date arithmetic
+# Aritmética de fechas
 tomorrow = today + timedelta(days=1)
 next_week = today + timedelta(weeks=1)
 
-# Formatting
+# Formato
 print(now.strftime("%Y-%m-%d"))  # 2024-12-21
 print(now.strftime("%B %d, %Y"))  # December 21, 2024
 ```
 
-### os - Operating System Interface
+### os: interfaz con el sistema operativo
 
 ```python
 import os
 
-# Current directory
+# Carpeta actual
 print(os.getcwd())
 
-# List files in directory
+# Lista los archivos de la carpeta
 print(os.listdir('.'))
 
-# Check if file exists
+# Comprueba si un archivo existe
 print(os.path.exists('myfile.txt'))
 
-# Join paths (works on any OS)
+# Une rutas (funciona en cualquier sistema operativo)
 path = os.path.join('folder', 'subfolder', 'file.txt')
 
-# Get file info
+# Obtén información del archivo
 # size = os.path.getsize('myfile.txt')
 ```
 
-### sys - System-Specific Parameters
+### sys: parámetros propios del sistema
 
 ```python
 import sys
 
-# Python version
+# Versión de Python
 print(sys.version)
 
-# Command line arguments
+# Argumentos de la línea de comandos
 print(sys.argv)
 
-# Exit program
+# Termina el programa
 # sys.exit()
 
-# Module search path
+# Ruta de búsqueda de módulos
 print(sys.path)
 ```
 
-## Creating Your Own Modules
+## Crear tus propios módulos
 
-### Step 1: Create a Module File
+### Paso 1: crea un archivo de módulo
 
 ```python
 # my_utils.py
@@ -200,14 +200,14 @@ def add(a, b):
     """Add two numbers."""
     return a + b
 
-# Module-level variable
+# Variable a nivel de módulo
 VERSION = "1.0"
 ```
 
-### Step 2: Import and Use It
+### Paso 2: impórtalo y úsalo
 
 ```python
-# main.py (in same directory)
+# main.py (en la misma carpeta)
 
 import my_utils
 
@@ -222,7 +222,7 @@ print(my_utils.VERSION)  # "1.0"
 
 ### if __name__ == "__main__"
 
-This lets code run only when file is executed directly:
+Esto permite que cierto código se ejecute solo cuando el archivo se ejecuta directamente:
 
 ```python
 # my_module.py
@@ -230,67 +230,67 @@ This lets code run only when file is executed directly:
 def greet(name):
     return f"Hello, {name}!"
 
-# This runs only if file is executed directly
+# Esto se ejecuta solo si el archivo se ejecuta directamente
 if __name__ == "__main__":
     print("Running module directly")
     print(greet("Test"))
     
-# When imported, only functions are available
+# Al importarlo, solo están disponibles las funciones
 ```
 
 ```python
-# When you run: python my_module.py
-# Output: Running module directly
+# Cuando ejecutas: python my_module.py
+# Salida: Running module directly
 #         Hello, Test!
 
-# When you import: import my_module
-# No output! Only functions available.
+# Cuando importas: import my_module
+# ¡Sin salida! Solo las funciones disponibles.
 ```
 
-## Useful Functions for Modules
+## Funciones útiles para los módulos
 
-### dir() - List Module Contents
+### dir(): lista el contenido de un módulo
 
 ```python
 import math
 
-# See what's in the module
+# Mira qué hay en el módulo
 print(dir(math))
-# ['__doc__', '__name__', 'acos', 'asin', 'atan', 'ceil', 
-#  'cos', 'e', 'exp', 'floor', 'log', 'pi', 'pow', 'sin', 
+# ['__doc__', '__name__', 'acos', 'asin', 'atan', 'ceil',
+#  'cos', 'e', 'exp', 'floor', 'log', 'pi', 'pow', 'sin',
 #  'sqrt', 'tan', ...]
 ```
 
-### help() - Get Documentation
+### help(): obtén la documentación
 
 ```python
 import math
 
-# Get help on module
+# Ayuda sobre el módulo
 help(math)
 
-# Get help on specific function
+# Ayuda sobre una función concreta
 help(math.sqrt)
 ```
 
-## Module Search Path
+## Ruta de búsqueda de módulos
 
-Python looks for modules in specific locations:
+Python busca los módulos en lugares concretos:
 
 ```python
 import sys
 print(sys.path)
 
-# Typical order:
-# 1. Current directory
-# 2. PYTHONPATH environment variable
-# 3. Standard library directories
-# 4. Site-packages (third-party modules)
+# Orden habitual:
+# 1. La carpeta actual
+# 2. La variable de entorno PYTHONPATH
+# 3. Las carpetas de la biblioteca estándar
+# 4. site-packages (módulos de terceros)
 ```
 
-## Packages
+## Paquetes
 
-Packages are folders containing modules with a special `__init__.py` file:
+Los paquetes son carpetas que contienen módulos y un archivo especial `__init__.py`:
 
 ```
 my_package/
@@ -303,12 +303,12 @@ my_package/
 ```
 
 ```python
-# Import from package
+# Importa desde un paquete
 from my_package import module1
 from my_package.subpackage import module3
 ```
 
-## Practical Example: Utility Module
+## Ejemplo práctico: un módulo de utilidades
 
 ```python
 # utils.py
@@ -320,7 +320,7 @@ def random_date(start_year, end_year):
     """Generate random date between years."""
     year = random.randint(start_year, end_year)
     month = random.randint(1, 12)
-    day = random.randint(1, 28)  # Keep it simple
+    day = random.randint(1, 28)  # Mantenlo sencillo
     return datetime.date(year, month, day)
 
 def format_currency(amount):
@@ -332,7 +332,7 @@ def validate_email(email):
     return "@" in email and "." in email
 
 if __name__ == "__main__":
-    # Test functions
+    # Prueba las funciones
     print(random_date(2020, 2024))
     print(format_currency(1234.5))
     print(validate_email("user@example.com"))
@@ -355,22 +355,22 @@ if utils.validate_email("test@example.com"):
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI suggests packages to install, and sometimes names packages that don't exist. Attackers publish fake packages with those invented names.
+**Qué hacen aquí las herramientas de IA.** La IA sugiere paquetes para instalar y a veces nombra paquetes que no existen. Hay atacantes que publican paquetes falsos con esos nombres inventados.
 
-**What you need to know to check them.** The difference between the standard library and third-party packages, and how to check a package on [pypi.org](https://pypi.org) before you `pip install` it.
+**Lo que necesitas saber para revisarlas.** La diferencia entre la biblioteca estándar y los paquetes de terceros, y cómo revisar un paquete en [pypi.org](https://pypi.org) antes de instalarlo con `pip install`.
 
-**Try it.** Ask an AI which package to use to read Excel files. Look each suggestion up on pypi.org first: does it exist, who maintains it, and when was it last updated? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pregúntale a una IA qué paquete usar para leer archivos de Excel. Busca primero cada sugerencia en pypi.org: ¿existe, quién lo mantiene y cuándo se actualizó por última vez? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **Modules** - Organize code into reusable files  
-✅ **import** - Load modules into your program  
-✅ **Standard library** - Vast collection of built-in modules  
-✅ **Create modules** - Any .py file is a module  
-✅ **`__name__ == "__main__"`** - Code for direct execution  
-✅ **Packages** - Organize related modules  
+✅ **Módulos**: organizan el código en archivos reutilizables  
+✅ **import**: carga módulos en tu programa  
+✅ **Biblioteca estándar**: una enorme colección de módulos integrados  
+✅ **Crear módulos**: cualquier archivo .py es un módulo  
+✅ **`__name__ == "__main__"`**: código para ejecución directa  
+✅ **Paquetes**: organizan módulos relacionados  
 
 ---
 
-**Next:** Work with file operations in Week 9!
+**Siguiente:** ¡trabaja con archivos en la semana 9!

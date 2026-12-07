@@ -1,79 +1,79 @@
-# Week 12: Object-Oriented Programming (OOP)
+# Semana 12: Programación orientada a objetos (POO)
 
 ## Descripción general
 
-Welcome to Week 12! Object-Oriented Programming (OOP) is a powerful programming paradigm that lets you organize code around objects and classes.
+¡Te damos la bienvenida a la semana 12! La programación orientada a objetos (POO) es un paradigma de programación potente que te permite organizar el código en torno a objetos y clases.
 
-## Watch: Classes & Objects
+## Mira: clases y objetos
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week12.html
 :width: 100%
 :label: week12-animation
 
-**Week 12 animation (1:00).** From dictionaries to blueprints: data and behavior together. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 12 (1:00).** De los diccionarios a los planos: datos y comportamiento juntos. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**A dict as a record**
+**Un dict como registro**
 
-- So far, a book has been a dictionary.
-- Simple and flexible.
-- Now a typo: lons instead of loans.
-- No error! The dictionary just adds a new key. loans is still 42, and the bug hides. Nothing says what a book must contain.
+- Hasta ahora, un libro ha sido un diccionario.
+- Sencillo y flexible.
+- Ahora, un error de dedo: lons en lugar de loans.
+- ¡Ningún error! El diccionario simplemente agrega una clave nueva. loans sigue en 42, y el error se esconde. Nada dice qué debe contener un libro.
 
-**A class as a blueprint**
+**Una clase como plano**
 
-- A class is a blueprint. Book defines what every book has (title, on_shelf) and what it can do (check_out), all in one place.
+- Una clase es un plano. Book define lo que tiene todo libro (title, on_shelf) y lo que puede hacer (check_out), todo en un solo lugar.
 
-**Make objects**
+**Crea objetos**
 
-- `Book("Dune")` creates an object and runs `__init__`. self is the new object, so self.title = title stores 'Dune' on it.
-- beloved is a second object from the same blueprint, with its own separate data.
-- `dune.check_out()` runs the method with self = dune, so only dune's on_shelf becomes False.
-- beloved is untouched. Each object keeps its own state.
+- `Book("Dune")` crea un objeto y ejecuta `__init__`. self es el objeto nuevo, así que self.title = title guarda 'Dune' en él.
+- beloved es un segundo objeto del mismo plano, con sus propios datos aparte.
+- `dune.check_out()` ejecuta el método con self = dune, así que solo el on_shelf de dune pasa a False.
+- beloved no se toca. Cada objeto conserva su propio estado.
 
-**Key idea:** A class is a blueprint. Each object has its own state. `__init__` sets an object's starting attributes, self means “this particular object,” and a method like `check_out()` changes only the object it's called on.
+**Idea clave:** una clase es un plano. Cada objeto tiene su propio estado. `__init__` pone los atributos iniciales de un objeto, self significa "este objeto en particular" y un método como `check_out()` cambia solo el objeto sobre el que se llama.
 :::
 
 ## Objetivos de aprendizaje
 
-- Understand OOP concepts (classes, objects, inheritance)
-- Create classes and objects
-- Use attributes and methods
-- Understand `__init__` and `self`
-- Implement inheritance
-- Use encapsulation principles
-- Apply OOP to real problems
+- Comprender los conceptos de la POO (clases, objetos, herencia)
+- Crear clases y objetos
+- Usar atributos y métodos
+- Comprender `__init__` y `self`
+- Implementar la herencia
+- Usar los principios del encapsulamiento
+- Aplicar la POO a problemas reales
 
 ## Temas
 
-1. **Classes and Objects**
-   - What are classes?
-   - Creating classes
-   - Instantiating objects
-   - Class vs instance
+1. **Clases y objetos**
+   - ¿Qué son las clases?
+   - Crear clases
+   - Crear instancias de objetos
+   - Clase frente a instancia
 
-2. **Attributes and Methods**
-   - Instance attributes
-   - Class attributes
-   - Instance methods
-   - `__init__` constructor
+2. **Atributos y métodos**
+   - Atributos de instancia
+   - Atributos de clase
+   - Métodos de instancia
+   - El constructor `__init__`
 
-3. **Special Methods**
-   - `__str__` and `__repr__`
+3. **Métodos especiales**
+   - `__str__` y `__repr__`
    - `__len__`, `__eq__`
-   - Magic methods
+   - Métodos mágicos
 
-4. **Inheritance**
-   - Parent and child classes
-   - Overriding methods
-   - `super()` function
-   - Multiple inheritance
+4. **Herencia**
+   - Clases padre e hija
+   - Sobrescribir métodos
+   - La función `super()`
+   - Herencia múltiple
 
-5. **Encapsulation**
-   - Private attributes
-   - Getter and setter methods
-   - Property decorators
+5. **Encapsulamiento**
+   - Atributos privados
+   - Métodos getter y setter
+   - Decoradores de propiedades
 
 ## Tareas de esta semana
 
@@ -81,48 +81,48 @@ Welcome to Week 12! Object-Oriented Programming (OOP) is a powerful programming 
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Weekly Discussion** - Participate in forum
+- **Discusión semanal**: participa en el foro
 
 ## Lecturas
 
-**Required:**
-- TBD
+**Obligatorias:**
+- Por definir
 
 ---
 
-## OOP Quick Guide
+## Guía rápida de POO
 
-### Creating a Class
+### Crear una clase
 
 ```python
 class Dog:
-    # Class attribute
+    # Atributo de clase
     species = "Canis familiaris"
     
     # Constructor
     def __init__(self, name, age):
-        # Instance attributes
+        # Atributos de instancia
         self.name = name
         self.age = age
     
-    # Instance method
+    # Método de instancia
     def bark(self):
         return f"{self.name} says Woof!"
     
     def description(self):
         return f"{self.name} is {self.age} years old"
 
-# Create objects
+# Crea objetos
 buddy = Dog("Buddy", 3)
 max_dog = Dog("Max", 5)
 
-# Use methods
+# Usa los métodos
 print(buddy.bark())  # "Buddy says Woof!"
 print(buddy.description())  # "Buddy is 3 years old"
 print(buddy.species)  # "Canis familiaris"
 ```
 
-### The __str__ Method
+### El método __str__
 
 ```python
 class Book:
@@ -138,7 +138,7 @@ book = Book("1984", "George Orwell", 1949)
 print(book)  # '1984' by George Orwell (1949)
 ```
 
-### Inheritance
+### Herencia
 
 ```python
 class Animal:
@@ -163,7 +163,7 @@ print(dog.speak())  # "Buddy says Woof!"
 print(cat.speak())  # "Whiskers says Meow!"
 ```
 
-### Using super()
+### Usar super()
 
 ```python
 class Vehicle:
@@ -187,7 +187,7 @@ car = Car("Toyota", "Camry", 4)
 print(car.info())  # "Toyota Camry with 4 doors"
 ```
 
-### Practical Example: Bank Account
+### Ejemplo práctico: una cuenta bancaria
 
 ```python
 class BankAccount:
@@ -224,7 +224,7 @@ print(account)  # "Account(Alice): $1300.00"
 print(f"Balance: ${account.get_balance()}")
 ```
 
-### Encapsulation with Properties
+### Encapsulamiento con propiedades
 
 ```python
 class Temperature:
@@ -258,30 +258,30 @@ temp.fahrenheit = 86
 print(temp.celsius)     # 30.0
 ```
 
-## When to Use OOP
+## Cuándo usar la POO
 
-Use classes when:
-- You have data with related behaviors
-- You need multiple instances of something
-- You want to organize complex code
-- You're modeling real-world entities
+Usa clases cuando:
+- Tienes datos con comportamientos relacionados
+- Necesitas varias instancias de algo
+- Quieres organizar código complejo
+- Modelas entidades del mundo real
 
-Examples:
-- User accounts
-- Products in inventory
-- Game characters
-- Database records
-- UI components
+Ejemplos:
+- Cuentas de usuario
+- Productos de un inventario
+- Personajes de un juego
+- Registros de una base de datos
+- Componentes de una interfaz
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI generates classes quickly, sometimes more than you need. Knowing what objects are for is how you judge whether a class helps. This week's chapters end with an **AI check**.
+La IA genera clases rápidamente, a veces más de las que necesitas. Saber para qué sirven los objetos es la forma de juzgar si una clase ayuda. Los capítulos de esta semana terminan con una **comprobación de IA**.
 
 ## Resumen
 
-✅ **Classes** - Blueprints for objects  
-✅ **Objects** - Instances of classes  
-✅ **`__init__`** - Constructor method  
-✅ **self** - Reference to current instance  
-✅ **Inheritance** - Reuse and extend classes  
-✅ **Encapsulation** - Hide implementation details  
+✅ **Clases**: planos para crear objetos  
+✅ **Objetos**: instancias de las clases  
+✅ **`__init__`**: el método constructor  
+✅ **self**: referencia a la instancia actual  
+✅ **Herencia**: reutiliza y amplía clases  
+✅ **Encapsulamiento**: oculta los detalles de la implementación  

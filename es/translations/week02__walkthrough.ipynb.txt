@@ -1,0 +1,105 @@
+### 1 70ce8118
+# Recorrido guiado de la semana 2: una calculadora de multas por retraso
+
+### 2 e18739db
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week02/walkthrough.ipynb)
+
+### 3 27b8726c
+**Tema:** tipos de datos, operadores, conversión de tipos, condicionales
+
+### 4 2d9ba614
+Una biblioteca cobra una multa diaria por los materiales vencidos, hasta un tope. Esa sola oración necesita números, decimales, comparaciones y una decisión: justo el material de esta semana.
+
+### 6 9a833463
+## Paso 1: cuatro tipos que usarás todo el tiempo
+
+### 7 3c13d09c
+`int` números enteros · `float` decimales · `str` texto · `bool` True/False.
+
+### 8 ccea93ea
+`type()` te dice cuál tienes. Cuando algo se comporta de forma rara, es lo
+primero que debes revisar.
+
+### 9 46f8ab7c
+int
+
+### 10 685e8036
+float
+
+### 11 3442496b
+str
+
+### 12 5039d155
+bool
+
+### 13 7d9441b3
+## Paso 2: aritmética
+
+### 14 cac35ced
+Los operadores de siempre, más dos que vale la pena conocer: `//`, la división entera
+(descarta el resto), y `%`, el módulo (te da *solo* el resto).
+
+### 15 573de64d
+## Paso 3: mezclar tipos
+
+### 16 46904f46
+Python suma sin problema un int y un float. Lo que *no* hace es sumar un número y una
+cadena, y el mensaje de error explica claramente por qué.
+
+### 17 6f6c59eb
+bien: int + float
+
+### 18 fca30494
+Quita el comentario de esta línea para ver el error:
+
+### 19 3ef7131e
+print("Fine: " + 3.00)
+
+### 20 7afbaeae
+primero convierte, luego une
+
+### 21 e36579ce
+o simplemente usa una f-string
+
+### 22 48931813
+## Paso 4: las comparaciones producen booleanos
+
+### 23 e4bba80e
+Toda comparación da `True` o `False`. Esa es la materia prima de cada decisión que
+toma un programa.
+
+### 24 de34d78f
+== hace una pregunta; = hace una asignación
+
+### 25 e5258156
+## Paso 5: toma una decisión con if / elif / else
+
+### 26 6035005f
+En Python la indentación no es decoración: es la forma en que el lenguaje sabe qué
+va dentro del `if`.
+
+### 27 b40fc89f
+## Paso 6: ponle un tope a la multa
+
+### 28 e9bd5046
+Las políticas reales tienen límites. `min()` te da el menor de dos valores, una forma
+elegante de aplicar un tope sin otro `if`.
+
+### 31 4b78ab08
+`:.2f` dentro de una f-string significa "con formato decimal de dos cifras", que es
+como siempre debe verse el dinero.
+
+### 32 ec57c346
+Semana 2: calculadora de multas por retraso
+
+### 35 30502fe1
+**1.** Pon `days_overdue = 0` y vuelve a ejecutar. Luego prueba con un número negativo. ¿El mensaje sigue teniendo sentido?
+
+### 36 0c072c5a
+**2.** Cambia `is_reference` a `True`. ¿Qué rama se ejecuta, y por qué la multa ni siquiera se calcula?
+
+### 37 7a6b6930
+**3.** Sube `max_fine` a 25.00 y encuentra a partir de cuántos días empieza a aplicarse el tope.
+
+### 38 961a7b76
+**4.** Agrega una variable `borrower_type` y dales a los estudiantes una `daily_rate` más baja que al público general.

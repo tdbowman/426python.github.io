@@ -1,0 +1,276 @@
+### 1 bc260b21
+# Fundamentos de la sintaxis de Python
+
+### 2 8c2aa816
+## ¿Qué es la sintaxis?
+
+### 3 1a689930
+La **sintaxis** es el conjunto de reglas que definen cómo se escribe y se interpreta un programa de Python. Igual que la gramática en los idiomas humanos, la sintaxis de programación determina qué código es "correcto".
+
+### 4 f80cf5ed
+Piénsalo así:
+- **Español**: "Estoy aprendiendo Python" (gramática correcta)
+- **Español**: "Python aprendiendo estoy" (gramática incorrecta, aunque quizá se entienda)
+- **Python**: ¡el código debe seguir las reglas de sintaxis al pie de la letra o no se ejecuta en absoluto!
+
+### 5 42f0106b
+## La indentación: la regla especial de Python
+
+### 6 6f16b1be
+Python usa la **indentación** (espacios o tabulaciones al principio de las líneas) para definir los bloques de código. Esto es propio de Python: la mayoría de los demás lenguajes usan llaves `{}` o palabras clave.
+
+### 7 34acc90b
+### Por qué importa la indentación
+
+### 8 9f56ceb7
+En Python, la indentación **no** es solo para que se lea mejor: es **obligatoria** para que el código se ejecute. La indentación le dice a Python qué líneas de código van juntas.
+
+### 9 680339e5
+### Indentación correcta
+
+### 11 c176c306
+Five is greater than two!
+
+### 12 61ab0c45
+En este ejemplo:
+- La sentencia `if` termina con dos puntos `:`
+- La sentencia `print()` está **indentada** (desplazada a la derecha con una tabulación o espacios)
+- Esa indentación le dice a Python: "Ejecuta este print SOLO si la condición es True"
+
+### 13 a64d53b8
+### Indentación incorrecta: ¡error!
+
+### 14 47725ff5
+**Error:**
+
+### 15 d9abd170
+IndentationError: expected an indented block
+
+### 16 99569177
+Sin indentación, Python no sabe que la sentencia `print()` debe ejecutarse como parte del bloque `if`. ¡El propio mensaje de error nos dice qué está mal!
+
+### 17 9466ef27
+### ¿Cuánta indentación?
+
+### 18 04d22e18
+El estándar de la comunidad de Python (PEP 8) recomienda **4 espacios** por cada nivel de indentación. Sin embargo:
+- Puedes usar tabulaciones O espacios
+- Debes ser **constante**: ¡no mezcles tabulaciones y espacios!
+- La mayoría de los editores (incluido Jupyter) usan 4 espacios automáticamente cuando presionas Tab
+
+### 19 f5bc1b9e
+### Ejemplo: varios niveles de indentación
+
+### 20 6b8f7e90
+Fíjate en que hay **dos niveles** de indentación:
+1. El código dentro del primer `if` está indentado una vez
+2. El código dentro del `if`/`else` anidado está indentado dos veces
+
+### 21 73e3b332
+## Bloques de código
+
+### 22 d5dcfe4a
+Un **bloque de código** es un grupo de sentencias que se trata como una sola unidad. En Python, los bloques de código se definen con:
+
+### 23 a085cd94
+1. **Dos puntos `:` al final de la línea anterior**
+2. **La indentación de todas las líneas del bloque**
+
+### 24 a6e0ecb4
+### Bloques de código comunes
+
+### 25 3b2a8f9d
+Usarás bloques de código indentados para:
+- Sentencias `if`/`elif`/`else` (pronto aprenderemos más sobre ellas)
+- Bucles `for` (llegan en la semana 5)
+- Bucles `while` (llegan en la semana 5)
+- Funciones (llegan en la semana 4)
+- Clases (tema avanzado)
+
+### 26 0819b6dc
+## Saltos de línea y continuación
+
+### 27 e7ed032e
+### Una sentencia por línea
+
+### 28 41479425
+Normalmente, cada sentencia de Python va en su propia línea:
+
+### 29 a4be1d53
+### Líneas largas
+
+### 30 c43d811e
+Si una línea es demasiado larga, puedes dividirla con una barra invertida `\`:
+
+### 31 90bef7ad
+O, si estás dentro de paréntesis, corchetes o llaves, Python permite los saltos de línea automáticamente:
+
+### 32 5fe8013f
+### Pauta de PEP 8
+
+### 33 65941049
+**Longitud máxima de línea:** PEP 8 recomienda que las líneas tengan menos de 79 caracteres. Así el código se lee mejor, sobre todo cuando ves varios archivos uno al lado del otro.
+
+### 34 63c2ed53
+## Comentarios: documentar tu código
+
+### 35 05376a27
+Los comentarios son notas en tu código que Python ignora. Son para las personas que lo leen (¡incluido tu yo del futuro!).
+
+### 36 f618023f
+### Comentarios de una línea
+
+### 37 fa2f4fd8
+Usa el símbolo `#`:
+
+### 38 7c0407e2
+Esto es un comentario
+
+### 39 0aec195a
+Esto también es un comentario
+
+### 40 2d74bd43
+Python ignora todo lo que va después de `#` en esa línea.
+
+### 41 3144f5e9
+### Comentarios de varias líneas
+
+### 42 435d5c11
+Python no tiene comentarios de varias líneas oficiales, pero hay dos opciones:
+
+### 43 bf25ed54
+**Opción 1: varios comentarios de una línea**
+
+### 44 1f7f5012
+Este es un comentario más largo
+
+### 45 62fbb13d
+que ocupa varias líneas
+
+### 46 f1cd2407
+para explicaciones detalladas
+
+### 47 de236627
+**Opción 2: una cadena de varias líneas (no es oficialmente un comentario)**
+
+### 48 4855806d
+### Cuándo usar comentarios
+
+### 49 0711c409
+Los buenos comentarios explican el PORQUÉ, no el QUÉ
+
+### 50 ee63e72d
+Malo: el comentario solo repite el código
+
+### 51 2c83f74a
+Bueno: se incrementa por cada nuevo registro
+
+### 52 18ed7cd2
+**Buenas prácticas:**
+- Explica la lógica complicada
+- Documenta los supuestos
+- Anota por qué tomaste ciertas decisiones
+- Describe el propósito de cada sección del código
+- **No** te limites a repetir lo que el código hace a simple vista
+
+### 53 ff52c818
+## Errores de sintaxis comunes
+
+### 54 c6aa996d
+### 1. Faltan los dos puntos
+
+### 55 f079aa29
+ERROR:
+
+### 56 37a23cda
+CORRECTO:
+
+### 57 6c02323c
+### 2. Indentación inconsistente
+
+### 59 eeb81ea6
+¡Espacios de más!
+
+### 61 7b177603
+### 3. Faltan comillas
+
+### 64 56ab3f61
+### 4. Paréntesis sin cerrar
+
+### 67 77e15e07
+## Leer los mensajes de error
+
+### 68 4fefdb6f
+Cuando cometes un error de sintaxis, Python te da información útil:
+
+### 69 a6dd1d10
+  File "<ipython-input-7>", line 2
+    print("Five is greater than two!")
+        ^
+IndentationError: expected an indented block
+
+### 70 3552cac7
+Esto te dice:
+- **Dónde**: en la línea 2
+- **Qué**: el problema está en la indentación
+- **Por qué**: Python esperaba un bloque indentado y no lo encontró
+
+### 71 5e9042ad
+**¡Los mensajes de error son tus amigos!** Léelos con atención: normalmente te dicen exactamente qué está mal y dónde buscar.
+
+### 72 8b59478f
+## Práctica: encuentra los errores de sintaxis
+
+### 73 7d3f8458
+¿Puedes encontrar los errores en este código?
+
+### 74 ce201132
+<details>
+<summary>Haz clic para ver las respuestas</summary>
+
+### 75 7df86b7f
+**Errores:**
+1. Línea 1: falta la comilla de cierre después de "Alice"
+2. Línea 3: faltan los dos puntos `:` después de la condición del if
+3. Línea 5: faltan los paréntesis alrededor de `"Can vote"` en la función print
+
+### 76 071c2887
+**Código corregido:**
+
+### 77 ce8d4ca1
+</details>
+
+### 79 466666fe
+**Qué hacen aquí las herramientas de IA.** La IA casi siempre escribe código con la sintaxis correcta, y puede explicar cualquier mensaje de error que le pegues.
+
+### 80 8ee09683
+**Lo que necesitas saber para revisarlas.** Cómo leer tú mismo un mensaje de error: el número de línea, el tipo de error y lo que significan para Python la indentación, los dos puntos y las comillas.
+
+### 81 f0a1c365
+**Pruébalo.** Elige uno de los ejemplos de error de esta página. Lee el mensaje de error y corrígelo tú primero; luego pídele a una IA que lo explique. ¿Encontró la misma causa? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 83 5b826304
+Reglas de sintaxis clave que debes recordar:
+
+### 84 e33f26a2
+✅ **La indentación define los bloques de código**: usa 4 espacios de forma constante
+✅ **Los dos puntos `:` abren bloques de código**: if, for, while, funciones
+✅ **Los comentarios usan `#`**: explica tu código para los demás (y para ti)
+✅ **Una sentencia por línea**: salvo que uses continuación
+✅ **Los mensajes de error ayudan**: ¡léelos con atención!
+
+### 87 3db166a3
+Abre una celda nueva en un cuaderno de Jupyter y:
+
+### 88 19d39b3c
+1. Escribe una sentencia if que compruebe si un número es positivo
+2. Usa la indentación correcta
+3. Agrega un comentario que explique qué hace el código
+4. Quita la indentación y mira qué error obtienes
+5. Quita los dos puntos y mira qué error obtienes
+
+### 89 53a7311f
+¡Experimenta rompiendo el código: así entiendes qué hace cada regla de sintaxis!
+
+### 90 67bb0ff8
+**Siguiente:** ¡aprende sobre los [Tipos de datos](data-types.md) en Python!

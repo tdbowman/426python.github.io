@@ -1,37 +1,37 @@
-# Robotics Fundamentals (No Hardware Required!)
+# Fundamentos de la robótica (¡sin hardware!)
 
-## What is Robotics?
+## ¿Qué es la robótica?
 
-At its core, robotics is about creating systems that can:
-1. **Sense** the environment
-2. **Decide** what to do
-3. **Act** based on decisions
+En esencia, la robótica consiste en crear sistemas capaces de:
+1. **Percibir** el entorno
+2. **Decidir** qué hacer
+3. **Actuar** según sus decisiones
 
-**You don't need motors and circuits to learn these concepts!**
+**¡No necesitas motores ni circuitos para aprender estos conceptos!**
 
 ```python
-# This IS robotics:
+# Esto SÍ es robótica:
 while True:
-    # SENSE
+    # PERCIBIR
     distance = robot.sense_forward()
     
-    # DECIDE
+    # DECIDIR
     if distance < 2:
         action = "turn_right"
     else:
         action = "move_forward"
     
-    # ACT
+    # ACTUAR
     robot.execute(action)
 ```
 
 ---
 
-## Building a Grid World
+## Construir un mundo de cuadrícula
 
-Let's create a simple 2D world where our robot can live.
+Creemos un mundo 2D sencillo donde pueda vivir nuestro robot.
 
-### The GridWorld Class
+### La clase GridWorld
 
 ```python
 class GridWorld:
@@ -40,7 +40,7 @@ class GridWorld:
     def __init__(self, width=10, height=10):
         self.width = width
         self.height = height
-        self.obstacles = set()  # Set of (x, y) tuples
+        self.obstacles = set()  # Conjunto de tuplas (x, y)
         self.goal = None
     
     def add_obstacle(self, x, y):
@@ -70,15 +70,15 @@ class GridWorld:
                 if robot_pos and (x, y) == robot_pos:
                     row += "R "  # Robot
                 elif self.goal and (x, y) == self.goal:
-                    row += "G "  # Goal
+                    row += "G "  # Meta
                 elif (x, y) in self.obstacles:
-                    row += "X "  # Obstacle
+                    row += "X "  # Obstáculo
                 else:
-                    row += ". "  # Empty
+                    row += ". "  # Vacío
             print(row)
         print()
 
-# Create a world
+# Crea un mundo
 world = GridWorld(8, 8)
 world.add_obstacle(3, 3)
 world.add_obstacle(3, 4)
@@ -101,13 +101,13 @@ world.display()
 
 ---
 
-## Creating a Robot Class
+## Crear una clase Robot
 
 ```python
 class Robot:
     """A simple robot that can move in a grid world"""
     
-    # Direction constants
+    # Constantes de dirección
     NORTH = 0
     EAST = 1
     SOUTH = 2
@@ -180,7 +180,7 @@ class Robot:
         distance = 0
         x, y = self.x, self.y
         
-        # Move in current direction until hitting obstacle or edge
+        # Avanza en la dirección actual hasta chocar con un obstáculo o con el borde
         while True:
             if self.direction == self.NORTH:
                 y -= 1
@@ -193,11 +193,11 @@ class Robot:
             
             distance += 1
             
-            # Check if hit obstacle or boundary
+            # Comprueba si chocó con un obstáculo o con el límite
             if not self.world.is_valid(x, y):
                 return distance
             
-            # Prevent infinite loop
+            # Evita un bucle infinito
             if distance > max(self.world.width, self.world.height):
                 return distance
     
@@ -209,23 +209,23 @@ class Robot:
 
 ---
 
-## Using the Robot
+## Usar el robot
 
-### Example 1: Manual Control
+### Ejemplo 1: control manual
 
 ```python
-# Create world and robot
+# Crea el mundo y el robot
 world = GridWorld(8, 8)
 world.add_obstacle(3, 3)
 world.set_goal(5, 0)
 
 robot = Robot(world, x=0, y=0)
 
-# Manual commands
+# Comandos manuales
 print("Initial state:")
 world.display(robot.get_position())
 
-robot.move_forward()  # Can't move (off grid)
+robot.move_forward()  # No puede avanzar (se sale de la cuadrícula)
 robot.turn_right()
 robot.move_forward()
 robot.move_forward()
@@ -239,7 +239,7 @@ print("\nRobot log:")
 robot.print_log()
 ```
 
-### Example 2: Simple Autonomous Behavior
+### Ejemplo 2: un comportamiento autónomo sencillo
 
 ```python
 def simple_navigator(robot, max_steps=50):
@@ -254,7 +254,7 @@ def simple_navigator(robot, max_steps=50):
         
         step += 1
         
-        # Show progress every 10 steps
+        # Muestra el progreso cada 10 pasos
         if step % 10 == 0:
             print(f"\nStep {step}:")
             robot.world.display(robot.get_position())
@@ -276,16 +276,16 @@ simple_navigator(robot)
 
 ---
 
-## Sensors: Virtual Detection
+## Sensores: detección virtual
 
-### Distance Sensor
+### Sensor de distancia
 
 ```python
-# How far until obstacle?
+# ¿Qué tan lejos está el obstáculo?
 distance = robot.sense_forward()
 print(f"Distance ahead: {distance}")
 
-# Use it for decisions
+# Úsalo para decidir
 if distance < 2:
     print("Obstacle very close - turning!")
     robot.turn_right()
@@ -293,7 +293,7 @@ elif distance < 5:
     print("Obstacle ahead - preparing to turn")
 ```
 
-### Obstacle Detection (Boolean)
+### Detección de obstáculos (booleana)
 
 ```python
 def has_obstacle_ahead(robot):
@@ -307,7 +307,7 @@ else:
     robot.move_forward()
 ```
 
-### Goal Detection
+### Detección de la meta
 
 ```python
 def distance_to_goal(robot):
@@ -325,20 +325,20 @@ print(f"Distance to goal: {dist}")
 
 ---
 
-## The Sense-Think-Act Loop
+## El bucle de percibir, pensar y actuar
 
-This is the heart of robotics:
+Este es el corazón de la robótica:
 
 ```python
 def autonomous_robot(robot, max_steps=100):
     """Demonstrate sense-think-act loop"""
     
     for step in range(max_steps):
-        # SENSE
+        # PERCIBIR
         can_move = robot.can_move_forward()
         dist_to_goal = distance_to_goal(robot)
         
-        # THINK (decide based on sensors)
+        # PENSAR (decidir según los sensores)
         if robot.at_goal():
             action = "celebrate"
         elif can_move and dist_to_goal > 5:
@@ -348,7 +348,7 @@ def autonomous_robot(robot, max_steps=100):
         else:
             action = "turn_and_search"
         
-        # ACT (execute decision)
+        # ACTUAR (ejecutar la decisión)
         if action == "celebrate":
             print(f"🎉 Goal reached in {step} steps!")
             break
@@ -356,11 +356,11 @@ def autonomous_robot(robot, max_steps=100):
             robot.move_forward()
         elif action == "move_carefully":
             robot.move_forward()
-            # Check surroundings more carefully
+            # Revisa los alrededores con más cuidado
         elif action == "turn_and_search":
             robot.turn_right()
         
-        # Display every few steps
+        # Muestra el estado cada pocos pasos
         if step % 20 == 0:
             print(f"\nStep {step}:")
             robot.world.display(robot.get_position())
@@ -368,7 +368,7 @@ def autonomous_robot(robot, max_steps=100):
 
 ---
 
-## Practical Example: Library Robot
+## Ejemplo práctico: un robot de biblioteca
 
 ```python
 class LibraryRobot(Robot):
@@ -383,7 +383,7 @@ class LibraryRobot(Robot):
         self.world.set_goal(*book_location)
         print(f"Searching for book at {book_location}")
         
-        # Simple navigation
+        # Navegación sencilla
         while not self.at_goal():
             if self.can_move_forward():
                 self.move_forward()
@@ -398,9 +398,9 @@ class LibraryRobot(Robot):
         print(f"✓ Book found! Total books: {len(self.books_found)}")
         return True
 
-# Use the library robot
+# Usa el robot de biblioteca
 library = GridWorld(15, 15)
-# Add shelves as obstacles
+# Agrega estanterías como obstáculos
 for x in range(3, 12):
     library.add_obstacle(x, 5)
     library.add_obstacle(x, 10)
@@ -414,22 +414,22 @@ library.display(lib_robot.get_position())
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI writes robot control code, including sense-think-act loops.
+**Qué hacen aquí las herramientas de IA.** La IA escribe código para controlar robots, incluidos los bucles de percibir, pensar y actuar.
 
-**What you need to know to check them.** What the robot should do when a sensor reading is missing or wrong, and that every loop needs a safe way to stop. In robotics, a bug moves something in the real world.
+**Lo que necesitas saber para revisarlas.** Qué debe hacer el robot cuando la lectura de un sensor falta o es incorrecta, y que todo bucle necesita una forma segura de detenerse. En la robótica, un error mueve algo en el mundo real.
 
-**Try it.** Ask an AI for a sense-think-act loop for the library robot. What does its code do if the distance sensor returns `None`? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA un bucle de percibir, pensar y actuar para el robot de biblioteca. ¿Qué hace su código si el sensor de distancia devuelve `None`? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **Robotics = Sense + Decide + Act**  
-✅ **Simulation teaches real concepts**  
-✅ **OOP perfect for robot design**  
-✅ **Grid worlds enable navigation**  
-✅ **Virtual sensors provide data**  
-✅ **Decision algorithms control behavior**  
+✅ **Robótica = percibir + decidir + actuar**  
+✅ **La simulación enseña conceptos reales**  
+✅ **La POO es perfecta para diseñar robots**  
+✅ **Los mundos de cuadrícula permiten navegar**  
+✅ **Los sensores virtuales aportan datos**  
+✅ **Los algoritmos de decisión controlan el comportamiento**  
 
 ---
 
-**Next:** Build more complex robots in your capstone project!
+**Siguiente:** ¡construye robots más complejos en tu proyecto final!

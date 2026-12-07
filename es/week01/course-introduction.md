@@ -1,68 +1,68 @@
-# Course Introduction
+# Introducción al curso
 
-## Welcome to Programming in Python!
+## ¡Te damos la bienvenida a Programación en Python!
 
-As you settle into the course, please understand that regular and effective communication between you and me is essential to your success. I look forward to being your professor and teaching you about Programming in Python.
+Mientras te acomodas en el curso, ten presente que una comunicación regular y efectiva entre tú y yo es esencial para tu éxito. Me alegra ser tu profesor y enseñarte a programar en Python.
 
-## Course Philosophy
+## Filosofía del curso
 
 ```{important}
-I do reserve the right to change the syllabus if/when there is a point in the semester where I'm moving forward and you, as a majority, aren't with me.
+Me reservo el derecho de cambiar el programa del curso si en algún momento del semestre estoy avanzando y la mayoría de ustedes no me está siguiendo.
 ```
 
-If I feel like a majority of you haven't mastered some portion of the material, I may not move forward with the normal lecture. Instead, I may revisit the previous week to ensure you are where you need to be. 
+Si siento que la mayoría no ha dominado alguna parte del material, quizá no avance con la clase normal. En cambio, puedo volver a la semana anterior para asegurarme de que estén donde necesitan estar.
 
-**I will not move forward just to cover everything on the syllabus if the majority of students don't understand an important concept.** This isn't fair to you—you are here to learn how to program, not to cover a certain number of topics on the syllabus.
+**No voy a avanzar solo para cubrir todo el programa si la mayoría de los estudiantes no entiende un concepto importante.** Eso no sería justo para ti: estás aquí para aprender a programar, no para cubrir cierta cantidad de temas del programa.
 
-## Course Format
+## Formato del curso
 
-This is a **hybrid course** which means:
+Este es un **curso híbrido**, lo que significa:
 
-- **Online components** - Video lectures, readings, exercises
-- **In-person meetings** - Four face-to-face sessions (or Zoom)
-  - Meeting times: Saturdays 10:30 AM - 1:30 PM
-  - Location: Main Campus, Crown Library, Crown 302
+- **Componentes en línea**: clases en video, lecturas, ejercicios
+- **Sesiones presenciales**: cuatro sesiones cara a cara (o por Zoom)
+  - Horario: sábados de 10:30 a. m. a 1:30 p. m.
+  - Lugar: campus principal, Crown Library, Crown 302
 
-## Course Materials
+## Materiales del curso
 
-All course materials will be available in our Canvas site:
+Todos los materiales del curso estarán disponibles en nuestro sitio de Canvas:
 
-### Canvas Navigation
+### Cómo moverte por Canvas
 
-**Welcome Page**
-- Your starting point for each week
-- Assignment releases and submissions
+**Página de bienvenida**
+- Tu punto de partida cada semana
+- Publicación y entrega de tareas
 
-**Discussions**  
-- Required weekly participation
-- Video submissions
-- Peer responses
+**Discusiones**  
+- Participación semanal obligatoria
+- Entregas en video
+- Respuestas a tus compañeros
 
-**Modules**
-- All readings and supplemental materials
-- Video tutorials and resources
-- Click on 'Module X - Outline' for weekly overview
+**Módulos**
+- Todas las lecturas y los materiales complementarios
+- Tutoriales en video y recursos
+- Haz clic en 'Module X - Outline' para ver la descripción de la semana
 
-**Announcements**
-- Check regularly for updates
-- Important course information
+**Anuncios**
+- Revísalos con frecuencia
+- Información importante del curso
 
-## Grading Breakdown
+## Distribución de la calificación
 
-| Assignment Type | Percentage | Details |
+| Tipo de trabajo | Porcentaje | Detalles |
 |----------------|------------|---------|
-| Engagement/Professionalism | 8% | Class participation and activities |
-| Personal Reflections | 10% | 5 reflections throughout semester |
-| Programming Exercises | 15% | 5 smaller coding assignments |
-| Programming Assignments | 42% | 3 major projects |
-| Group Project | 25% | Collaborative final project |
+| Participación y profesionalismo | 8% | Participación y actividades en clase |
+| Reflexiones personales | 10% | 5 reflexiones a lo largo del semestre |
+| Ejercicios de programación | 15% | 5 tareas de código más pequeñas |
+| Tareas de programación | 42% | 3 proyectos grandes |
+| Proyecto en grupo | 25% | Proyecto final colaborativo |
 | **TOTAL** | **100%** | |
 
-### Grading Scale
+### Escala de calificación
 
-#### Undergraduate Students
+#### Estudiantes de licenciatura
 
-| Grade | Points | Range |
+| Calificación | Puntos | Rango |
 |-------|--------|-------|
 | A+, A | 4.00 | 95-100 |
 | A- | 3.67 | 90-94 |
@@ -75,13 +75,13 @@ All course materials will be available in our Canvas site:
 | D | 1.00 | 65-69 |
 | F | 0.00 | <65 |
 
-#### Graduate Students
+#### Estudiantes de posgrado
 
 ```{note}
-Graduate work will be graded more strictly and requires demonstrating depth and breadth of programming knowledge commensurate with graduate-level coursework.
+El trabajo de posgrado se califica con más rigor y exige demostrar una profundidad y amplitud de conocimientos de programación acordes con un curso de posgrado.
 ```
 
-| Grade | Points | Range |
+| Calificación | Puntos | Rango |
 |-------|--------|-------|
 | A+, A | 4.00 | 95-100 |
 | A- | 3.67 | 90-94 |
@@ -93,49 +93,49 @@ Graduate work will be graded more strictly and requires demonstrating depth and 
 | C- | 1.67 | 70-72 |
 | F | 0.00 | <70 |
 
-## Expectations
+## Expectativas
 
-### For Participation (8%)
+### Participación (8%)
 
-To meet participation expectations:
+Para cumplir con las expectativas de participación:
 
-- **View all class lectures on time** - Each lesson builds on previous knowledge
-- **Complete readings before class** - Come prepared to discuss
-- **Engage in discussions** - Contribute meaningfully to weekly forums
-- **Ask questions** - Don't wait until you're lost
+- **Mira todas las clases a tiempo**: cada lección se apoya en lo anterior
+- **Haz las lecturas antes de clase**: llega preparado para conversar
+- **Participa en las discusiones**: contribuye de forma significativa en los foros semanales
+- **Haz preguntas**: no esperes a estar perdido
 
-### For Written Assignments
+### Trabajos escritos
 
-- Writing should be appropriate to the task and grammatically correct
-- If writing is difficult for you, seek help from the Writing Lab
-- Proofread your work or have a trusted friend review it
+- La redacción debe ser adecuada a la tarea y gramaticalmente correcta
+- Si escribir te cuesta, pide ayuda en el Writing Lab
+- Revisa tu trabajo o pídele a alguien de confianza que lo lea
 
-## Different Expectations for Undergraduate vs. Graduate Students
+## Expectativas distintas para estudiantes de licenciatura y de posgrado
 
-1. **Midterm Exam**
-   - Undergraduates: Traditional questions + 1 programming question
-   - Graduates: Traditional questions + 2 programming questions (more in-depth)
+1. **Examen parcial**
+   - Licenciatura: preguntas tradicionales + 1 pregunta de programación
+   - Posgrado: preguntas tradicionales + 2 preguntas de programación (más a fondo)
 
-2. **Programming Assignments**
-   - Both groups complete the same assignments
-   - Graduates are graded more strictly
-   - Graduates must demonstrate advanced programming techniques
+2. **Tareas de programación**
+   - Ambos grupos hacen las mismas tareas
+   - Al posgrado se le califica con más rigor
+   - El posgrado debe demostrar técnicas de programación avanzadas
 
-3. **Programming Exercises**
-   - Both groups complete identical exercises
-   - These build foundational skills needed to advance
+3. **Ejercicios de programación**
+   - Ambos grupos hacen ejercicios idénticos
+   - Desarrollan las habilidades básicas necesarias para avanzar
 
-4. **Class Participation**
-   - Both groups have discussion weeks and participation points
+4. **Participación en clase**
+   - Ambos grupos tienen semanas de discusión y puntos de participación
 
-## Important Reminders
+## Recordatorios importantes
 
 ```{warning}
-**Academic Integrity**: All work must be your own. Collaboration is encouraged for learning, but submitted work must reflect your individual understanding and effort.
+**Integridad académica**: todo el trabajo debe ser tuyo. Se fomenta la colaboración para aprender, pero lo que entregas debe reflejar tu comprensión y tu esfuerzo individuales.
 ```
 
-If you ever have questions or concerns about grades, **please ask!** I welcome questions about grades as opportunities to think critically about the work we do.
+Si alguna vez tienes preguntas o dudas sobre tus calificaciones, **¡pregunta!** Recibo con gusto las preguntas sobre calificaciones como oportunidades para pensar críticamente sobre el trabajo que hacemos.
 
 ---
 
-**Next:** Learn about [Getting Started with Python](getting-started.md)
+**Siguiente:** aprende sobre [Primeros pasos con Python](getting-started.md)

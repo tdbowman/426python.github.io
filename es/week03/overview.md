@@ -1,88 +1,88 @@
-# Week 3: Variables & Data Types (Advanced)
+# Semana 3: Variables y tipos de datos (avanzado)
 
 ## Descripción general
 
-Welcome to Week 3! This week we'll dive deeper into working with strings, learn how to get input from users, and master type conversions. You'll build on the foundation from Weeks 1-2 to create more interactive programs.
+¡Te damos la bienvenida a la semana 3! Esta semana profundizamos en el trabajo con cadenas, aprendemos a obtener datos del usuario y dominamos las conversiones de tipos. Te apoyarás en la base de las semanas 1-2 para crear programas más interactivos.
 
-## Watch: Input Is Always a String
+## Mira: la entrada siempre es una cadena
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week03.html
 :width: 100%
 :label: week03-animation
 
-**Week 3 animation (1:02).** Getting data from the user, and converting it before you do math. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 3 (1:02).** Obtener datos del usuario y convertirlos antes de hacer cuentas. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Ask the user**
+**Pregúntale al usuario**
 
-- `input()` shows a prompt, waits for the user to type, and gives back what they typed. Let's ask how many days a book is overdue.
-- The user types 3. But look at memory: '3' in quotes, type str. `input()` always returns text, even when you type a number.
+- `input()` muestra un mensaje, espera a que el usuario escriba y devuelve lo que escribió. Preguntemos cuántos días lleva vencido un libro.
+- El usuario escribe 3. Pero mira la memoria: '3' entre comillas, de tipo str. `input()` siempre devuelve texto, aunque escribas un número.
 
-**Do the math**
+**Haz la cuenta**
 
-- Late fees are 25 cents a day, so we multiply.
-- Python stops: '3' is text, not the number 3. (Text times a whole number repeats it: `'3' * 2` is '33'. Text times 0.25 is an error.)
+- La multa es de 25 centavos por día, así que multiplicamos.
+- Python se detiene: '3' es texto, no el número 3. (Texto por un número entero lo repite: `'3' * 2` es '33'. Texto por 0.25 es un error.)
 
-**Convert it**
+**Conviértelo**
 
-- The fix: wrap `input()` in `int()`. `int()` converts the text '3' into the whole number 3.
-- Same typing, but now memory holds 3 with no quotes: an int.
-- Now the math works: 3 * 0.25 is 0.75.
+- La solución: envuelve `input()` en `int()`. `int()` convierte el texto '3' en el número entero 3.
+- Se escribe lo mismo, pero ahora la memoria guarda 3 sin comillas: un int.
+- Ahora la cuenta funciona: 3 * 0.25 es 0.75.
 
-**Show the result**
+**Muestra el resultado**
 
-- An f-string starts with f before the quote. Each `{name}` inside it is filled in with that variable's value.
-- `{fee}` becomes 0.75, and the patron sees their late fee.
+- Una f-string empieza con una f antes de las comillas. Cada `{name}` dentro de ella se rellena con el valor de esa variable.
+- `{fee}` se convierte en 0.75, y el usuario ve su multa por retraso.
 
-**Key idea:** Everything `input()` gives you is a string. Even when the user types a number, you get text. Convert it with `int()` or `float()` before you do math with it.
+**Idea clave:** todo lo que te da `input()` es una cadena. Aunque el usuario escriba un número, recibes texto. Conviértelo con `int()` o `float()` antes de hacer cuentas con él.
 :::
 
 ## Objetivos de aprendizaje
 
 Al terminar esta semana, podrás:
 
-- Use advanced string methods for manipulation
-- Get user input with the `input()` function
-- Validate and convert user input
-- Format strings in multiple ways
-- Work with escape characters
-- Slice and manipulate strings efficiently
-- Combine multiple concepts to solve problems
+- Usar métodos de cadenas avanzados para manipular texto
+- Obtener la entrada del usuario con la función `input()`
+- Validar y convertir la entrada del usuario
+- Dar formato a las cadenas de varias maneras
+- Trabajar con caracteres de escape
+- Rebanar y manipular cadenas de forma eficiente
+- Combinar varios conceptos para resolver problemas
 
 ## Temas
 
-1. **String Methods**
+1. **Métodos de cadenas**
    - `.upper()`, `.lower()`, `.title()`, `.capitalize()`
    - `.strip()`, `.lstrip()`, `.rstrip()`
    - `.replace()`, `.find()`, `.count()`
-   - `.split()` and `.join()`
-   - `.startswith()` and `.endswith()`
+   - `.split()` y `.join()`
+   - `.startswith()` y `.endswith()`
 
-2. **User Input**
-   - Using `input()` to get data from users
-   - Understanding that all input is a string
-   - Converting input to other data types
-   - Validating user input
-   - Handling common input errors
+2. **Entrada del usuario**
+   - Usar `input()` para obtener datos de los usuarios
+   - Entender que toda entrada es una cadena
+   - Convertir la entrada a otros tipos de datos
+   - Validar la entrada del usuario
+   - Manejar los errores de entrada comunes
 
-3. **String Formatting**
-   - F-strings (formatted string literals)
-   - `.format()` method
-   - String concatenation review
-   - Formatting numbers (decimals, percentages)
+3. **Formato de cadenas**
+   - F-strings (literales de cadena con formato)
+   - El método `.format()`
+   - Repaso de la concatenación de cadenas
+   - Formato de números (decimales, porcentajes)
 
-4. **Escape Characters**
-   - Newline `\n`
-   - Tab `\t`
-   - Backslash `\\`
-   - Quote marks within strings
+4. **Caracteres de escape**
+   - Salto de línea `\n`
+   - Tabulación `\t`
+   - Barra invertida `\\`
+   - Comillas dentro de las cadenas
 
-5. **String Slicing**
-   - Accessing individual characters
-   - Slicing substrings
-   - Negative indexing
-   - Step values in slicing
+5. **Rebanado de cadenas**
+   - Acceder a caracteres individuales
+   - Rebanar subcadenas
+   - Índices negativos
+   - Valores de paso en el rebanado
 
 ## Tareas de esta semana
 
@@ -90,15 +90,15 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Exercise 2** - Due this week (from Week 2)
-- **Weekly Discussion** - Participate in forum
+- **Ejercicio 2**: se entrega esta semana (de la semana 2)
+- **Discusión semanal**: participa en el foro
 
 ## Lecturas
 
-**Required:**
-- Mastrodomenico, R. (2022) - Chapter 12
+**Obligatoria:**
+- Mastrodomenico, R. (2022): capítulo 12
 
-**Recommended:**
+**Recomendadas (en inglés):**
 - [Python String Methods](https://www.w3schools.com/python/python_ref_string.asp)
 - [Python Input Function](https://www.geeksforgeeks.org/taking-input-in-python/)
 - [F-Strings Guide](https://realpython.com/python-f-strings/)
@@ -106,62 +106,62 @@ Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indi
 ## Conceptos clave
 
 ```{important}
-**All input from users is a STRING!** Even if someone types "42", Python receives it as the string "42", not the integer 42. You must convert it if you need a number.
+**¡Toda la entrada de los usuarios es una CADENA!** Aunque alguien escriba "42", Python lo recibe como la cadena "42", no como el entero 42. Si necesitas un número, tienes que convertirla.
 ```
 
-### Why String Manipulation Matters
+### Por qué importa manipular cadenas
 
-In real-world programming:
-- User input needs cleaning (removing spaces, fixing capitalization)
-- Data from files or databases often needs formatting
-- Building messages and reports requires string manipulation
-- Validation ensures data quality
+En la programación del mundo real:
+- La entrada del usuario necesita limpieza (quitar espacios, corregir mayúsculas)
+- Los datos de archivos o bases de datos a menudo necesitan formato
+- Construir mensajes e informes requiere manipular cadenas
+- La validación garantiza la calidad de los datos
 
 ## ¿Qué cambia esta semana?
 
-**Week 2** introduced basic data types and operations.  
-**Week 3** focuses on:
-- **Interactive programs** - getting input from users
-- **String power** - manipulating text effectively
-- **Real validation** - checking that input makes sense
-- **Professional formatting** - making output look good
+La **semana 2** presentó los tipos de datos y las operaciones básicas.  
+La **semana 3** se centra en:
+- **Programas interactivos**: obtener datos de los usuarios
+- **El poder de las cadenas**: manipular texto con eficacia
+- **Validación real**: comprobar que la entrada tenga sentido
+- **Formato profesional**: hacer que la salida se vea bien
 
 ## Consejos para tener éxito
 
-1. **Practice with `input()`** - Make every program interactive
-2. **Experiment with string methods** - Try chaining multiple methods
-3. **Always validate input** - Check types and values
-4. **Use f-strings** - They're the modern, clean way to format
-5. **Test edge cases** - What if user enters nothing? Or wrong type?
+1. **Practica con `input()`**: haz que todos tus programas sean interactivos
+2. **Experimenta con los métodos de cadenas**: prueba a encadenar varios métodos
+3. **Valida siempre la entrada**: revisa tipos y valores
+4. **Usa f-strings**: son la forma moderna y limpia de dar formato
+5. **Prueba los casos límite**: ¿y si el usuario no escribe nada? ¿O escribe el tipo equivocado?
 
 ## Errores comunes que debes evitar
 
 ```{warning}
-**Watch out for:**
-- Forgetting to convert `input()` results to numbers
-- Not handling empty strings from user input
-- Confusing string index positions (remember: starts at 0!)
-- Forgetting strings are immutable (can't change in place)
-- Not validating user input before using it
+**Cuidado con:**
+- Olvidar convertir a número lo que devuelve `input()`
+- No manejar las cadenas vacías que escribe el usuario
+- Confundir las posiciones de los índices de una cadena (recuerda: ¡empiezan en 0!)
+- Olvidar que las cadenas son inmutables (no se pueden cambiar en su lugar)
+- No validar la entrada del usuario antes de usarla
 ```
 
-## Real-World Applications
+## Aplicaciones en el mundo real
 
-This week's concepts power:
-- **Web forms** - validating user registration
-- **Data cleaning** - preparing messy data for analysis
-- **Chatbots** - processing user messages
-- **Reports** - formatting output professionally
-- **File processing** - reading and cleaning text files
+Los conceptos de esta semana hacen funcionar:
+- **Formularios web**: validan el registro de usuarios
+- **Limpieza de datos**: preparan datos desordenados para el análisis
+- **Chatbots**: procesan los mensajes de los usuarios
+- **Informes**: dan un formato profesional a la salida
+- **Procesamiento de archivos**: leen y limpian archivos de texto
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI cleans text with a chain of string methods. Knowing what each method does to real names is how you spot what it breaks. This week's chapters end with an **AI check**.
+La IA limpia texto con una cadena de métodos. Saber qué le hace cada método a los nombres reales es la forma de detectar lo que rompe. Los capítulos de esta semana terminan con una **comprobación de IA**.
 
 ## ¿Qué sigue?
 
-After Week 3, you'll move to Week 4 where you'll learn about **Functions** - how to organize code into reusable blocks that make programs more powerful and maintainable.
+Después de la semana 3 pasarás a la semana 4, donde aprenderás sobre las **funciones**: cómo organizar el código en bloques reutilizables que hacen los programas más potentes y fáciles de mantener.
 
 ---
 
-Let's start with [String Methods](string-methods.md)!
+¡Empecemos con los [Métodos de cadenas](string-methods.md)!

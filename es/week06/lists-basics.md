@@ -1,322 +1,322 @@
-# Lists and Tuples
+# Listas y tuplas
 
-## Lists: Ordered, Mutable Collections
+## Listas: colecciones ordenadas y mutables
 
-Lists store multiple items in a single variable. They're one of the most commonly used data structures in Python.
+Las listas guardan varios elementos en una sola variable. Son una de las estructuras de datos más usadas de Python.
 
-### Creating Lists
+### Crear listas
 
 ```python
-# Empty list
+# Lista vacía
 my_list = []
 
-# List with items
+# Lista con elementos
 fruits = ["apple", "banana", "cherry"]
 numbers = [1, 2, 3, 4, 5]
-mixed = [1, "hello", 3.14, True]  # Can mix types
+mixed = [1, "hello", 3.14, True]  # Puede mezclar tipos
 
-# Using list() constructor
+# Con el constructor list()
 my_list = list()
 ```
 
-### Accessing List Elements
+### Acceder a los elementos de una lista
 
 ```python
 fruits = ["apple", "banana", "cherry", "date"]
 #          0        1          2         3
 #         -4       -3         -2        -1
 
-# Positive indexing
+# Índices positivos
 print(fruits[0])   # "apple"
 print(fruits[2])   # "cherry"
 
-# Negative indexing (from end)
-print(fruits[-1])  # "date" (last item)
+# Índices negativos (desde el final)
+print(fruits[-1])  # "date" (el último elemento)
 print(fruits[-2])  # "cherry"
 ```
 
-### List Slicing
+### Rebanar listas
 
 ```python
 numbers = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
-# [start:end] - end not included
+# [inicio:fin]: el fin no se incluye
 print(numbers[2:5])    # [2, 3, 4]
-print(numbers[:4])     # [0, 1, 2, 3] (from start)
-print(numbers[6:])     # [6, 7, 8, 9] (to end)
-print(numbers[-3:])    # [7, 8, 9] (last 3)
+print(numbers[:4])     # [0, 1, 2, 3] (desde el principio)
+print(numbers[6:])     # [6, 7, 8, 9] (hasta el final)
+print(numbers[-3:])    # [7, 8, 9] (los 3 últimos)
 
-# [start:end:step]
-print(numbers[::2])    # [0, 2, 4, 6, 8] (every 2nd)
-print(numbers[::-1])   # [9, 8, 7...0] (reverse)
+# [inicio:fin:paso]
+print(numbers[::2])    # [0, 2, 4, 6, 8] (uno de cada 2)
+print(numbers[::-1])   # [9, 8, 7...0] (al revés)
 ```
 
-## List Methods - Modifying Lists
+## Métodos de listas: modificar listas
 
-### Adding Items
+### Agregar elementos
 
 ```python
 fruits = ["apple", "banana"]
 
-# append() - add to end
+# append(): agrega al final
 fruits.append("cherry")
 print(fruits)  # ["apple", "banana", "cherry"]
 
-# insert() - add at specific position
+# insert(): agrega en una posición concreta
 fruits.insert(1, "blueberry")
 print(fruits)  # ["apple", "blueberry", "banana", "cherry"]
 
-# extend() - add multiple items
+# extend(): agrega varios elementos
 fruits.extend(["date", "elderberry"])
 print(fruits)  # ["apple", "blueberry", "banana", "cherry", "date", "elderberry"]
 ```
 
-### Removing Items
+### Quitar elementos
 
 ```python
 fruits = ["apple", "banana", "cherry", "banana"]
 
-# remove() - remove first occurrence
+# remove(): quita la primera aparición
 fruits.remove("banana")
 print(fruits)  # ["apple", "cherry", "banana"]
 
-# pop() - remove and return item
-last_fruit = fruits.pop()  # Removes last item
+# pop(): quita un elemento y lo devuelve
+last_fruit = fruits.pop()  # Quita el último elemento
 print(last_fruit)  # "banana"
 print(fruits)  # ["apple", "cherry"]
 
-# pop(index) - remove at specific position
+# pop(index): quita el elemento de una posición concreta
 first_fruit = fruits.pop(0)
 print(first_fruit)  # "apple"
 
-# del - delete by index or slice
+# del: elimina por índice o por rebanada
 fruits = ["apple", "banana", "cherry", "date"]
-del fruits[1]  # Delete banana
+del fruits[1]  # Elimina banana
 print(fruits)  # ["apple", "cherry", "date"]
 
-# clear() - remove all items
+# clear(): quita todos los elementos
 fruits.clear()
 print(fruits)  # []
 ```
 
-### Organizing Lists
+### Organizar listas
 
 ```python
 numbers = [3, 1, 4, 1, 5, 9, 2]
 
-# sort() - sort in place
+# sort(): ordena en su lugar
 numbers.sort()
 print(numbers)  # [1, 1, 2, 3, 4, 5, 9]
 
-# sort(reverse=True) - descending
+# sort(reverse=True): de mayor a menor
 numbers.sort(reverse=True)
 print(numbers)  # [9, 5, 4, 3, 2, 1, 1]
 
-# sorted() - return new sorted list (original unchanged)
+# sorted(): devuelve una lista nueva ordenada (la original no cambia)
 original = [3, 1, 4]
 sorted_list = sorted(original)
-print(original)     # [3, 1, 4] (unchanged)
+print(original)     # [3, 1, 4] (sin cambios)
 print(sorted_list)  # [1, 3, 4]
 
-# reverse() - reverse in place
+# reverse(): invierte en su lugar
 numbers.reverse()
 print(numbers)
 ```
 
-### Finding and Counting
+### Buscar y contar
 
 ```python
 fruits = ["apple", "banana", "cherry", "banana"]
 
-# index() - find first occurrence
+# index(): encuentra la primera aparición
 position = fruits.index("banana")
 print(position)  # 1
 
-# count() - count occurrences
+# count(): cuenta las apariciones
 count = fruits.count("banana")
 print(count)  # 2
 
-# in operator - check membership
+# operador in: comprueba si pertenece
 if "apple" in fruits:
     print("Apple is in the list!")
 
-# len() - get length
+# len(): obtiene la longitud
 print(len(fruits))  # 4
 ```
 
-## Looping Through Lists
+## Recorrer listas con bucles
 
 ```python
 fruits = ["apple", "banana", "cherry"]
 
-# Simple loop
+# Bucle sencillo
 for fruit in fruits:
     print(fruit)
 
-# With index
+# Con índice
 for i in range(len(fruits)):
     print(f"{i}: {fruits[i]}")
 
-# With enumerate (better!)
+# Con enumerate (¡mejor!)
 for index, fruit in enumerate(fruits):
     print(f"{index}: {fruit}")
 
-# With starting number
+# Con un número inicial
 for num, fruit in enumerate(fruits, start=1):
     print(f"{num}. {fruit}")
 ```
 
-## List Comprehensions
+## Listas por comprensión
 
-Create new lists in a concise way:
+Crea listas nuevas de forma concisa:
 
 ```python
-# Traditional way
+# A la manera tradicional
 squares = []
 for i in range(10):
     squares.append(i ** 2)
 
-# List comprehension
+# Lista por comprensión
 squares = [i ** 2 for i in range(10)]
 print(squares)  # [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
 
-# With condition
+# Con condición
 even_squares = [i ** 2 for i in range(10) if i % 2 == 0]
 print(even_squares)  # [0, 4, 16, 36, 64]
 
-# Transform strings
+# Transforma cadenas
 names = ["alice", "bob", "charlie"]
 caps = [name.upper() for name in names]
 print(caps)  # ["ALICE", "BOB", "CHARLIE"]
 ```
 
-## Nested Lists
+## Listas anidadas
 
 ```python
-# 2D list (matrix)
+# Lista 2D (matriz)
 matrix = [
     [1, 2, 3],
     [4, 5, 6],
     [7, 8, 9]
 ]
 
-# Access elements
+# Accede a los elementos
 print(matrix[0])     # [1, 2, 3]
 print(matrix[0][0])  # 1
 print(matrix[1][2])  # 6
 
-# Loop through 2D list
+# Recorre la lista 2D
 for row in matrix:
     for item in row:
         print(item, end=" ")
-    print()  # New line after each row
+    print()  # Línea nueva después de cada fila
 ```
 
-## Tuples: Ordered, Immutable Collections
+## Tuplas: colecciones ordenadas e inmutables
 
-Tuples are like lists but **cannot be changed** after creation.
+Las tuplas son como las listas, pero **no se pueden cambiar** después de crearlas.
 
-### Creating Tuples
+### Crear tuplas
 
 ```python
-# Tuple with parentheses
+# Tupla con paréntesis
 coordinates = (10, 20)
 rgb = (255, 0, 128)
 
-# Without parentheses (tuple packing)
+# Sin paréntesis (empaquetado de tuplas)
 point = 5, 10
 
-# Single item tuple (needs comma!)
-single = (42,)  # Tuple
-not_tuple = (42)  # Just a number!
+# Tupla de un solo elemento (¡necesita coma!)
+single = (42,)  # Tupla
+not_tuple = (42)  # ¡Solo un número!
 
-# Empty tuple
+# Tupla vacía
 empty = ()
 ```
 
-### Accessing Tuples
+### Acceder a las tuplas
 
 ```python
 point = (10, 20, 30)
 
-# Same indexing as lists
+# Los mismos índices que en las listas
 print(point[0])   # 10
 print(point[-1])  # 30
 
-# Slicing works too
+# El rebanado también funciona
 print(point[1:])  # (20, 30)
 ```
 
-### Tuple Unpacking
+### Desempaquetado de tuplas
 
 ```python
-# Assign tuple values to variables
+# Asigna los valores de la tupla a variables
 coordinates = (10, 20)
 x, y = coordinates
 print(x)  # 10
 print(y)  # 20
 
-# Swap variables
+# Intercambia variables
 a = 5
 b = 10
-a, b = b, a  # Swap!
+a, b = b, a  # ¡Intercambio!
 print(a, b)  # 10, 5
 
-# Multiple return values from function
+# Varios valores de retorno desde una función
 def get_stats():
-    return 100, 85, 92  # Returns a tuple
+    return 100, 85, 92  # Devuelve una tupla
 
 high, low, avg = get_stats()
 ```
 
-### Tuple Methods
+### Métodos de tuplas
 
 ```python
 numbers = (1, 2, 3, 2, 4, 2)
 
-# count() - count occurrences
+# count(): cuenta las apariciones
 print(numbers.count(2))  # 3
 
-# index() - find first occurrence
+# index(): encuentra la primera aparición
 print(numbers.index(3))  # 2
 
-# len() - get length
+# len(): obtiene la longitud
 print(len(numbers))  # 6
 ```
 
-### Why Use Tuples?
+### ¿Por qué usar tuplas?
 
 ```{tip}
-Use tuples when:
-- Data shouldn't change (coordinates, RGB colors, dates)
-- Returning multiple values from functions
-- Dictionary keys (lists can't be keys!)
-- Slightly faster and use less memory than lists
+Usa tuplas cuando:
+- Los datos no deban cambiar (coordenadas, colores RGB, fechas)
+- Devuelvas varios valores desde una función
+- Necesites claves de diccionario (¡las listas no pueden ser claves!)
+- Quieras algo un poco más rápido y que ocupe menos memoria que las listas
 ```
 
-## Lists vs Tuples Comparison
+## Comparación entre listas y tuplas
 
 ```python
-# Lists - Mutable
+# Listas: mutables
 my_list = [1, 2, 3]
-my_list[0] = 99  # OK - can modify
-my_list.append(4)  # OK - can add items
+my_list[0] = 99  # Bien: se puede modificar
+my_list.append(4)  # Bien: se pueden agregar elementos
 
-# Tuples - Immutable
+# Tuplas: inmutables
 my_tuple = (1, 2, 3)
-# my_tuple[0] = 99  # ERROR - cannot modify
-# my_tuple.append(4)  # ERROR - no append method
+# my_tuple[0] = 99  # ERROR: no se puede modificar
+# my_tuple.append(4)  # ERROR: no existe el método append
 ```
 
 ## Ejemplos prácticos
 
-### Example 1: Grade Manager
+### Ejemplo 1: gestor de calificaciones
 
 ```python
-# Store and analyze grades
+# Guarda y analiza calificaciones
 grades = []
 
-# Get grades from user
+# Pide las calificaciones al usuario
 while True:
     grade = input("Enter grade (or 'done'): ")
     if grade.lower() == 'done':
@@ -336,7 +336,7 @@ if grades:
     print(f"Grades: {sorted(grades, reverse=True)}")
 ```
 
-### Example 2: Todo List
+### Ejemplo 2: lista de tareas
 
 ```python
 todos = []
@@ -376,10 +376,10 @@ while True:
         break
 ```
 
-### Example 3: Data Processing
+### Ejemplo 3: procesamiento de datos
 
 ```python
-# Sales data (day, amount)
+# Datos de ventas (día, monto)
 sales = [
     ("Monday", 1200),
     ("Tuesday", 1500),
@@ -388,17 +388,17 @@ sales = [
     ("Friday", 2100)
 ]
 
-# Find best day
+# Encuentra el mejor día
 best_day = max(sales, key=lambda x: x[1])
 print(f"Best day: {best_day[0]} (${best_day[1]})")
 
-# Calculate total and average
+# Calcula el total y el promedio
 total = sum(amount for day, amount in sales)
 average = total / len(sales)
 print(f"Total: ${total}")
 print(f"Average: ${average:.2f}")
 
-# Days above average
+# Días por encima del promedio
 print("\nAbove average days:")
 for day, amount in sales:
     if amount > average:
@@ -407,22 +407,22 @@ for day, amount in sales:
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI writes list code that usually works, and sometimes shares one list between two names without saying so.
+**Qué hacen aquí las herramientas de IA.** La IA escribe código de listas que suele funcionar, y a veces hace que dos nombres compartan una misma lista sin avisar.
 
-**What you need to know to check them.** The difference between a copy and a second name for the same list, and between `sort()` and `sorted()`.
+**Lo que necesitas saber para revisarlas.** La diferencia entre una copia y un segundo nombre para la misma lista, y entre `sort()` y `sorted()`.
 
-**Try it.** Ask an AI to "make a backup of a list before changing it." Does it write `backup = books`? Change `books` and print `backup` to see why that matters. (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA que "haga una copia de seguridad de una lista antes de cambiarla". ¿Escribe `backup = books`? Cambia `books` e imprime `backup` para ver por qué importa. (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **Lists** - Mutable, use square brackets `[]`  
-✅ **List methods** - append, insert, remove, pop, sort, etc.  
-✅ **List comprehensions** - Concise way to create lists  
-✅ **Tuples** - Immutable, use parentheses `()`  
-✅ **Tuple unpacking** - Assign multiple variables at once  
-✅ **Choose wisely** - Lists for changing data, tuples for fixed data  
+✅ **Listas**: mutables, se escriben con corchetes `[]`  
+✅ **Métodos de listas**: append, insert, remove, pop, sort, etc.  
+✅ **Listas por comprensión**: una forma concisa de crear listas  
+✅ **Tuplas**: inmutables, se escriben con paréntesis `()`  
+✅ **Desempaquetado de tuplas**: asigna varias variables a la vez  
+✅ **Elige con cuidado**: listas para datos que cambian, tuplas para datos fijos  
 
 ---
 
-**Next:** Practice with the interactive notebook!
+**Siguiente:** ¡practica con el cuaderno interactivo!

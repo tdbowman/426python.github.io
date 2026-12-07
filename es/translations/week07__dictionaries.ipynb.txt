@@ -1,0 +1,200 @@
+### 1 114e51ec
+# Listas, tuplas y diccionarios
+
+### 2 2a46ef5c
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week07/dictionaries.ipynb)
+
+### 3 ec75b86a
+## Listas
+
+### 4 64fbdcc4
+Las listas son secuencias básicas. En Python 3 puedes hacer ciertas operaciones con las secuencias, como rebanar, sumar, multiplicar y comprobar si algo pertenece. Una lista se crea con valores (elementos) separados por comas entre corchetes.
+
+### 5 45b5104d
+Cuando se crea una lista, cada elemento tiene una clave que identifica su orden. Las claves de una lista son **numéricas**, de cero a *n*
+
+### 6 df0a8cf0
+Los elementos de una lista pueden ser de cualquier tipo admitido, pero en general guardan el mismo tipo de dato.
+
+### 7 31b5f6db
+Una lista es mutable (se puede cambiar).
+
+### 8 06eb79df
+Para un resumen rápido de las funciones y métodos que se pueden aplicar a una lista, consulta: https://www.quackit.com/python/reference/python_3_list_methods.cfm (en inglés)
+
+### 9 0963e56a
+en Python, una lista se reconoce por sus valores separados por comas entre corchetes
+
+### 10 4aa8cbf4
+claves:      0            1         2           3             4
+
+### 11 ce0fbf31
+para acceder a los valores de una lista, puedes señalar la clave correspondiente (cuando la conoces)
+
+### 12 0466050e
+ahora imprime el resultado
+
+### 13 33887dc9
+también puedes tomar un rango de valores de tu lista, que devuelve el conjunto de valores como otra lista
+
+### 15 5e27697b
+podemos actualizar, eliminar y agregar elementos a una lista
+
+### 16 f1c862f7
+AGREGAR
+
+### 17 3795c5b5
+con .append()
+
+### 18 108ab74d
+con .insert() en una clave concreta
+
+### 19 84b6846c
+con .extend()
+
+### 20 1958eaac
+ELIMINAR
+
+### 21 89427cd5
+con del
+
+### 22 6de74b40
+con .pop
+
+### 23 46f97e98
+con .remove
+
+### 24 45ae63fc
+ACTUALIZAR
+
+### 25 22bcc23f
+también podemos hacer otras cosas, como obtener la longitud de la lista, devolver los valores máximo y mínimo, ordenar una lista
+
+### 26 5238c10f
+y contar cuántas veces aparece un valor
+
+### 27 a485820e
+obtén la longitud con len()
+
+### 28 0d1598c8
+ordena una lista con .sort()
+
+### 29 d12ccb0c
+encuentra el máximo de los valores; en este caso, el que tenga más caracteres
+
+### 30 406464ae
+encuentra el mínimo de los valores; en este caso, el que tenga menos caracteres
+
+### 31 dbc803f6
+## Tuplas
+
+### 32 c9c19afc
+Una tupla se parece mucho a una lista, ¡salvo que es inmutable (sus valores no se pueden cambiar)! Mientras que las listas suelen guardar elementos parecidos, una tupla se usa normalmente para guardar distintos tipos de datos.
+
+### 33 0215195c
+Igual que una lista, una tupla está formada por valores separados por comas, pero va entre paréntesis.
+
+### 34 9734c2c0
+Consulta: https://www.digitalocean.com/community/tutorials/understanding-tuples-in-python-3 (en inglés)
+
+### 35 f6308691
+en Python, una tupla se reconoce por sus valores separados por comas entre paréntesis
+
+### 36 99795a59
+claves :    0           1          2           3          4          5
+
+### 37 6d785173
+Una tupla puede usar buena parte de los mismos métodos y funciones que una lista, así que no los voy a repetir. Mira la documentación y los enlaces que publiqué para más información.
+
+### 38 6d83829b
+Sin embargo, es importante que conozcas las **tuplas con nombre** (*named tuples*)
+
+### 39 d8763e41
+### Tuplas con nombre
+
+### 40 39213656
+Una tupla se puede convertir en un formato parecido a un diccionario, en el que les ponemos nombre a las claves de la tupla con un módulo llamado *collections*
+
+### 41 39bde6db
+Pero recuerda: sigue siendo *inmutable*
+
+### 42 0842dc29
+aquí importamos la parte del módulo 'collections' llamada 'namedtuple', que nos permite crear una TUPLA CON NOMBRE
+
+### 43 c98ad64d
+Pon el nombre de la tupla, seguido de las claves
+
+### 44 7bd34b64
+ahora podemos asignar valores a las claves de nuestra TUPLA CON NOMBRE
+
+### 45 9707b354
+ahora podemos revisar lo que acabamos de hacer
+
+### 46 3fdf1bbc
+y acceder a valores individuales a partir del nombre de la clave
+
+### 47 c6f0adee
+¿cuál es el valor asociado a la clave 'name'?
+
+### 48 57645832
+¿y 'age'?
+
+### 49 acc97c4e
+y por último 'height'
+
+### 50 695211a1
+## Diccionarios
+
+### 51 67ae7ef7
+Los diccionarios son colecciones *no ordenadas* (no son secuencias) de elementos en pares clave:valor. En Python 3 puedes hacer varias operaciones con los diccionarios. Un diccionario se crea indicando una clave, seguida de dos puntos y de un valor (elemento); cada elemento se separa con una coma y todos los pares clave:valor van entre llaves.
+
+### 52 247f32d6
+Las claves de un diccionario pueden ser de cualquier tipo inmutable; las cadenas y los números siempre pueden ser claves.
+
+### 53 b13ccb63
+Cada valor debe tener una clave única. Los valores se pueden repetir, pero las claves **deben ser únicas.***
+
+### 54 65cd9845
+Un diccionario es mutable (se puede cambiar).
+
+### 55 4dba42c3
+"Es mejor pensar en un diccionario como un conjunto de pares clave: valor, con el requisito de que las claves sean únicas (dentro de un mismo diccionario)". -- [fuente](https://docs.python.org/es/3/tutorial/datastructures.html#dictionaries)
+
+### 56 b41bddbe
+Consulta: https://www.digitalocean.com/community/tutorials/understanding-dictionaries-in-python-3 (en inglés)
+
+### 57 12d68267
+en Python, un diccionario se reconoce por sus pares clave:valor separados por comas entre llaves
+
+### 58 91dbc556
+imprime el diccionario
+
+### 59 ba762f70
+muestra el tipo
+
+### 60 ed3272c9
+ahora toma un valor a partir de una clave
+
+### 61 b5266a45
+también puedes usar el comando dict() para crear un diccionario
+
+### 62 7b7d0863
+dame todas las claves y ponlas en un list()
+
+### 63 48fdb093
+o puedo usar .keys()
+
+### 64 d98b7901
+también puedes usar 'listas de expresiones' con asterisco para
+
+### 65 d64c71d9
+dame todos los valores con .values() y ponlos en un list()
+
+### 66 712fa799
+#### Recorrer diccionarios con bucles
+
+### 67 0260ea3e
+En Python 3 hay varias formas de acceder a las claves y los valores de un diccionario con bucles.
+
+### 68 10a5af93
+uno de los métodos más comunes es usar un bucle for con .items()

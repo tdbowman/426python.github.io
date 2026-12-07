@@ -1,0 +1,110 @@
+### 1 f71f2bc7
+# Semana 1: Introducción al curso y bases de la programación
+
+### 3 d1a2954f
+¡Te damos la bienvenida a tu primera semana! Esta semana te presentamos el curso, te ayudamos a instalar las herramientas necesarias y empezamos a explorar las bases de la programación con Python.
+
+### 4 3946af5e
+## Mira: hablarle a tu computadora
+
+### 5 fd8cc217
+**Animación de la semana 1 (1:06).** De un procedimiento en lenguaje cotidiano a un programa de Python que funciona. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
+
+### 7 54776c1e
+**Escribe los pasos**
+
+### 8 b7d232d6
+- Un procedimiento es un conjunto de pasos para hacer una tarea. Aquí hay uno para prestar un libro de la biblioteca, en lenguaje cotidiano.
+- Python no entiende el español, así que traducimos cada paso. Paso 1: guarda el título del libro en una variable llamada title.
+- Paso 2: guarda el nombre del usuario en una variable llamada patron.
+- Paso 3: `print()` muestra un mensaje. Las líneas que empiezan con # son comentarios: notas para las personas, que Python se salta.
+
+### 10 e8416d84
+- Ahora lo ejecutamos. Python va de arriba abajo, una línea a la vez. La línea 3 guarda "Dune" con el nombre title.
+- La línea 5 guarda "Maya" con el nombre patron.
+- La línea 7 busca ambos nombres en la memoria e imprime el mensaje.
+
+### 11 350d4205
+**Fuera de orden**
+
+### 12 c9524e9b
+- ¿Y si dos pasos intercambian lugares? Las mismas líneas de código, en otro orden. Volvamos a ejecutarlo desde arriba.
+- La línea 3 se ejecuta igual que antes.
+- La línea 5 pide patron, pero patron todavía no existe. Python se detiene con un error. No se adelanta ni adivina.
+
+### 13 71d25dc4
+**De vuelta en orden**
+
+### 14 0d4c7403
+- Vuelve a poner los pasos en orden y funciona. La computadora hace exactamente lo que escribes, en el orden en que lo escribes.
+
+### 15 890fee09
+**Idea clave:** un programa es un procedimiento: pasos precisos, en un orden preciso. Python lee tu código de arriba abajo y hace exactamente lo que escribiste. No completa los pasos que faltan ni adivina lo que quisiste decir.
+
+### 18 4e8f944d
+- Navegar por el sitio del curso en Canvas y encontrar los recursos
+- Instalar y abrir Anaconda/Jupyter Notebook
+- Comprender qué es la programación y por qué es valiosa
+- Crear y ejecutar tu primer programa en Python
+- Comprender qué son las variables y cómo nombrarlas correctamente
+- Escribir comentarios para documentar tu código
+- Seguir las guías de estilo de Python (PEP 8)
+
+### 20 5ba15bb7
+1. **Introducción al curso**
+   - Repaso del programa del curso
+   - Estructura del curso y expectativas
+   - Políticas de calificación
+   - Recursos y libros de texto
+
+### 21 45fb5944
+2. **Bases de la programación**
+   - ¿Qué es programar?
+   - ¿Por qué aprender Python?
+   - La mentalidad de quien programa
+
+### 22 2cf27c9f
+3. **Primeros pasos**
+   - Instalar Anaconda
+   - Abrir Jupyter Notebook
+   - Conocer la interfaz
+   - Crear tu primer cuaderno
+
+### 23 9b537d99
+4. **Variables y convenciones de nombres**
+   - ¿Qué son las variables?
+   - Asignar valores
+   - Reglas y buenas prácticas para nombrar variables
+   - Guía de estilo PEP 8
+   - Comentarios y documentación
+
+### 26 baac1f9f
+- **Instala Anaconda**: hazlo antes de la primera clase
+- **Crea una cuenta de GitHub**: entrega tu nombre de usuario en Canvas
+- **Video de presentación**: graba y publica una breve presentación
+- **Ejercicio 1**: variables básicas y sentencias print
+- **Discusión semanal**: participa en el foro de discusión
+
+### 28 67baea3e
+**Obligatorias:**
+- Speight: capítulos 0-4
+- Parker: capítulos 0 y 1
+- Mastrodomenico: capítulos 1 y 2
+
+### 29 d6b2aa5b
+**Recomendadas:**
+- [Real Python: Jupyter Notebook Introduction](https://realpython.com/jupyter-notebook-introduction/) (en inglés)
+- [Guía de estilo PEP 8](https://www.python.org/dev/peps/pep-0008/) (en inglés)
+
+### 31 e1cc3b45
+Los asistentes de IA están integrados en Jupyter, Colab y VS Code. Saber cómo funcionan las celdas y las variables es lo que te permite saber si su código va a funcionar, y por qué. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 33 f78494e7
+Después de la semana 1 pasarás a la semana 2, donde profundizaremos en:
+- Los distintos tipos de datos de Python
+- Operaciones más complejas con variables
+- La manipulación de cadenas
+- La entrada y salida básicas
+
+### 34 d03ca242
+¡Empecemos con la [Introducción al curso](course-introduction.md)!

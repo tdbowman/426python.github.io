@@ -1,61 +1,61 @@
-# Working with Web APIs in Python
+# Trabajar con API web en Python
 
-## What Is an API?
+## ¿Qué es una API?
 
-An **API** (Application Programming Interface) is a doorway one program opens so other programs can ask it for things. When you check the weather on your phone, the app doesn't own the weather data — it asks a weather service's API for it and displays the answer.
+Una **API** (interfaz de programación de aplicaciones) es una puerta que un programa abre para que otros programas le pidan cosas. Cuando consultas el clima en tu teléfono, la app no es dueña de los datos del clima: se los pide a la API de un servicio meteorológico y muestra la respuesta.
 
-You have already used APIs without the name. `len()` is part of Python's API. What's new this week is that the program you're asking lives on **someone else's computer**, and you reach it over the internet.
+Ya has usado API sin saber que se llamaban así. `len()` forma parte de la API de Python. Lo nuevo de esta semana es que el programa al que le preguntas vive en **la computadora de otra persona**, y llegas a él por internet.
 
 ```python
-# Everything so far: data you typed or read from a file
+# Hasta ahora: datos que escribiste o leíste de un archivo
 temperatures = [72, 68, 75, 80]
 
-# This week: data that is live, and that you did not create
-# (fetched from a weather service over the internet)
+# Esta semana: datos en vivo, que no creaste tú
+# (obtenido de un servicio meteorológico por internet)
 ```
 
 ```{note}
-A **web API** is just a URL that returns data instead of a web page. Open one in your browser and you'll see raw text — usually JSON.
+Una **API web** es simplemente una URL que devuelve datos en lugar de una página web. Ábrela en tu navegador y verás texto en bruto, normalmente JSON.
 ```
 
-## How a Request Works
+## Cómo funciona una petición
 
-Every API call is the same four steps:
+Toda llamada a una API son los mismos cuatro pasos:
 
-1. Your program **sends a request** to a URL
-2. The server **does something** (looks up data, runs a search)
-3. The server **sends back a response** — a status code plus a body
-4. Your program **reads the response** and uses the data
+1. Tu programa **envía una petición** a una URL
+2. El servidor **hace algo** (busca datos, ejecuta una búsqueda)
+3. El servidor **devuelve una respuesta**: un código de estado y un cuerpo
+4. Tu programa **lee la respuesta** y usa los datos
 
-### HTTP Methods
+### Métodos HTTP
 
-| Method | Means | You'll use it to |
+| Método | Significa | Lo usarás para |
 |--------|-------|------------------|
-| `GET` | "Give me this" | Retrieve data — 95% of what you do this week |
-| `POST` | "Here's something new" | Create a record, submit a form |
-| `PUT` | "Replace this" | Update an existing record |
-| `DELETE` | "Remove this" | Delete a record |
+| `GET` | "Dame esto" | Obtener datos: el 95 % de lo que harás esta semana |
+| `POST` | "Aquí va algo nuevo" | Crear un registro, enviar un formulario |
+| `PUT` | "Reemplaza esto" | Actualizar un registro existente |
+| `DELETE` | "Quita esto" | Eliminar un registro |
 
-### Status Codes
+### Códigos de estado
 
-The server always tells you how it went. Learn these five:
+El servidor siempre te dice cómo le fue. Aprende estos cinco:
 
-| Code | Meaning | What to do |
+| Código | Significado | Qué hacer |
 |------|---------|------------|
-| `200` | OK — it worked | Read the data |
-| `400` | Bad request | You sent something malformed. Check your parameters |
-| `401` / `403` | Unauthorized / Forbidden | Missing or wrong API key |
-| `404` | Not found | Check the URL and the ID you asked for |
-| `429` | Too many requests | You hit a rate limit. Slow down |
-| `500` | Server error | Their problem, not yours. Try again later |
+| `200` | OK: funcionó | Lee los datos |
+| `400` | Petición incorrecta | Enviaste algo mal formado. Revisa tus parámetros |
+| `401` / `403` | No autorizado / Prohibido | Falta la clave de API o es incorrecta |
+| `404` | No encontrado | Revisa la URL y el ID que pediste |
+| `429` | Demasiadas peticiones | Llegaste a un límite de uso. Ve más despacio |
+| `500` | Error del servidor | Es problema de ellos, no tuyo. Vuelve a intentarlo más tarde |
 
 ```{tip}
-The first digit tells you who to blame: `2xx` success, `4xx` your mistake, `5xx` their mistake.
+El primer dígito te dice a quién culpar: `2xx` éxito, `4xx` error tuyo, `5xx` error de ellos.
 ```
 
-## Installing requests
+## Instalar requests
 
-Python's built-in tools for HTTP are clumsy. Everyone uses the `requests` library instead.
+Las herramientas integradas de Python para HTTP son torpes. Todo el mundo usa en su lugar la biblioteca `requests`.
 
 ```bash
 pip install requests --break-system-packages
@@ -65,9 +65,9 @@ pip install requests --break-system-packages
 import requests
 ```
 
-## Your First Request
+## Tu primera petición
 
-We'll start with **JSONPlaceholder**, a free practice API that needs no key and no signup.
+Empezaremos con **JSONPlaceholder**, una API gratuita para practicar que no necesita clave ni registro.
 
 ```python
 import requests
@@ -75,27 +75,27 @@ import requests
 response = requests.get("https://jsonplaceholder.typicode.com/posts/1")
 
 print(response.status_code)   # 200
-print(response.json())        # a Python dictionary
+print(response.json())        # un diccionario de Python
 ```
 
-That's the whole pattern. `requests.get()` goes and fetches; `.json()` turns the response body into a Python dictionary or list you already know how to work with.
+Ese es todo el patrón. `requests.get()` va y trae; `.json()` convierte el cuerpo de la respuesta en un diccionario o una lista de Python, con los que ya sabes trabajar.
 
-## Reading the Response
+## Leer la respuesta
 
-The response object carries more than the data:
+El objeto respuesta trae más que los datos:
 
 ```python
 response = requests.get("https://jsonplaceholder.typicode.com/posts/1")
 
-response.status_code   # 200 — the numeric code
-response.ok            # True if status is under 400
-response.text          # the raw body, as a string
-response.json()        # the body parsed into Python objects
-response.headers       # dictionary of response headers
-response.url           # the full URL that was actually requested
+response.status_code   # 200: el código numérico
+response.ok            # True si el estado es menor que 400
+response.text          # el cuerpo en bruto, como cadena
+response.json()        # el cuerpo convertido en objetos de Python
+response.headers       # diccionario con los encabezados de la respuesta
+response.url           # la URL completa que realmente se pidió
 ```
 
-**Always check before you parse.** A 404 page is not JSON, and `.json()` will raise an error on it:
+**Revisa siempre antes de analizar.** Una página 404 no es JSON, y `.json()` lanzará un error con ella:
 
 ```python
 response = requests.get("https://jsonplaceholder.typicode.com/posts/1")
@@ -107,17 +107,17 @@ else:
     print(f"Request failed with status {response.status_code}")
 ```
 
-## Query Parameters
+## Parámetros de consulta
 
-Most APIs let you narrow what you're asking for. You could paste values into the URL by hand:
+La mayoría de las API te permiten acotar lo que pides. Podrías pegar los valores en la URL a mano:
 
 ```python
-# Works, but fragile — spaces and special characters will break it
+# Funciona, pero es frágil: los espacios y los caracteres especiales la rompen
 url = "https://jsonplaceholder.typicode.com/posts?userId=1"
 response = requests.get(url)
 ```
 
-Better: hand `requests` a dictionary and let it build the URL.
+Mejor: dale a `requests` un diccionario y deja que construya la URL.
 
 ```python
 params = {"userId": 1}
@@ -128,31 +128,31 @@ response = requests.get(
 )
 
 print(response.url)   # https://jsonplaceholder.typicode.com/posts?userId=1
-print(len(response.json()))   # 10 posts by user 1
+print(len(response.json()))   # 10 publicaciones del usuario 1
 ```
 
 ```{important}
-Use `params=` rather than building URL strings yourself. `requests` handles the encoding — spaces, ampersands, accented characters — that would otherwise silently corrupt your request.
+Usa `params=` en lugar de construir tú las cadenas de la URL. `requests` se encarga de la codificación (espacios, signos &, caracteres con acento), que de otro modo estropearía tu petición sin avisar.
 ```
 
-## Working with the JSON You Get Back
+## Trabajar con el JSON que recibes
 
-API responses are dictionaries and lists nested inside each other. Everything you learned in Weeks 6 and 7 applies directly.
+Las respuestas de las API son diccionarios y listas anidados unos dentro de otros. Todo lo que aprendiste en las semanas 6 y 7 se aplica directamente.
 
 ```python
 response = requests.get("https://jsonplaceholder.typicode.com/users/1")
 user = response.json()
 
-# Top-level values
+# Valores del nivel superior
 print(user["name"])            # Leanne Graham
 print(user["email"])           # Sincere@april.biz
 
-# Nested dictionary
+# Diccionario anidado
 print(user["address"]["city"])          # Gwenborough
 print(user["company"]["name"])          # Romaguera-Crona
 ```
 
-When the response is a **list**, loop over it:
+Cuando la respuesta es una **lista**, recórrela con un bucle:
 
 ```python
 response = requests.get("https://jsonplaceholder.typicode.com/posts")
@@ -164,45 +164,45 @@ for post in posts[:5]:
     print(f"#{post['id']}: {post['title']}")
 ```
 
-### When You Don't Know the Shape
+### Cuando no conoces la forma
 
-Print the keys before you guess at them:
+Imprime las claves antes de adivinarlas:
 
 ```python
 data = response.json()
 
-print(type(data))       # dict or list?
+print(type(data))       # ¿diccionario o lista?
 if isinstance(data, dict):
-    print(data.keys())  # what fields exist?
+    print(data.keys())  # ¿qué campos existen?
 else:
-    print(data[0].keys())   # what fields does each item have?
+    print(data[0].keys())   # ¿qué campos tiene cada elemento?
 ```
 
 ```{tip}
-`import json` then `print(json.dumps(data, indent=2))` prints nested JSON in a readable, indented shape. It's the fastest way to understand an unfamiliar response.
+`import json` y luego `print(json.dumps(data, indent=2))` imprime el JSON anidado con una forma legible e indentada. Es la forma más rápida de entender una respuesta desconocida.
 ```
 
-## API Keys and Authentication
+## Claves de API y autenticación
 
-Many useful APIs want to know who is calling. They issue you a **key** — a long string that identifies your account.
+Muchas API útiles quieren saber quién llama. Te dan una **clave**: una cadena larga que identifica tu cuenta.
 
-Two common ways to send it:
+Dos formas comunes de enviarla:
 
 ```python
-# As a query parameter
+# Como parámetro de consulta
 params = {"q": "Chicago", "appid": API_KEY}
 response = requests.get(url, params=params)
 
-# As a header (more common for newer APIs)
+# Como encabezado (más común en las API recientes)
 headers = {"Authorization": f"Bearer {API_KEY}"}
 response = requests.get(url, headers=headers)
 ```
 
 ```{warning}
-**Never paste an API key into code you commit to GitHub.** Bots scan public repositories for keys within minutes of a push, and you are responsible for what gets billed to your account.
+**Nunca pegues una clave de API en código que subas a GitHub.** Hay bots que buscan claves en los repositorios públicos a los pocos minutos de cada cambio, y tú eres responsable de lo que se cobre a tu cuenta.
 ```
 
-Keep the key outside your code — in an environment variable:
+Mantén la clave fuera de tu código, en una variable de entorno:
 
 ```python
 import os
@@ -216,16 +216,16 @@ else:
     response = requests.get(url, params={"appid": API_KEY})
 ```
 
-Set it in your terminal before running:
+Defínela en tu terminal antes de ejecutar:
 
 ```bash
 export WEATHER_API_KEY="your-key-here"     # macOS / Linux
 setx WEATHER_API_KEY "your-key-here"       # Windows
 ```
 
-## Errors, Timeouts, and Failure
+## Errores, tiempos de espera y fallos
 
-Your file-reading code from Week 9 failed for one reason: the file wasn't there. Network code fails for many more — the wifi drops, the server is down, the response takes forever, the JSON is malformed.
+Tu código de lectura de archivos de la semana 9 fallaba por una sola razón: el archivo no estaba. El código de red falla por muchas más: se cae el wifi, el servidor no funciona, la respuesta tarda una eternidad, el JSON viene mal formado.
 
 ```python
 import requests
@@ -233,9 +233,9 @@ import requests
 try:
     response = requests.get(
         "https://jsonplaceholder.typicode.com/posts/1",
-        timeout=5                       # give up after 5 seconds
+        timeout=5                       # date por vencido a los 5 segundos
     )
-    response.raise_for_status()         # turn 4xx/5xx into an exception
+    response.raise_for_status()         # convierte los 4xx/5xx en una excepción
     data = response.json()
     print(data["title"])
 
@@ -253,12 +253,12 @@ except ValueError:
 ```
 
 ```{important}
-**Always pass `timeout=`.** Without it, a request can hang indefinitely and your program will simply stop, with no error and no output.
+**Pasa siempre `timeout=`.** Sin él, una petición puede quedarse colgada indefinidamente y tu programa simplemente se detiene, sin error y sin salida.
 ```
 
-## Rate Limits and Being a Good Citizen
+## Límites de uso y ser un buen ciudadano
 
-APIs are run by people paying for servers. Hammering one with a thousand requests a second is rude, and will get you blocked.
+Las API las mantienen personas que pagan servidores. Bombardear una con mil peticiones por segundo es de mala educación, y hará que te bloqueen.
 
 ```python
 import requests
@@ -271,22 +271,22 @@ for user_id in user_ids:
     response = requests.get(f"https://jsonplaceholder.typicode.com/users/{user_id}")
     if response.ok:
         users.append(response.json())
-    time.sleep(0.5)      # pause half a second between calls
+    time.sleep(0.5)      # pausa de medio segundo entre llamadas
 
 print(f"Fetched {len(users)} users")
 ```
 
-Three habits worth forming:
+Tres hábitos que vale la pena formar:
 
-- **Pause between requests** in a loop — `time.sleep()` costs you nothing
-- **Save what you fetch** to a file, so re-running your analysis doesn't re-hit the API
-- **Read the documentation** for the rate limit before you write the loop, not after you get a `429`
+- **Haz pausas entre peticiones** dentro de un bucle: `time.sleep()` no te cuesta nada
+- **Guarda lo que obtienes** en un archivo, para que volver a ejecutar tu análisis no vuelva a llamar a la API
+- **Lee en la documentación el límite de uso** antes de escribir el bucle, no después de recibir un `429`
 
 ## Ejemplos prácticos
 
-### Example 1: Live Weather, No API Key
+### Ejemplo 1: el clima en vivo, sin clave de API
 
-[Open-Meteo](https://open-meteo.com/) is a free weather API that requires no signup — good for classwork.
+[Open-Meteo](https://open-meteo.com/) es una API del clima gratuita que no requiere registro: buena para el trabajo de clase.
 
 ```python
 import requests
@@ -314,7 +314,7 @@ def get_current_weather(latitude, longitude):
 print(get_current_weather(41.90, -87.81))
 ```
 
-### Example 2: Fetch, Filter, Report
+### Ejemplo 2: obtener, filtrar, informar
 
 ```python
 import requests
@@ -323,7 +323,7 @@ response = requests.get("https://jsonplaceholder.typicode.com/posts", timeout=5)
 response.raise_for_status()
 posts = response.json()
 
-# Which users write the most?
+# ¿Qué usuarios escriben más?
 counts = {}
 for post in posts:
     author = post["userId"]
@@ -333,9 +333,9 @@ for author, total in sorted(counts.items(), key=lambda pair: pair[1], reverse=Tr
     print(f"User {author}: {total} posts")
 ```
 
-### Example 3: API Data Into a CSV
+### Ejemplo 3: datos de una API en un CSV
 
-This is where Week 9 and Week 10 meet — fetch live data, then store it so you can analyze it later without calling the API again.
+Aquí es donde se encuentran la semana 9 y la semana 10: obtienes datos en vivo y luego los guardas para analizarlos más tarde sin volver a llamar a la API.
 
 ```python
 import requests
@@ -360,46 +360,46 @@ with open("users.csv", "w", newline="") as file:
 print(f"Saved {len(users)} users to users.csv")
 ```
 
-## Common Mistakes
+## Errores comunes
 
-| Mistake | What happens | Fix |
+| Error | Qué pasa | Solución |
 |---------|--------------|-----|
-| Calling `.json()` without checking status | `JSONDecodeError` on an error page | Check `response.ok` first |
-| No `timeout=` | Program hangs forever | Always pass a timeout |
-| Building URLs with `+` and f-strings | Breaks on spaces and symbols | Use `params=` |
-| Hardcoding an API key | Key leaks when you push to GitHub | Read it from an environment variable |
-| Looping with no pause | Rate limited, then blocked | `time.sleep()` between calls |
-| Guessing at response keys | `KeyError` | Print the keys first |
+| Llamar a `.json()` sin revisar el estado | `JSONDecodeError` con una página de error | Revisa primero `response.ok` |
+| No poner `timeout=` | El programa se cuelga para siempre | Pasa siempre un tiempo de espera |
+| Construir URL con `+` y f-strings | Se rompe con espacios y símbolos | Usa `params=` |
+| Escribir la clave de API en el código | La clave se filtra al subir a GitHub | Léela de una variable de entorno |
+| Hacer bucles sin pausas | Te limitan y luego te bloquean | `time.sleep()` entre llamadas |
+| Adivinar las claves de la respuesta | `KeyError` | Imprime primero las claves |
 
-## Finding APIs to Practice On
+## Dónde encontrar API para practicar
 
-These need no key and are safe to experiment with:
+Estas no necesitan clave y es seguro experimentar con ellas:
 
-- **[JSONPlaceholder](https://jsonplaceholder.typicode.com/)** — fake posts, users, comments; perfect for practice
-- **[Open-Meteo](https://open-meteo.com/)** — real weather and forecast data
-- **[REST Countries](https://restcountries.com/)** — population, currency, languages by country
-- **[Open Library](https://openlibrary.org/developers/api)** — book records by ISBN, title, author
-- **[CoinGecko](https://www.coingecko.com/en/api)** — cryptocurrency prices
+- **[JSONPlaceholder](https://jsonplaceholder.typicode.com/)**: publicaciones, usuarios y comentarios falsos; perfecta para practicar
+- **[Open-Meteo](https://open-meteo.com/)**: datos reales del clima y pronósticos
+- **[REST Countries](https://restcountries.com/)**: población, moneda e idiomas de cada país
+- **[Open Library](https://openlibrary.org/developers/api)**: registros de libros por ISBN, título y autor
+- **[CoinGecko](https://www.coingecko.com/en/api)**: precios de criptomonedas
 
 ```{tip}
-The Open Library API is worth a look for anyone in an information program — it returns real bibliographic records, which is the same kind of structured metadata you'll meet in cataloging work.
+Vale la pena que cualquiera que estudie en un programa de información mire la API de Open Library: devuelve registros bibliográficos reales, el mismo tipo de metadatos estructurados que encontrarás en el trabajo de catalogación.
 ```
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI writes API code confidently, sometimes with endpoints or JSON fields that don't exist, and often with the API key typed right into the code.
+**Qué hacen aquí las herramientas de IA.** La IA escribe código de API con mucha seguridad, a veces con direcciones o campos JSON que no existen, y a menudo con la clave de API escrita directamente en el código.
 
-**What you need to know to check them.** How to read API documentation, how to inspect the JSON you actually get back, and where keys belong (environment variables, not code).
+**Lo que necesitas saber para revisarlas.** Cómo leer la documentación de una API, cómo examinar el JSON que realmente recibes y dónde van las claves (en variables de entorno, no en el código).
 
-**Try it.** Ask an AI for code that gets the current temperature from Open-Meteo. Check its URL and field names against the response you get, and check where it would put a key. (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA código que obtenga la temperatura actual de Open-Meteo. Compara su URL y los nombres de los campos con la respuesta que recibes, y fíjate en dónde pondría una clave. (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-✅ **API** — a program you can ask for data over the internet  
-✅ **requests.get()** — fetch a URL; `params=` for query strings  
-✅ **response.ok / .status_code** — check before you parse  
-✅ **response.json()** — turns the body into dictionaries and lists  
-✅ **timeout= and try/except** — networks fail, plan for it  
-✅ **API keys** — from environment variables, never hardcoded  
-✅ **time.sleep()** — pause between calls, save what you fetch
+✅ **API**: un programa al que puedes pedirle datos por internet  
+✅ **requests.get()**: obtiene una URL; `params=` para las cadenas de consulta  
+✅ **response.ok / .status_code**: revisa antes de analizar  
+✅ **response.json()**: convierte el cuerpo en diccionarios y listas  
+✅ **timeout= y try/except**: las redes fallan; prepárate para ello  
+✅ **Claves de API**: en variables de entorno, nunca escritas en el código  
+✅ **time.sleep()**: haz pausas entre llamadas y guarda lo que obtienes

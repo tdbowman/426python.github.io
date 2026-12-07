@@ -1,0 +1,149 @@
+### 1 974466b9
+# Semana 10: Datos de internet y API
+
+### 3 ef43acf2
+¡Te damos la bienvenida a la semana 10! Aprende a obtener datos de internet y a trabajar con API web para acceder a fuentes de datos del mundo real.
+
+### 4 a6fbccd7
+## Mira: datos de internet y API
+
+### 5 1a439aae
+**Animación de la semana 10 (0:53).** Pedirle datos a otro programa y leer su respuesta. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
+
+### 7 f92d3d8a
+**Pregunta**
+
+### 8 e9f37bfe
+- Una API es una dirección web hecha para programas en lugar de para personas. Le preguntaremos a la API de búsqueda de Open Library por Dune.
+- params= construye por nosotros la parte ?q=dune&limit=1 de la dirección. timeout=10 se detiene con un error si el servidor se queda callado 10 segundos, en lugar de esperar para siempre.
+- El servidor responde. El código de estado 200 significa OK.
+
+### 9 19464a56
+**Lee la respuesta**
+
+### 10 ac333b30
+- Revisa primero: r.ok es True si la respuesta es buena. Si el servidor responde con un código de error, lo imprimimos en lugar de intentar leer datos malos.
+- La respuesta es texto JSON. `r.json()` lo convierte en un diccionario de Python. (Aquí está recortado: el real es mucho más grande.)
+- `data["docs"]` es una lista de resultados, y [0] toma el primero, que a su vez es un diccionario.
+- Saca los campos que necesitamos: Dune, publicado por primera vez en 1965.
+
+### 11 e0452b40
+**Idea clave:** una API permite que tu programa le pida datos a otro programa. Envía una petición con params= y un timeout=, revisa el estado antes de confiar en la respuesta y luego usa `.json()` para convertirla en diccionarios y listas.
+
+### 13 bfe23efa
+- Comprender qué son las API y cómo funcionan
+- Hacer peticiones HTTP con la biblioteca `requests`
+- Analizar los datos JSON de las API
+- Manejar las respuestas y los errores de las API
+- Trabajar con API reales (clima, noticias, etc.)
+- Construir programas que obtienen datos en vivo
+
+### 15 f1af072d
+1. **Lo básico de las API**
+   - ¿Qué es una API?
+   - Las API REST
+   - Métodos HTTP (GET, POST)
+   - Claves de API y autenticación
+
+### 16 76c3729e
+2. **La biblioteca requests**
+   - Instalar requests
+   - Hacer peticiones GET
+   - Manejar las respuestas
+   - Códigos de estado
+
+### 17 ef312ca6
+3. **Trabajar con JSON**
+   - Analizar respuestas JSON
+   - Extraer datos
+   - Estructuras JSON anidadas
+
+### 18 2ff357c6
+4. **API prácticas**
+   - API del clima
+   - API de noticias
+   - Fuentes de datos públicas
+   - Límites de uso y buenas prácticas
+
+### 21 f02039de
+- **Tarea 3**: se asigna esta semana
+- **Discusión semanal**: participa en el foro
+
+### 23 e9c04a20
+**Obligatorias:**
+- Mastrodomenico: capítulo 18
+   - Repasa los materiales del curso sobre módulos
+
+### 24 70be76f8
+**Recomendadas (en inglés):**
+- [Real Python - API Integration](https://realpython.com/api-integration-in-python/)
+- [Moesif - API Tutorial](https://www.moesif.com/blog/technical/api-development/Python-API-Tutorial/)
+
+### 25 4bb8ab96
+## Datos de internet y API: guía rápida
+
+### 26 18c49574
+### Instalar requests
+
+### 27 e44cb55d
+### Petición básica a una API
+
+### 28 e7142a82
+Haz una petición GET (JSONPlaceholder es una API gratuita para practicar)
+
+### 29 d5edca14
+Comprueba si salió bien
+
+### 30 4317ef41
+Analiza el JSON
+
+### 31 6c2c805a
+### Trabajar con datos JSON
+
+### 32 37d72723
+Obtén el clima actual de River Forest, IL, desde Open-Meteo (gratis, sin clave de API)
+
+### 33 9cacd7bc
+Accede a los datos: el JSON se convierte en diccionarios anidados
+
+### 34 31e53502
+### Usar claves de API
+
+### 35 48347758
+Solo es un patrón: para ejecutarlo necesitas un servicio real y tu propia clave.
+
+### 36 c3bd6234
+Mantén las claves reales fuera de tu código (el capítulo de API de esta semana muestra cómo).
+
+### 37 d971c68a
+Pasa la clave de API como parámetro
+
+### 38 a5d2770b
+### Manejo de errores
+
+### 39 1e21258f
+Lanza un error si el estado es malo
+
+### 40 6d614411
+### Ejemplo práctico: app del clima
+
+### 42 116a70ff
+## API gratuitas populares
+
+### 43 02b6c412
+- **OpenWeatherMap**: datos del clima
+- **NewsAPI**: titulares de noticias
+- **JSONPlaceholder**: datos falsos para hacer pruebas
+- **REST Countries**: información de países
+- **CoinGecko**: datos de criptomonedas
+
+### 45 3c238a03
+La IA inventa direcciones de API y escribe las claves dentro del código. Leer la documentación y examinar el JSON real es la forma de revisar su trabajo. Los capítulos de esta semana terminan con una **comprobación de IA**.
+
+### 47 303e5734
+✅ **API**: acceden a datos de servicios web
+✅ **requests**: la biblioteca de Python para HTTP
+✅ **JSON**: el formato de datos común en las API
+✅ **Peticiones GET**: obtienen datos
+✅ **Manejo de errores**: para los problemas de red
+✅ **Datos reales**: construye apps con información en vivo

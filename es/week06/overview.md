@@ -1,89 +1,89 @@
-# Week 6: Lists & Tuples
+# Semana 6: Listas y tuplas
 
 ## Descripción general
 
-Welcome to Week 6! Lists and tuples are fundamental data structures in Python. They let you store collections of data and work with them efficiently.
+¡Te damos la bienvenida a la semana 6! Las listas y las tuplas son estructuras de datos fundamentales de Python. Te permiten guardar colecciones de datos y trabajar con ellas de forma eficiente.
 
-## Watch: Lists & Tuples
+## Mira: listas y tuplas
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week06.html
 :width: 100%
 :label: week06-animation
 
-**Week 6 animation (1:16).** Collections you can change, and collections you can't. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 6 (1:16).** Colecciones que puedes cambiar y colecciones que no. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Lists change**
+**Las listas cambian**
 
-- A list holds items in order, inside square brackets.
-- titles now refers to a list of two strings.
-- Lists are mutable: you can change them after they're made. `.append()` adds an item to the end.
-- Same list, now with three items.
+- Una lista guarda elementos en orden, entre corchetes.
+- Ahora titles se refiere a una lista de dos cadenas.
+- Las listas son mutables: puedes cambiarlas después de crearlas. `.append()` agrega un elemento al final.
+- La misma lista, ahora con tres elementos.
 
-**Sort it**
+**Ordénala**
 
-- Let's sort the titles and keep the result in ranked.
-- titles is now sorted, but ranked is None! `.sort()` changes the list in place and returns None.
-- It's the same trap as print vs. return in Week 4: no return value means None.
-- `sorted()` is different: it leaves the original alone and returns a new, sorted list.
-- Now ranked holds the sorted copy, and titles keeps its original order.
+- Ordenemos los títulos y guardemos el resultado en ranked.
+- titles ya está ordenada, ¡pero ranked vale None! `.sort()` cambia la lista en su lugar y devuelve None.
+- Es la misma trampa que print frente a return en la semana 4: si no hay valor de retorno, hay None.
+- `sorted()` es distinto: deja intacta la original y devuelve una lista nueva ordenada.
+- Ahora ranked guarda la copia ordenada, y titles conserva su orden original.
 
-**Tuples don't**
+**Las tuplas no cambian**
 
-- A tuple uses parentheses. Tuples are immutable: once made, they can't change. Good for a fixed record, like a branch's name and ZIP code.
-- Reading works just like a list. Indexes start at 0, so `branch[0]` is the first item.
-- But what if we try to change an item?
-- Python refuses. That's the point of a tuple: the record stays exactly as it was made.
+- Una tupla usa paréntesis. Las tuplas son inmutables: una vez creadas, no pueden cambiar. Sirven para un registro fijo, como el nombre y el código postal de una sucursal.
+- Leerlas funciona igual que con una lista. Los índices empiezan en 0, así que `branch[0]` es el primer elemento.
+- ¿Pero qué pasa si intentamos cambiar un elemento?
+- Python se niega. Para eso sirve una tupla: el registro se queda exactamente como se creó.
 
-**Key idea:** Lists are mutable. Tuples are immutable. Change a list in place with methods like `.append()` and `.sort()`, which return None. Use `sorted()` for a new list, and a tuple for a record that shouldn't change.
+**Idea clave:** las listas son mutables; las tuplas, inmutables. Cambia una lista en su lugar con métodos como `.append()` y `.sort()`, que devuelven None. Usa `sorted()` para obtener una lista nueva, y una tupla para un registro que no debe cambiar.
 :::
 
 ## Objetivos de aprendizaje
 
 Al terminar esta semana, podrás:
 
-- Create and manipulate lists
-- Use list methods (append, insert, remove, pop, etc.)
-- Slice lists to extract portions
-- Sort and reverse lists
-- Understand when lists are mutable
-- Create and use tuples
-- Understand when to use tuples vs lists
-- Combine lists/tuples with loops
-- Use list comprehensions (introduction)
+- Crear y manipular listas
+- Usar los métodos de listas (append, insert, remove, pop, etc.)
+- Rebanar listas para extraer partes
+- Ordenar e invertir listas
+- Comprender cuándo las listas son mutables
+- Crear y usar tuplas
+- Saber cuándo usar tuplas o listas
+- Combinar listas y tuplas con bucles
+- Usar listas por comprensión (introducción)
 
 ## Temas
 
-1. **Lists Fundamentals**
-   - Creating lists
-   - Accessing elements (indexing)
-   - Slicing lists
-   - List mutability
+1. **Lo básico de las listas**
+   - Crear listas
+   - Acceder a los elementos (índices)
+   - Rebanar listas
+   - Mutabilidad de las listas
 
-2. **List Methods**
-   - Adding: `append()`, `insert()`, `extend()`
-   - Removing: `remove()`, `pop()`, `clear()`
-   - Organizing: `sort()`, `reverse()`
-   - Finding: `index()`, `count()`
+2. **Métodos de listas**
+   - Agregar: `append()`, `insert()`, `extend()`
+   - Quitar: `remove()`, `pop()`, `clear()`
+   - Organizar: `sort()`, `reverse()`
+   - Buscar: `index()`, `count()`
 
-3. **Working with Lists**
-   - Looping through lists
-   - List comprehensions
-   - Nested lists
-   - Copying lists (shallow vs deep)
+3. **Trabajar con listas**
+   - Recorrer listas con bucles
+   - Listas por comprensión
+   - Listas anidadas
+   - Copiar listas (copia superficial frente a copia profunda)
 
-4. **Tuples**
-   - Creating tuples
-   - Tuple immutability
-   - Tuple unpacking
-   - When to use tuples vs lists
+4. **Tuplas**
+   - Crear tuplas
+   - Inmutabilidad de las tuplas
+   - Desempaquetado de tuplas
+   - Cuándo usar tuplas o listas
 
-5. **Practical Applications**
-   - Storing related data
-   - Processing collections
-   - Managing ordered data
-   - Returning multiple values from functions
+5. **Aplicaciones prácticas**
+   - Guardar datos relacionados
+   - Procesar colecciones
+   - Manejar datos ordenados
+   - Devolver varios valores desde una función
 
 ## Tareas de esta semana
 
@@ -91,18 +91,18 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Exercise 4** - Due this week
-- **Weekly Discussion** - Participate in forum
+- **Ejercicio 4**: se entrega esta semana
+- **Discusión semanal**: participa en el foro
 
 ## Lecturas
 
-**Required:**
-- Mastrodomenico, R. (2022) - Chapters 7 & 8
-   - Parker -Chapter 3
-   - Speight - Chapter 8
-   - Review course materials
+**Obligatorias:**
+- Mastrodomenico, R. (2022): capítulos 7 y 8
+   - Parker: capítulo 3
+   - Speight: capítulo 8
+   - Repasa los materiales del curso
 
-**Recommended:**
+**Recomendadas (en inglés):**
 - [W3Schools - Python Lists](https://www.w3schools.com/python/python_lists.asp)
 - [W3Schools - Python Tuples](https://www.w3schools.com/python/python_tuples.asp)
 - [Real Python - Lists and Tuples](https://realpython.com/python-lists-tuples/)
@@ -110,49 +110,49 @@ Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indi
 ## Conceptos clave
 
 ```{important}
-**Lists are mutable** (can be changed).  
-**Tuples are immutable** (cannot be changed).  
+**Las listas son mutables** (se pueden cambiar).  
+**Las tuplas son inmutables** (no se pueden cambiar).  
 
-Use lists when you need to modify data.  
-Use tuples when data shouldn't change.
+Usa listas cuando necesites modificar los datos.  
+Usa tuplas cuando los datos no deban cambiar.
 ```
 
-### Lists vs Tuples
+### Listas frente a tuplas
 
-**Lists:**
-- Mutable - can add, remove, change items
-- Square brackets: `[1, 2, 3]`
-- More memory, slightly slower
-- Use for collections that change
+**Listas:**
+- Mutables: puedes agregar, quitar y cambiar elementos
+- Corchetes: `[1, 2, 3]`
+- Ocupan más memoria y son algo más lentas
+- Úsalas para colecciones que cambian
 
-**Tuples:**
-- Immutable - cannot change after creation
-- Parentheses: `(1, 2, 3)`
-- Less memory, slightly faster
-- Use for fixed data, function returns, dictionary keys
+**Tuplas:**
+- Inmutables: no se pueden cambiar después de crearlas
+- Paréntesis: `(1, 2, 3)`
+- Ocupan menos memoria y son algo más rápidas
+- Úsalas para datos fijos, valores de retorno de funciones y claves de diccionario
 
 ## Lo que vas a construir
 
-This week you'll create programs that:
-- Manage shopping lists
-- Process student grades
-- Organize data collections
-- Track inventory
-- Analyze sequences
+Esta semana crearás programas que:
+- Manejan listas de compras
+- Procesan calificaciones de estudiantes
+- Organizan colecciones de datos
+- Llevan un inventario
+- Analizan secuencias
 
 ## Consejos para tener éxito
 
-1. **Practice indexing** - Remember it starts at 0!
-2. **Try methods** - Experiment with each list method
-3. **Use loops** - Lists and loops work great together
-4. **Understand mutability** - Know when changes affect original
-5. **Choose wisely** - Pick lists or tuples based on needs
+1. **Practica con los índices**: ¡recuerda que empiezan en 0!
+2. **Prueba los métodos**: experimenta con cada método de listas
+3. **Usa bucles**: las listas y los bucles funcionan muy bien juntos
+4. **Comprende la mutabilidad**: sabe cuándo los cambios afectan a la original
+5. **Elige con cuidado**: escoge listas o tuplas según lo que necesites
 
 ---
 
-Let's start with [Lists Fundamentals](lists-basics.md)!
+¡Empecemos con [Lo básico de las listas](lists-basics.md)!
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI list code usually works. Knowing the difference between a copy and a second name for a list is how you catch the times it doesn't. This week's chapters end with an **AI check**.
+El código de listas que escribe la IA suele funcionar. Saber la diferencia entre una copia y un segundo nombre para la misma lista es la forma de detectar las veces en que no funciona. Los capítulos de esta semana terminan con una **comprobación de IA**.
 

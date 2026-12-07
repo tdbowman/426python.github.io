@@ -1,0 +1,103 @@
+### 1 119a1a22
+# Ejercicio de la semana 5: listas y bucles
+
+### 2 275c057b
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week05/LastName_FirstName_Exc4.ipynb)
+#### Bucles, bucles for, bucles while y listas.
+
+### 3 4fe82c46
+**Puntos:** 100 con calificación automática, más 5 puntos extra por el ejercicio adicional con while.
+
+### 4 023b2dd2
+**Entrega:** cámbiale el nombre a `LastName_FirstName_Exc4.ipynb` y súbelo a la tarea de Canvas
+**Exercise 4 — Loops**.
+
+### 5 635a9ba4
+### Propósito:
+Los bucles son fundamentales para automatizar tareas repetitivas, algo que se necesita a menudo en el desarrollo de software, como procesar conjuntos de datos o automatizar tareas del sistema.
+
+### 6 900b34e2
+### Habilidades:
+Escribir y entender bucles for.
+Sumar los valores de una lista.
+Conocimientos:
+
+### 7 df32450b
+### Recursos:
+- [Bucles](https://docs.python.org/es/3/tutorial/controlflow.html#for-statements)
+- [Listas](https://docs.python.org/es/3/tutorial/datastructures.html#more-on-lists)
+- [Módulo random](https://docs.python.org/es/3/library/random.html)
+- [W3Schools - Random Module](https://www.w3schools.com/python/module_random.asp) (en inglés)
+
+### 9 30a6fe02
+Cada ejercicio da crédito parcial, así que casi acertar no es un cero.
+
+### 10 f2df738d
+sáltate la línea def
+
+### 11 cb84a020
+## Ejercicio 1: genera una lista de 10 números aleatorios (25 pts)
+
+### 12 06bae93a
+Usa el módulo `random` para construir una lista llamada `random_numbers` que contenga al
+menos diez (10) números aleatorios.
+
+### 13 00001ea3
+Cualquier tipo de número sirve (`randint`, `uniform`, …), siempre que haya diez o
+más y no todos tengan el mismo valor.
+
+### 14 a0586bce
+Escribe código que genere de forma programática una lista de al menos diez (10) números aleatorios
+
+### 15 9681aa50
+Usa el módulo random. Llama a tu lista: random_numbers
+
+### 17 d1d7a546
+## Ejercicio 2: suma la lista con un bucle for (75 pts)
+
+### 18 a5debf0c
+Escribe una función llamada `sum_with_loop(numbers)` que use un **bucle for** para sumar
+los números de la lista que recibe y devuelva el total.
+
+### 19 3141999f
+Reglas:
+- Usa un bucle `for`. **No** uses la función integrada `sum()`: justamente estás
+  practicando hacerlo a mano.
+- Una lista vacía debe devolver `0`.
+
+### 20 be107862
+Luego úsala para asignar a `total_sum` el total de tus `random_numbers`.
+
+### 21 22f7730d
+Escribe una función que use un bucle for para recorrer una lista
+
+### 22 9351258f
+y calcular la suma de los números
+
+### 23 4291ab02
+Empieza un total acumulado, recorre los números, suma cada uno y devuelve el total
+
+### 25 f7f66d38
+## EXTRA: usa un bucle while (+5 pts extra)
+
+### 26 0b578e58
+Escribe `sum_with_while(numbers)` para que haga el mismo trabajo con un bucle **while** y
+una variable contador.
+
+### 27 0d9a5374
+1. El mismo trabajo que sum_with_loop, pero con un bucle while y un contador
+
+### 28 02735471
+2. Devuelve el total
+
+### 31 18e49194
+### Lista de verificación para la entrega
+
+### 32 e575d9d1
+- [ ] Ejecutaste la celda auxiliar del principio
+- [ ] Todas las celdas de prueba muestran ✅
+- [ ] Tu puntuación es de al menos 80/100
+- [ ] Cambiaste el nombre del archivo a: `LastName_FirstName_Exc4.ipynb`
+
+### 33 d89dd0fb
+**Entrégalo en:** la tarea de Canvas **Exercise 4 — Loops**

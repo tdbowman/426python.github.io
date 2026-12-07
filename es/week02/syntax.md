@@ -1,25 +1,25 @@
-# Python Syntax Fundamentals
+# Fundamentos de la sintaxis de Python
 
-## What is Syntax?
+## ¿Qué es la sintaxis?
 
-**Syntax** refers to the set of rules that define how a Python program is written and interpreted. Just like grammar in human languages, programming syntax determines what is "correct" code.
+La **sintaxis** es el conjunto de reglas que definen cómo se escribe y se interpreta un programa de Python. Igual que la gramática en los idiomas humanos, la sintaxis de programación determina qué código es "correcto".
 
-Think of it this way:
-- **English**: "I am learning Python" (correct grammar)
-- **English**: "Python learning am I" (incorrect grammar, but might be understood)
-- **Python**: Code must follow exact syntax rules or it won't run at all!
+Piénsalo así:
+- **Español**: "Estoy aprendiendo Python" (gramática correcta)
+- **Español**: "Python aprendiendo estoy" (gramática incorrecta, aunque quizá se entienda)
+- **Python**: ¡el código debe seguir las reglas de sintaxis al pie de la letra o no se ejecuta en absoluto!
 
-## Indentation: Python's Special Rule
+## La indentación: la regla especial de Python
 
 ```{important}
-Python uses **indentation** (spaces or tabs at the beginning of lines) to define code blocks. This is unique to Python - most other languages use curly braces `{}` or keywords.
+Python usa la **indentación** (espacios o tabulaciones al principio de las líneas) para definir los bloques de código. Esto es propio de Python: la mayoría de los demás lenguajes usan llaves `{}` o palabras clave.
 ```
 
-### Why Indentation Matters
+### Por qué importa la indentación
 
-In Python, indentation is **not** just for readability - it's **required** for the code to run. Indentation tells Python which lines of code belong together.
+En Python, la indentación **no** es solo para que se lea mejor: es **obligatoria** para que el código se ejecute. La indentación le dice a Python qué líneas de código van juntas.
 
-### Correct Indentation
+### Indentación correcta
 
 ```python
 if 5 > 2:
@@ -31,12 +31,12 @@ if 5 > 2:
 Five is greater than two!
 ```
 
-In this example:
-- The `if` statement ends with a colon `:`
-- The `print()` statement is **indented** (moved to the right with a tab or spaces)
-- This indentation tells Python: "Execute this print statement ONLY if the condition is True"
+En este ejemplo:
+- La sentencia `if` termina con dos puntos `:`
+- La sentencia `print()` está **indentada** (desplazada a la derecha con una tabulación o espacios)
+- Esa indentación le dice a Python: "Ejecuta este print SOLO si la condición es True"
 
-### Incorrect Indentation - Error!
+### Indentación incorrecta: ¡error!
 
 ```python
 if 5 > 2:
@@ -48,16 +48,16 @@ print("Five is greater than two!")
 IndentationError: expected an indented block
 ```
 
-Without indentation, Python doesn't know that the `print()` statement should be executed as part of the `if` block. The error message even tells us what's wrong!
+Sin indentación, Python no sabe que la sentencia `print()` debe ejecutarse como parte del bloque `if`. ¡El propio mensaje de error nos dice qué está mal!
 
-### How Much Indentation?
+### ¿Cuánta indentación?
 
-The Python community standard (PEP 8) recommends **4 spaces** for each indentation level. However:
-- You can use tabs OR spaces
-- You must be **consistent** - don't mix tabs and spaces!
-- Most code editors (including Jupyter) automatically use 4 spaces when you press Tab
+El estándar de la comunidad de Python (PEP 8) recomienda **4 espacios** por cada nivel de indentación. Sin embargo:
+- Puedes usar tabulaciones O espacios
+- Debes ser **constante**: ¡no mezcles tabulaciones y espacios!
+- La mayoría de los editores (incluido Jupyter) usan 4 espacios automáticamente cuando presionas Tab
 
-### Example: Multiple Indentation Levels
+### Ejemplo: varios niveles de indentación
 
 ```python
 age = 20
@@ -73,31 +73,31 @@ else:
     print("You are a minor")
 ```
 
-Notice how we have **two levels** of indentation:
-1. Code inside the first `if` is indented once
-2. Code inside the nested `if`/`else` is indented twice
+Fíjate en que hay **dos niveles** de indentación:
+1. El código dentro del primer `if` está indentado una vez
+2. El código dentro del `if`/`else` anidado está indentado dos veces
 
-## Code Blocks
+## Bloques de código
 
-A **code block** is a group of statements that are treated as a single unit. In Python, code blocks are defined by:
+Un **bloque de código** es un grupo de sentencias que se trata como una sola unidad. En Python, los bloques de código se definen con:
 
-1. **A colon `:` at the end of the previous line**
-2. **Indentation of all lines in the block**
+1. **Dos puntos `:` al final de la línea anterior**
+2. **La indentación de todas las líneas del bloque**
 
-### Common Code Blocks
+### Bloques de código comunes
 
-You'll use indented code blocks for:
-- `if`/`elif`/`else` statements (we'll learn more about these soon)
-- `for` loops (coming in Week 5)
-- `while` loops (coming in Week 5)
-- Functions (coming in Week 4)
-- Classes (advanced topic)
+Usarás bloques de código indentados para:
+- Sentencias `if`/`elif`/`else` (pronto aprenderemos más sobre ellas)
+- Bucles `for` (llegan en la semana 5)
+- Bucles `while` (llegan en la semana 5)
+- Funciones (llegan en la semana 4)
+- Clases (tema avanzado)
 
-## Line Breaks and Continuation
+## Saltos de línea y continuación
 
-### Single Statement Per Line
+### Una sentencia por línea
 
-Typically, each Python statement goes on its own line:
+Normalmente, cada sentencia de Python va en su propia línea:
 
 ```python
 name = "Alice"
@@ -105,55 +105,55 @@ age = 25
 city = "Chicago"
 ```
 
-### Long Lines
+### Líneas largas
 
-If a line is too long, you can break it up using a backslash `\`:
+Si una línea es demasiado larga, puedes dividirla con una barra invertida `\`:
 
 ```python
 total = 1 + 2 + 3 + 4 + 5 + \
         6 + 7 + 8 + 9 + 10
 ```
 
-Or, if you're inside parentheses, brackets, or braces, Python automatically allows line breaks:
+O, si estás dentro de paréntesis, corchetes o llaves, Python permite los saltos de línea automáticamente:
 
 ```python
 total = (1 + 2 + 3 + 4 + 5 +
          6 + 7 + 8 + 9 + 10)
 ```
 
-### PEP 8 Guideline
+### Pauta de PEP 8
 
 ```{tip}
-**Maximum line length:** PEP 8 recommends keeping lines under 79 characters. This makes code easier to read, especially when viewing multiple files side-by-side.
+**Longitud máxima de línea:** PEP 8 recomienda que las líneas tengan menos de 79 caracteres. Así el código se lee mejor, sobre todo cuando ves varios archivos uno al lado del otro.
 ```
 
-## Comments: Documenting Your Code
+## Comentarios: documentar tu código
 
-Comments are notes in your code that Python ignores. They're for human readers (including your future self!).
+Los comentarios son notas en tu código que Python ignora. Son para las personas que lo leen (¡incluido tu yo del futuro!).
 
-### Single-Line Comments
+### Comentarios de una línea
 
-Use the `#` symbol:
+Usa el símbolo `#`:
 
 ```python
-# This is a comment
-print("Hello")  # This is also a comment
+# Esto es un comentario
+print("Hello")  # Esto también es un comentario
 ```
 
-Everything after `#` on that line is ignored by Python.
+Python ignora todo lo que va después de `#` en esa línea.
 
-### Multi-Line Comments
+### Comentarios de varias líneas
 
-Python doesn't have official multi-line comments, but there are two approaches:
+Python no tiene comentarios de varias líneas oficiales, pero hay dos opciones:
 
-**Option 1: Multiple single-line comments**
+**Opción 1: varios comentarios de una línea**
 ```python
-# This is a longer comment
-# that spans multiple lines
-# for detailed explanations
+# Este es un comentario más largo
+# que ocupa varias líneas
+# para explicaciones detalladas
 ```
 
-**Option 2: Multi-line string (not officially a comment)**
+**Opción 2: una cadena de varias líneas (no es oficialmente un comentario)**
 ```python
 """
 This is technically a string, not a comment.
@@ -162,72 +162,72 @@ Python ignores it, so it acts like a comment.
 """
 ```
 
-### When to Use Comments
+### Cuándo usar comentarios
 
 ```python
-# Good comments explain WHY, not WHAT
-user_count = user_count + 1  # Bad: comment just repeats the code
-user_count = user_count + 1  # Good: increment for new registration
+# Los buenos comentarios explican el PORQUÉ, no el QUÉ
+user_count = user_count + 1  # Malo: el comentario solo repite el código
+user_count = user_count + 1  # Bueno: se incrementa por cada nuevo registro
 ```
 
-**Best practices:**
-- Explain complex logic
-- Document assumptions
-- Note why you made specific choices
-- Describe the purpose of code sections
-- **Don't** just repeat what the code obviously does
+**Buenas prácticas:**
+- Explica la lógica complicada
+- Documenta los supuestos
+- Anota por qué tomaste ciertas decisiones
+- Describe el propósito de cada sección del código
+- **No** te limites a repetir lo que el código hace a simple vista
 
-## Common Syntax Errors
+## Errores de sintaxis comunes
 
-### 1. Missing Colon
+### 1. Faltan los dos puntos
 
 ```python
 # ERROR:
 if x > 5
     print("Greater than 5")
 
-# CORRECT:
+# CORRECTO:
 if x > 5:
     print("Greater than 5")
 ```
 
-### 2. Inconsistent Indentation
+### 2. Indentación inconsistente
 
 ```python
 # ERROR:
 if x > 5:
     print("Line 1")
-      print("Line 2")  # Extra spaces!
+      print("Line 2")  # ¡Espacios de más!
   
-# CORRECT:
+# CORRECTO:
 if x > 5:
     print("Line 1")
     print("Line 2")
 ```
 
-### 3. Missing Quotation Marks
+### 3. Faltan comillas
 
 ```python
 # ERROR:
 message = Hello World
 
-# CORRECT:
+# CORRECTO:
 message = "Hello World"
 ```
 
-### 4. Unmatched Parentheses
+### 4. Paréntesis sin cerrar
 
 ```python
 # ERROR:
 print("Hello"
 
-# CORRECT:
+# CORRECTO:
 print("Hello")
 ```
 
-## Reading Error Messages
+## Leer los mensajes de error
 
-When you make a syntax error, Python gives you helpful information:
+Cuando cometes un error de sintaxis, Python te da información útil:
 
 ```
   File "<ipython-input-7>", line 2
@@ -236,18 +236,18 @@ When you make a syntax error, Python gives you helpful information:
 IndentationError: expected an indented block
 ```
 
-This tells you:
-- **Where**: Line 2
-- **What**: The problem is with indentation
-- **Why**: Python expected an indented block but didn't find one
+Esto te dice:
+- **Dónde**: en la línea 2
+- **Qué**: el problema está en la indentación
+- **Por qué**: Python esperaba un bloque indentado y no lo encontró
 
 ```{tip}
-**Error messages are your friend!** Read them carefully - they usually tell you exactly what's wrong and where to look.
+**¡Los mensajes de error son tus amigos!** Léelos con atención: normalmente te dicen exactamente qué está mal y dónde buscar.
 ```
 
-## Practice: Spotting Syntax Errors
+## Práctica: encuentra los errores de sintaxis
 
-Can you find the errors in this code?
+¿Puedes encontrar los errores en este código?
 
 ```python
 name = "Alice
@@ -258,14 +258,14 @@ if age >= 18
 ```
 
 <details>
-<summary>Click to see the answers</summary>
+<summary>Haz clic para ver las respuestas</summary>
 
-**Errors:**
-1. Line 1: Missing closing quotation mark after "Alice"
-2. Line 3: Missing colon `:` after the if condition
-3. Line 5: Missing parentheses around `"Can vote"` in print function
+**Errores:**
+1. Línea 1: falta la comilla de cierre después de "Alice"
+2. Línea 3: faltan los dos puntos `:` después de la condición del if
+3. Línea 5: faltan los paréntesis alrededor de `"Can vote"` en la función print
 
-**Corrected code:**
+**Código corregido:**
 ```python
 name = "Alice"
 age = 25
@@ -277,39 +277,39 @@ if age >= 18:
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI almost always writes code with correct syntax, and it can explain any error message you paste into it.
+**Qué hacen aquí las herramientas de IA.** La IA casi siempre escribe código con la sintaxis correcta, y puede explicar cualquier mensaje de error que le pegues.
 
-**What you need to know to check them.** How to read an error message yourself: the line number, the error type, and what indentation, colons, and quotes mean to Python.
+**Lo que necesitas saber para revisarlas.** Cómo leer tú mismo un mensaje de error: el número de línea, el tipo de error y lo que significan para Python la indentación, los dos puntos y las comillas.
 
-**Try it.** Pick one of the error examples on this page. Read the error message and fix it yourself first, then ask an AI to explain it. Did it find the same cause? (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Elige uno de los ejemplos de error de esta página. Lee el mensaje de error y corrígelo tú primero; luego pídele a una IA que lo explique. ¿Encontró la misma causa? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 
 ## Resumen
 
-Key syntax rules to remember:
+Reglas de sintaxis clave que debes recordar:
 
-✅ **Indentation defines code blocks** - use 4 spaces consistently  
-✅ **Colons `:` introduce code blocks** - if, for, while, functions  
-✅ **Comments use `#`** - explain your code for others (and yourself)  
-✅ **One statement per line** - unless using continuation  
-✅ **Error messages help** - read them carefully!  
+✅ **La indentación define los bloques de código**: usa 4 espacios de forma constante  
+✅ **Los dos puntos `:` abren bloques de código**: if, for, while, funciones  
+✅ **Los comentarios usan `#`**: explica tu código para los demás (y para ti)  
+✅ **Una sentencia por línea**: salvo que uses continuación  
+✅ **Los mensajes de error ayudan**: ¡léelos con atención!  
 
 ## ¡Pruébalo tú!
 
 ```{admonition} Ejercicio de práctica
 :class: tip
 
-Open a new Jupyter notebook cell and:
+Abre una celda nueva en un cuaderno de Jupyter y:
 
-1. Write an if statement that checks if a number is positive
-2. Include proper indentation
-3. Add a comment explaining what the code does
-4. Try removing the indentation and see what error you get
-5. Try removing the colon and see what error you get
+1. Escribe una sentencia if que compruebe si un número es positivo
+2. Usa la indentación correcta
+3. Agrega un comentario que explique qué hace el código
+4. Quita la indentación y mira qué error obtienes
+5. Quita los dos puntos y mira qué error obtienes
 
-Experiment with breaking the code - this helps you understand what each syntax rule does!
+¡Experimenta rompiendo el código: así entiendes qué hace cada regla de sintaxis!
 ```
 
 ---
 
-**Next:** Learn about [Data Types](data-types.md) in Python!
+**Siguiente:** ¡aprende sobre los [Tipos de datos](data-types.md) en Python!

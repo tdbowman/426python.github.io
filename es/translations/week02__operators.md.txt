@@ -1,0 +1,437 @@
+### 1 fa3f36af
+# Operadores y manipulación de cadenas
+
+### 2 f70886fb
+## Operadores matemáticos
+
+### 3 746582ac
+Python admite todas las operaciones matemáticas que esperarías de una calculadora, ¡y más!
+
+### 4 26b53166
+### Operadores aritméticos básicos
+
+### 5 b19ce1c8
+| Operador | Nombre | Ejemplo | Resultado |
+|----------|------|---------|--------|
+| `+` | Suma | `5 + 3` | `8` |
+| `-` | Resta | `5 - 3` | `2` |
+| `*` | Multiplicación | `5 * 3` | `15` |
+| `/` | División | `5 / 2` | `2.5` |
+| `//` | División entera | `5 // 2` | `2` |
+| `%` | Módulo (resto) | `5 % 2` | `1` |
+| `**` | Potencia | `5 ** 2` | `25` |
+
+### 6 bc5983fc
+### Ejemplos
+
+### 7 8e8428e8
+Suma
+
+### 8 99b8f324
+Salida: 15
+
+### 9 a5b58ce4
+Resta
+
+### 10 13a613ff
+Salida: 5
+
+### 11 2b9ee6e2
+Multiplicación
+
+### 12 a7603bb1
+Salida: 50
+
+### 13 275b6a85
+División (siempre devuelve un float)
+
+### 14 4ea00cca
+Salida: 2.0
+
+### 15 9a40d8d6
+### División: / frente a //
+
+### 16 d5a4d61c
+Python tiene **dos** operadores de división:
+- `/`: división normal (devuelve un float)
+- `//`: división entera (devuelve un entero, redondeado hacia abajo)
+
+### 17 46acae67
+División normal
+
+### 18 8aeba686
+Salida: 3.5
+
+### 19 410dbfc4
+División entera (redondea hacia abajo)
+
+### 20 d90e1f80
+Salida: 3
+
+### 21 122a4710
+También funciona con números negativos
+
+### 22 bbc0e51c
+Salida: -4 (redondea hacia abajo, al número más negativo)
+
+### 23 2b3a295b
+### El operador módulo %
+
+### 24 11d897d3
+El operador módulo `%` te da el **resto** de una división:
+
+### 25 87256cf2
+Salida: 1 (7 entre 2 da 3 y sobra 1)
+
+### 26 87bd4784
+Salida: 1 (10 entre 3 da 3 y sobra 1)
+
+### 27 d47a773d
+Salida: 3 (15 entre 4 da 3 y sobran 3)
+
+### 28 ef2ccb0f
+Uso común: comprobar si un número es par o impar
+
+### 29 ffbb62c2
+### Potencia **
+
+### 30 795c7d63
+Usa `**` para elevar un número a una potencia:
+
+### 31 65e221cc
+Elevar un número al cuadrado
+
+### 32 c0a27528
+Salida: 25 (5 al cuadrado)
+
+### 33 c5df04a2
+Elevar un número al cubo
+
+### 34 73c356ec
+Salida: 8 (2 al cubo)
+
+### 35 95ef0b39
+Raíz cuadrada (elevar a la potencia 0.5)
+
+### 36 b7c050c0
+Salida: 4.0
+
+### 37 066e60b5
+## Orden de las operaciones (jerarquía)
+
+### 38 da573064
+Python sigue el orden estándar de las operaciones matemáticas (en inglés se recuerda con la sigla PEMDAS):
+
+### 39 48a89173
+1. **P**aréntesis
+2. **E**xponentes (potencias)
+3. **M**ultiplicación y **D**ivisión (de izquierda a derecha)
+4. **A**dición (suma) y **S**ustracción (resta) (de izquierda a derecha)
+
+### 40 bc5983fc
+### Ejemplos
+
+### 41 204bedbb
+Sin paréntesis
+
+### 42 6e9307de
+Salida: 7 (primero la multiplicación: 1 + 6)
+
+### 43 64de9959
+Con paréntesis
+
+### 44 da76f72a
+Salida: 9 (primero los paréntesis: 3 * 3)
+
+### 45 1af7d3a9
+Expresión compleja
+
+### 46 446a970e
+Salida: 3.0
+
+### 47 c233c5e6
+**Paso a paso:**
+
+### 48 981b15ea
+((((13 + 5) * 2) - 4) / 2) - 13
+(((18 * 2) - 4) / 2) - 13        # Primero los paréntesis más internos
+((36 - 4) / 2) - 13              # Los siguientes paréntesis
+(32 / 2) - 13                     # División
+16 - 13                           # Resta
+3
+
+### 49 4d22b58a
+**Si tienes dudas, ¡usa paréntesis!** Hacen tu código más legible y garantizan que las operaciones ocurran en el orden que quieres.
+
+### 50 d7f5a20c
+## Operadores de comparación
+
+### 51 06a44759
+Los operadores de comparación comparan dos valores y devuelven `True` o `False`:
+
+### 52 4c2bac1d
+| Operador | Significado | Ejemplo | Resultado |
+|----------|---------|---------|--------|
+| `==` | Igual a | `5 == 5` | `True` |
+| `!=` | Distinto de | `5 != 3` | `True` |
+| `>` | Mayor que | `5 > 3` | `True` |
+| `<` | Menor que | `5 < 3` | `False` |
+| `>=` | Mayor o igual que | `5 >= 5` | `True` |
+| `<=` | Menor o igual que | `5 <= 3` | `False` |
+
+### 53 d526c714
+### Error común: = frente a ==
+
+### 54 fdcb2dac
+**No los confundas:**
+- `=` sirve para la **asignación** (guardar un valor)
+- `==` sirve para la **comparación** (comprobar igualdad)
+
+### 55 4a663a1b
+Asignación (=)
+
+### 56 30cf7ebb
+Guarda el valor 5 en la variable x
+
+### 57 bf296e24
+Comparación (==)
+
+### 58 b05f51a0
+Comprueba si x es igual a 5
+
+### 59 69f115d4
+## Trabajar con distintos tipos de datos
+
+### 60 7a6dcd9c
+### Números (int y float)
+
+### 61 22ad0536
+Cuando usas operadores con números, el resultado depende de los tipos:
+
+### 62 db58df29
+int + int = int
+
+### 63 07f48d1f
+<class 'int'>
+
+### 64 f936d379
+float + float = float
+
+### 65 1c737bef
+<class 'float'>
+
+### 66 0a4bcd6b
+int + float = float (Python convierte a float)
+
+### 68 e6e02b31
+La división siempre devuelve un float
+
+### 69 0619a2bd
+<class 'float'> (aunque sea 5.0)
+
+### 70 3b3d9301
+### Las cadenas y el operador +
+
+### 71 d502e102
+Con cadenas, `+` significa **concatenación** (unir cadenas), NO suma:
+
+### 72 c4cf2433
+Concatenación de cadenas
+
+### 73 05f097a8
+Salida: John Doe
+
+### 74 667d639b
+Varias concatenaciones
+
+### 75 e48e29d5
+### Repetir cadenas con *
+
+### 76 99ebfdb1
+Puedes usar `*` para repetir cadenas:
+
+### 77 d7a740d5
+Salida: HaHaHa
+
+### 78 cad95134
+Salida: ====================
+
+### 79 86571539
+Salida: ----------
+
+### 80 c4dcd752
+## Errores de tipo comunes
+
+### 81 bc6665c5
+### No se puede concatenar una cadena y un número
+
+### 82 0eadff99
+Esto causa un ERROR:
+
+### 83 5273ef40
+¡TypeError!
+
+### 84 1e0f690d
+**Mensaje de error:**
+
+### 85 b4817276
+TypeError: can only concatenate str (not "int") to str
+
+### 86 18194668
+Python no te deja sumar directamente una cadena y un número: tienes que convertir uno de los dos para que coincidan los tipos.
+
+### 87 a67de47e
+## Conversión de tipos
+
+### 88 71aa3bac
+Usa estas funciones para convertir de un tipo a otro:
+
+### 89 dd965ae9
+| Función | Propósito | Ejemplo |
+|----------|---------|---------|
+| `str()` | Convertir a cadena | `str(42)` → `"42"` |
+| `int()` | Convertir a entero | `int("42")` → `42` |
+| `float()` | Convertir a float | `float("3.14")` → `3.14` |
+| `bool()` | Convertir a booleano | `bool(1)` → `True` |
+
+### 90 5f0168cf
+### Convertir números en cadenas
+
+### 91 e645c32c
+Convierte el número en cadena
+
+### 92 3f8f61e7
+Salida: The answer is: 42
+
+### 93 75548797
+### Convertir cadenas en números
+
+### 94 216425d9
+De cadena a entero
+
+### 95 1c59c6ce
+Salida: 30
+
+### 96 0b947b39
+De cadena a float
+
+### 97 7e3ac772
+Salida: 39.98
+
+### 98 b22ae4e9
+### Errores de conversión
+
+### 99 d981d5eb
+Cuidado: no todas las conversiones son posibles:
+
+### 100 a9ae4006
+Esto funciona:
+
+### 101 fed5c67e
+Devuelve 42
+
+### 103 6e5cbd2a
+ValueError: invalid literal for int()
+
+### 105 3ca74770
+Devuelve 3.14
+
+### 108 da7dc0d7
+Usa int(float("3.14")) en su lugar
+
+### 109 2da3a956
+## Métodos de cadenas (adelanto)
+
+### 110 cc43c54f
+Python tiene muchos métodos integrados para trabajar con cadenas. Aquí va un adelanto (los veremos con más detalle en la semana 3):
+
+### 111 4e4ec672
+Convierte a mayúsculas
+
+### 112 4b68507f
+HELLO WORLD
+
+### 113 6a84a202
+Convierte a minúsculas
+
+### 114 2aae6c35
+hello world
+
+### 115 eee7206a
+Reemplaza texto
+
+### 116 422fbfbc
+Hello Python
+
+### 117 91b0023d
+Divide en palabras
+
+### 118 6467c949
+['Hello', 'World']
+
+### 120 63b16dac
+### Ejemplo 1: calcular promedios
+
+### 121 a7de164f
+Calcula el promedio de tres calificaciones de examen
+
+### 122 322e78d6
+Salida: Average score: 85.0
+
+### 123 62de7172
+### Ejemplo 2: conversión de temperatura
+
+### 124 92f79782
+Convierte de Fahrenheit a Celsius
+
+### 125 cf91e199
+Fórmula: C = (F - 32) * 5/9
+
+### 126 5de4744f
+Salida: 98.6 °F is 37.0 °C
+
+### 127 8dac0fe9
+### Ejemplo 3: construir mensajes
+
+### 128 f7cec402
+Crea un saludo personalizado
+
+### 129 a041cc81
+Salida: Hello, Alice! You are 25 years old and you live in Chicago.
+
+### 131 e3a7a60f
+**Qué hacen aquí las herramientas de IA.** La IA escribe cálculos rápidamente, elige entre `/`, `//` y `%` y convierte los tipos por ti.
+
+### 132 0489352a
+**Lo que necesitas saber para revisarlas.** La división frente a la división entera, el resto, la precedencia de los operadores y qué pasa cuando sumas una cadena y un número.
+
+### 133 f3ff8c14
+**Pruébalo.** Pídele a una IA código que reparta una multa de $100 en partes iguales entre 3 usuarios. ¿Qué pasa con el centavo que sobra? (No es para trabajos calificados; consulta la política de uso de IA del curso.)
+
+### 135 1695a0cb
+Conceptos clave:
+
+### 136 ede895c0
+✅ **Operadores aritméticos**: `+`, `-`, `*`, `/`, `//`, `%`, `**`
+✅ **Orden de las operaciones**: jerarquía (usa paréntesis para mayor claridad)
+✅ **Operadores de comparación**: `==`, `!=`, `>`, `<`, `>=`, `<=`
+✅ **Concatenación de cadenas**: usa `+` para unir cadenas
+✅ **Conversión de tipos**: `str()`, `int()`, `float()` para convertir tipos
+✅ **Cuidado con los errores de tipo**: no puedes mezclar cadenas y números sin convertir
+
+### 139 0a6fe3ad
+Crea una celda en un cuaderno de Jupyter y escribe código para:
+
+### 140 1369d7af
+1. Calcular el área de un círculo (π × r²) con radio = 5
+   - Pista: usa 3.14159 para π, o `**` para elevar al cuadrado
+2. Convertir una temperatura de Celsius a Fahrenheit
+   - Fórmula: F = C × 9/5 + 32
+3. Crear una cadena que diga "I am [age] years old" con variables y concatenación
+4. Calcular cuánto sería una propina del 15 % sobre una cuenta de restaurante de $47.50
+
+### 141 940d073d
+¡Intenta hacer cada cálculo e imprime los resultados con mensajes descriptivos!
+
+### 142 7d9cdfe6
+**Siguiente:** ¡practica con el [cuaderno interactivo de tipos de datos](data-types.ipynb)!

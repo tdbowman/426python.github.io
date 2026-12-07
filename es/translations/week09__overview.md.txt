@@ -1,0 +1,104 @@
+### 1 a84bf2a1
+# Semana 9: Archivos
+
+### 3 d14e7970
+¡Te damos la bienvenida a la semana 9! Manejar archivos permite que tus programas lean y escriban datos, y eso los hace verdaderamente útiles en las aplicaciones del mundo real.
+
+### 4 5e22e2ed
+## Mira: archivos
+
+### 5 3bb8caff
+**Animación de la semana 9 (1:10).** Guardar datos para que sobrevivan a tu programa, y volver a leerlos. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
+
+### 7 a48190ac
+**Escribe un archivo**
+
+### 8 79c4bc49
+- `open()` se conecta a un archivo. "w" significa escribir. El bloque with cierra el archivo por ti cuando termina.
+- "w" crea loans.txt, vacío y listo para escribir.
+- `write()` le entrega texto a Python, que lo guarda en el archivo al cerrarlo. `\n` es el carácter de salto de línea: termina cada línea.
+- Cuando el bloque with termina, Python cierra el archivo y todo queda guardado en el disco.
+
+### 9 3e85c722
+**"w" empieza de cero**
+
+### 10 16d197c2
+- Más tarde se presta un título nuevo, así que ejecutamos este programa para guardarlo.
+- "w" vacía el archivo en cuanto lo abre. Dune y Beloved ya desaparecieron.
+- Solo queda Neuromancer. Ningún error, solo datos perdidos.
+
+### 11 ef2d6b0f
+**"a" agrega al final**
+
+### 12 24806416
+- Empecemos otra vez con Dune y Beloved, y abramos el archivo con "a" (de *append*, agregar).
+- "a" conserva lo que hay y agrega al final.
+
+### 13 88f5b643
+**Vuelve a leerlo**
+
+### 14 85c5b906
+- Sin modo, `open()` lee. Un bucle for recorre el archivo línea por línea.
+- Cada línea llega como una cadena que todavía termina en `\n`. `.strip()` lo quita antes de imprimir. Incluso los números de un archivo vuelven como cadenas.
+
+### 15 13f4cf3d
+**Idea clave:** usa with `open()` para leer y escribir archivos. "w" borra primero el archivo, "a" agrega al final y sin modo se lee. Todo lo que lees de un archivo de texto es una cadena.
+
+### 17 44513562
+- Abrir, leer, escribir y cerrar archivos
+- Usar administradores de contexto (la sentencia `with`)
+- Manejar distintos modos de archivo
+- Trabajar con archivos CSV
+- Procesar archivos de texto línea por línea
+- Manejar con elegancia los errores de archivos
+
+### 19 bf391612
+1. **Lo básico de los archivos**
+   - Abrir y cerrar archivos
+   - Modos de archivo (r, w, a, r+, etc.)
+   - La sentencia `with`
+
+### 20 8f54801b
+2. **Leer archivos**
+   - `read()`: lee el archivo completo
+   - `readline()`: lee una línea
+   - `readlines()`: lee todas las líneas como lista
+   - Recorrer archivos con bucles
+
+### 21 74da1ed9
+3. **Escribir archivos**
+   - Escribir texto
+   - Agregar al final de un archivo
+   - Escribir listas
+
+### 22 a82294bc
+4. **Archivos CSV**
+   - Leer CSV con el módulo csv
+   - Escribir archivos CSV
+   - Trabajar con encabezados
+
+### 23 bcee9126
+5. **Aplicaciones prácticas**
+   - Archivos de registro (logs)
+   - Procesamiento de datos
+   - Archivos de configuración
+   - Informes
+
+### 26 af6deeb0
+- **Discusión semanal**: participa en el foro
+
+### 28 336b285d
+**Obligatorias:**
+- Mastrodomenico: capítulo 14
+   - Parker: capítulo 5
+   - Repasa los materiales del curso sobre módulos
+
+### 29 4e5f8e36
+**Recomendada (en inglés):**
+- [Geeks for Geeks - File Handling](https://www.geeksforgeeks.org/python/file-handling-python/)
+
+### 30 941394d1
+¡Empecemos con las [Operaciones con archivos](files-basics.md)!
+
+### 32 77bcfa8e
+El código de archivos que escribe la IA funciona, pero puede sobrescribir tus datos. Los modos de archivo, las rutas y las codificaciones son la forma de asegurarte de que haga lo que querías. Los capítulos de esta semana terminan con una **comprobación de IA**.

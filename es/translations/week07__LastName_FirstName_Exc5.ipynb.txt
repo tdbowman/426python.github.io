@@ -1,0 +1,111 @@
+### 1 9fd0c6ae
+# Ejercicio de la semana 7: diccionarios
+
+### 2 ecb901eb
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week07/LastName_FirstName_Exc5.ipynb)
+
+### 3 20944087
+Los diccionarios son clave para manejar datos estructurados; se usan en muchas
+aplicaciones, como la indexación de datos, las consultas a bases de datos y la
+gestión de configuraciones en los sistemas de software.
+
+### 4 d71250a3
+**Puntos:** 4 ejercicios × 25 = **100**, con calificación automática y crédito parcial.
+
+### 5 c28b7794
+**Entrega:** cámbiale el nombre a `LastName_FirstName_Exc5.ipynb` y súbelo a la tarea de Canvas
+**Exercise 5 — Dictionaries**.
+
+### 6 1d216475
+### Propósito:
+Los diccionarios son clave para manejar datos estructurados; se usan en muchas aplicaciones, como la indexación de datos, las consultas a bases de datos y la gestión de configuraciones en los sistemas de software.
+
+### 7 1ff0e98e
+### Habilidades:
+- Crear y manipular diccionarios.
+- Comprender el almacenamiento de datos en pares clave-valor.
+
+### 8 31b8c930
+### Recursos:
+- [Diccionarios](https://docs.python.org/es/3/tutorial/datastructures.html#dictionaries)
+- [RealPython - Dictionaries](https://realpython.com/python-dicts/) (en inglés)
+
+### 9 d19baf35
+## RECUERDA:
+- Imprime el diccionario completo después de cada operación.
+- Incluye comentarios que expliquen cómo se manipulan los datos en cada paso, y recuerda: ¡haz todo esto en varias celdas!
+
+### 11 30a6fe02
+Cada ejercicio da crédito parcial, así que casi acertar no es un cero.
+
+### 12 b465edd9
+## Ejercicio 1: crear un diccionario (25 pts)
+
+### 13 7896c3b6
+Crea una agenda telefónica llamada `phone_book`: un diccionario con al menos cinco (5)
+entradas, donde cada **clave** sea el nombre de una persona (una cadena) y cada **valor**
+su número de teléfono (también una cadena).
+
+### 14 24ad3265
+Imprime el diccionario completo cuando termines.
+
+### 15 94eaff07
+Crea una agenda telefónica con un diccionario de al menos cinco (5) entradas
+
+### 16 696aad5c
+Las claves son nombres (cadenas) y los valores son números de teléfono (cadenas)
+
+### 18 f81b4351
+## Ejercicio 2: función para agregar (25 pts)
+
+### 19 661a1600
+Escribe una función `add_entry(book, name, number)` que agregue una persona nueva a la
+agenda.
+
+### 20 15fd226e
+Puede cambiar `book` en su lugar o devolver el diccionario actualizado: la prueba
+acepta ambas opciones. Imprime el diccionario completo después de llamarla y comenta
+lo que pasa.
+
+### 21 697fded8
+Crea una función propia que agregue una entrada al diccionario de la agenda
+
+### 23 aa287823
+## Ejercicio 3: función para modificar (25 pts)
+
+### 24 db7c5157
+Escribe una función `modify_entry(book, name, new_number)` que cambie el número de una
+persona que ya está en la agenda.
+
+### 25 f4f4f19f
+Si el nombre **no** está en la agenda, no lo agregues: deja la agenda sin cambios.
+
+### 26 fc24af24
+Crea una función propia que modifique una entrada del diccionario de la agenda
+
+### 28 610d7237
+## Ejercicio 4: función para eliminar (25 pts)
+
+### 29 384117a1
+Escribe una función `delete_entry(book, name)` que quite a una persona de la
+agenda.
+
+### 30 d12a58bb
+Si el nombre no está en la agenda, no debe hacer nada en lugar de fallar: busca
+`.pop()` con un valor predeterminado, o compruébalo antes con `in`.
+
+### 31 461f2f08
+Crea una función propia que elimine una entrada del diccionario de la agenda
+
+### 34 18e49194
+### Lista de verificación para la entrega
+
+### 35 8dd588d9
+- [ ] Ejecutaste la celda auxiliar del principio
+- [ ] Todas las celdas de prueba muestran ✅
+- [ ] Imprimiste el diccionario después de cada operación
+- [ ] Comentaste cómo se manipulan los datos en cada paso
+- [ ] Cambiaste el nombre del archivo a: `LastName_FirstName_Exc5.ipynb`
+
+### 36 e828b666
+**Entrégalo en:** la tarea de Canvas **Exercise 5 — Dictionaries**

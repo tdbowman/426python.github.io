@@ -1,0 +1,344 @@
+### 1 0fcef8dd
+# Glosario
+
+### 2 428d0f0a
+Los términos que usa este libro, en lenguaje sencillo. Los términos se dejan en inglés, tal como aparecen en el código y la documentación. Si un término se presenta en una
+semana concreta, se indica esa semana para que puedas volver a verlo en contexto.
+
+### 3 e2f6ebcf
+`__init__`
+: El método que Python ejecuta automáticamente cuando creas un objeto. Su trabajo es
+  preparar el estado inicial del objeto. También se llama *constructor*. (Semana 12)
+
+### 4 a6f2a7da
+`__str__`
+: El método que indica cómo debe verse tu objeto al imprimirlo. Sin él
+  obtienes `<object at 0x7f...>`; con él obtienes algo legible. (Semana 12)
+
+### 5 c4c3f0a2
+accumulator
+: Acumulador. Una variable que va reuniendo un resultado dentro de un bucle: un total, una cuenta, el
+  más largo hasta ahora. Prepárala *antes* del bucle y súmale *dentro*. (Semana 5)
+
+### 6 52a5be9b
+argument
+: Argumento. El valor concreto que le pasas a una función cuando la llamas. En
+  `calculate_fine(12)`, `12` es el argumento. Compara con {term}`parameter`. (Semana 4)
+
+### 7 09054b5c
+API
+: Interfaz de programación de aplicaciones (*Application Programming Interface*). Una puerta que un programa abre para que otros
+  programas le pidan cosas. Una API *web* es una URL que devuelve datos,
+  normalmente {term}`JSON`, en lugar de una página web. (Semana 10)
+
+### 8 91cc39b0
+attribute
+: Atributo. Un dato asociado a un objeto, al que se llega con un punto: `book.title`. Un
+  atributo de *instancia* pertenece a un objeto; un atributo de *clase* lo comparten
+  todos los objetos de esa clase. (Semana 12)
+
+### 9 58aef375
+boolean
+: Booleano. Un valor que es `True` o `False`. Cada comparación produce uno, y
+  cada decisión que toma un programa se apoya en uno. (Semana 2)
+
+### 10 94c14883
+break
+: Una sentencia que detiene un bucle de inmediato y continúa después de él. Compara con
+  {term}`continue`. (Semana 5)
+
+### 11 f07e17da
+bug
+: Error. Un comportamiento que no pretendías. No es una falta moral: es la condición normal del
+  software que funciona.
+
+### 12 660801e7
+class
+: Clase. Un plano para construir objetos: lo que saben y lo que pueden hacer. `Book`
+  es una clase; un libro en particular es un {term}`object`. (Semana 12)
+
+### 13 b3092284
+comment
+: Comentario. Texto de un programa que Python ignora, marcado con `#`. Los buenos comentarios explican
+  el *porqué*, no el *qué*. (Semana 1)
+
+### 14 fdd00554
+comprehension
+: Comprensión. Una forma compacta de construir una lista o un diccionario a partir de otra colección:
+  `[title for title, count in circulation if count > 40]`. (Semanas 6–7)
+
+### 15 ec04be90
+composition
+: Composición. Construir una clase que *contiene* otros objetos: una `Library` **tiene** materiales. La
+  alternativa habitual a la {term}`inheritance`, y con más frecuencia la acertada.
+  (Semana 12)
+
+### 16 1bac3ffd
+constructor
+: Consulta `__init__`, arriba.
+
+### 17 9ebdba39
+continue
+: Una sentencia que se salta el resto de la vuelta actual del bucle y pasa al
+  siguiente elemento. Compara con {term}`break`. (Semana 5)
+
+### 18 2de25926
+CSV
+: Valores separados por comas (*Comma-Separated Values*). Una tabla en texto plano, un registro por línea. Usa el módulo
+  `csv` de Python en lugar de dividir por comas tú mismo: los datos reales contienen
+  comas. (Semana 9)
+
+### 19 93ea3369
+cursor
+: En el trabajo con bases de datos, el objeto con el que ejecutas las sentencias SQL y del que recuperas los resultados.
+  (Semana 11)
+
+### 20 82efae69
+dictionary
+: Diccionario. Una colección de pares clave–valor, escrita entre llaves. Es buena para *buscar*:
+  dame el valor guardado bajo esta clave. (Semana 7)
+
+### 21 32873887
+docstring
+: Una cadena en la primera línea de una función o clase que dice lo que hace.
+  `help()` te la vuelve a leer. (Semana 4)
+
+### 22 31d81ac6
+dunder method
+: Método dunder. Un método cuyo nombre va entre dobles guiones bajos, como `__init__` o
+  `__str__`. Conectan tu clase con la sintaxis integrada de Python. (Semana 12)
+
+### 23 9c59de7e
+encapsulation
+: Encapsulamiento. Mantener privado el interior de un objeto para que el código de fuera no pueda dejarlo en un
+  estado no válido. En Python esto es una convención (un guion bajo al principio) más
+  {term}`property`. (Semana 12)
+
+### 24 8c902e9e
+exception
+: Excepción. La forma que tiene Python de avisar que algo salió mal. Atrapa las que puedas
+  manejar con `try` / `except`; deja que las demás detengan el programa con ruido. (Semana 9)
+
+### 25 8b555312
+f-string
+: Una cadena con el prefijo `f` en la que las `{expresiones}` dentro de las llaves se
+  evalúan y se insertan: `f"{name} owes ${fine:.2f}"`. (Semana 1)
+
+### 26 8a132c64
+float
+: Un número con punto decimal. (Semana 2)
+
+### 27 a0c90e66
+function
+: Función. Una tarea con nombre que puedes llamar más de una vez. Se define con `def`. (Semana 4)
+
+### 28 3dd19e8b
+GitHub
+: Un sitio web que aloja repositorios de Git. Donde guardarás tu código, y donde
+  vive este libro.
+
+### 29 dc65d5e3
+immutable
+: Inmutable. No se puede cambiar después de crearse. Las cadenas y las {term}`tuple` son inmutables;
+  las listas y los diccionarios no. (Semana 6)
+
+### 30 c600356d
+indentation
+: Sangría. Los espacios al principio de la línea que le dicen a Python qué sentencias van dentro de un `if`, un
+  bucle o una función. En Python esto es sintaxis, no estilo. (Semana 2)
+
+### 31 44eeacac
+index
+: Índice. La posición de un elemento en una secuencia, contando desde **0**. `titles[0]` es el
+  primer título. (Semana 3)
+
+### 32 ea256b83
+inheritance
+: Herencia. Definir una clase que parte de otra clase y sobrescribe solo lo que
+  cambia: un `DVD` **es un** `LibraryItem`. (Semana 12)
+
+### 33 feaee60c
+int
+: Un número entero, positivo o negativo. (Semana 2)
+
+### 34 4cd1788a
+iterate
+: Iterar. Recorrer los elementos de una colección uno a uno, normalmente con un bucle `for`.
+  (Semana 5)
+
+### 35 ae0146c1
+JSON
+: Notación de objetos de JavaScript (*JavaScript Object Notation*). El formato de texto habitual para los datos que pasan entre
+  programas. Una vez analizado, son simplemente diccionarios y listas de Python. (Semanas 10–11)
+
+### 36 e63ff047
+Jupyter Notebook
+: Un documento que mezcla texto, código y la salida del código. Es en lo que está escrita la mayor parte de este
+  libro.
+
+### 37 900e3291
+key
+: Clave. El nombre con el que buscas algo en un {term}`dictionary`. (Semana 7)
+
+### 38 d061ceae
+library
+: Biblioteca. Un conjunto de código que escribió otra persona y que puedes usar: `requests`, `pandas`,
+  `csv`. También se llama paquete o, de forma imprecisa, {term}`module`.
+
+### 39 3f0dfe51
+list
+: Lista. Una colección ordenada y modificable, escrita entre corchetes. (Semana 6)
+
+### 40 d00bbbe0
+loop
+: Bucle. Una construcción que repite trabajo. `for` cuando sabes qué vas a recorrer,
+  `while` cuando solo sabes cuándo detenerte. (Semana 5)
+
+### 41 6fe408ea
+method
+: Método. Una {term}`function` que pertenece a una clase y recibe el objeto como `self`.
+  (Semana 12)
+
+### 42 24f823d4
+module
+: Módulo. Un archivo `.py` cuyo contenido puedes importar (`import`) en otro programa. (Semana 8)
+
+### 43 668875bc
+mutable
+: Se puede cambiar después de crearse. Las listas y los diccionarios son mutables.
+  Compara con {term}`immutable`. (Semana 6)
+
+### 44 ca76a530
+object
+: Objeto. Algo concreto construido a partir de una {term}`class`, con sus propios datos. (Semana 12)
+
+### 45 b444248e
+operator
+: Operador. Un símbolo que hace algo con los valores: `+ - * / // % ** == != < > and or not`.
+  (Semana 2)
+
+### 46 4f7d12a6
+parameter
+: Parámetro. El nombre que una función le da a un valor que espera recibir. En
+  `def calculate_fine(days_overdue):`, `days_overdue` es el parámetro. Compara con
+  {term}`argument`. (Semana 4)
+
+### 47 6abc3a60
+parse
+: Analizar. Leer texto en algún formato y convertirlo en datos estructurados con los que puedes trabajar;
+  por ejemplo, convertir una cadena JSON en un diccionario. (Semana 10)
+
+### 48 4d3f074c
+placeholder
+: Marcador de posición. En SQL, los signos `?` o `%s` que permiten que el controlador de la base de datos inserte los valores
+  de forma segura. Construir SQL con f-strings en su lugar es como ocurre la inyección de SQL.
+  (Semana 11)
+
+### 49 0e342ba4
+polymorphism
+: Polimorfismo. Clases distintas que responden a la misma llamada de método a su manera, de modo que el código
+  que las usa no necesita saber cuál es cuál. (Semana 12)
+
+### 50 69dcec3e
+property
+: Propiedad. Un método que se comporta como un atributo y te permite validar al asignar o
+  calcular un valor cuando se pide. (Semana 12)
+
+### 51 3f5f14cb
+REST
+: Un estilo común para las API web: URL direccionables, métodos HTTP estándar y datos
+  que entran y salen. (Semana 10)
+
+### 52 4c1df08e
+return
+: Lo que una función le devuelve a quien la llamó. Una función que solo hace `print`
+  devuelve `None`, una distinción que confunde a casi todo el mundo alguna vez. (Semana 4)
+
+### 53 dd478256
+scope
+: Ámbito. Dónde es visible un nombre. Los nombres creados dentro de una función solo viven allí.
+  (Semana 4)
+
+### 54 119cf416
+self
+: El primer parámetro de todo método: una referencia al objeto sobre el que se llamó el
+  método. (Semana 12)
+
+### 55 73245108
+sense-think-act
+: Percibir, pensar, actuar. El bucle de control que está en el corazón de la robótica: leer los sensores, decidir, hacer una
+  cosa y repetir. (Semanas 13–14)
+
+### 56 7f5afaff
+slice
+: Rebanada. Una sección de una secuencia, escrita `thing[start:stop]`. El inicio se incluye,
+  el final no. (Semanas 3, 6)
+
+### 57 9e62cc7e
+snake_case
+: La convención de nombres de Python: palabras en minúscula unidas por guiones bajos, como en
+  `days_overdue`. (Semana 1)
+
+### 58 9320b47e
+SQL
+: Lenguaje de consulta estructurado (*Structured Query Language*). La forma de pedirle cosas a una base de datos relacional.
+  (Semana 11)
+
+### 59 8ecc6a54
+status code
+: Código de estado. El número que devuelve un servidor web para decir cómo fue una solicitud. `200` éxito,
+  `404` no encontrado, `429` más despacio, `500` problema del servidor. (Semana 10)
+
+### 60 b67b63df
+string
+: Cadena. Texto, escrito entre comillas. (Semana 1)
+
+### 61 4f85fd74
+syntax
+: Sintaxis. La gramática del lenguaje: las reglas sobre lo que cuenta como Python válido. Un
+  `SyntaxError` significa que Python ni siquiera pudo leer tu código, y mucho menos ejecutarlo.
+  (Semana 2)
+
+### 62 dc5eb792
+traceback
+: El bloque de texto que Python imprime cuando una excepción no se atrapa. Léelo de
+  **abajo hacia arriba**: la última línea nombra el error y las de arriba muestran cómo
+  llegaste ahí.
+
+### 63 1151aa44
+tuple
+: Tupla. Una colección ordenada que no se puede cambiar, escrita entre paréntesis.
+  Adecuada para registros fijos como `("Dune", 42)`. (Semana 6)
+
+### 64 117dd743
+type
+: Tipo. Qué clase de valor es algo: `int`, `float`, `str`, `bool`, `list`,
+  `dict`. `type(value)` te lo dice. (Semana 2)
+
+### 65 1aa2fe67
+variable
+: Un nombre que apunta a un valor. (Semana 1)
+
+### 66 8d847077
+with statement
+: Sentencia with. La construcción que abre un recurso y garantiza que se cierre, aunque
+  ocurra un error: `with open("data.txt") as file:`. Úsala siempre con los archivos.
+  (Semana 9)
+
+### 67 c0a8cac6
+## Una nota sobre buscar las cosas
+
+### 68 1ba88a54
+Nadie memoriza todo esto. Los programadores profesionales buscan la sintaxis constantemente:
+la habilidad está en saber *qué* buscar y *dónde*, no en tenerlo todo en la
+cabeza.
+
+### 69 6b1066a7
+Cuando te atasques, en este orden:
+
+### 70 3de27f01
+1. **Lee el mensaje de error.** Primero la última línea. Normalmente nombra el problema.
+2. **Revisa este glosario** para el término que recuerdas a medias.
+3. **Revisa la [documentación oficial](https://docs.python.org/es/3/)** para saber qué hace
+   realmente una función.
+4. **Pregunta.** El foro de discusión, las horas de consulta, un compañero de clase.

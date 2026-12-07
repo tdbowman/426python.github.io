@@ -1,86 +1,86 @@
-# Week 5: Loops
+# Semana 5: Bucles
 
 ## Descripción general
 
-Welcome to Week 5! Loops allow you to repeat code multiple times - essential for processing collections of data, automating repetitive tasks, and building powerful programs.
+¡Te damos la bienvenida a la semana 5! Los bucles te permiten repetir código muchas veces: son esenciales para procesar colecciones de datos, automatizar tareas repetitivas y construir programas potentes.
 
-## Watch: Loops & Accumulators
+## Mira: bucles y acumuladores
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week05.html
 :width: 100%
 :label: week05-animation
 
-**Week 5 animation (1:21).** Repeating the same steps for every item in a list. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 5 (1:21).** Repetir los mismos pasos para cada elemento de una lista. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Add them up**
+**Súmalos**
 
-- A reading log: pages read on three days. A for loop runs the indented line once for each item in the list.
-- total starts at 0. It's an accumulator: it builds up the answer as the loop runs.
-- Pass 1: p is the first item, 40. total = total + p, so 0 + 40 = 40.
-- Pass 2: p is 12. 40 + 12 = 52.
-- Pass 3: p is 25. 52 + 25 = 77.
-- No items left, so the loop ends and Python moves on to print.
+- Un registro de lectura: las páginas leídas en tres días. Un bucle for ejecuta la línea indentada una vez por cada elemento de la lista.
+- total empieza en 0. Es un acumulador: va construyendo la respuesta mientras el bucle se ejecuta.
+- Vuelta 1: p es el primer elemento, 40. total = total + p, así que 0 + 40 = 40.
+- Vuelta 2: p es 12. 40 + 12 = 52.
+- Vuelta 3: p es 25. 52 + 25 = 77.
+- No quedan elementos, así que el bucle termina y Python pasa al print.
 
-**Find the minimum**
+**Encuentra el mínimo**
 
-- Now find the slowest day, with the same pattern. But starting fewest at 0 is a trap.
-- fewest starts at 0.
-- Is 40 < 0? No. Is 12 < 0? No. Is 25 < 0? No. Line 5 never runs, so fewest never changes.
-- No day had 0 pages! Python raised no error, but the answer is wrong: 0 beat every real value before the loop began.
+- Ahora busquemos el día más lento, con el mismo patrón. Pero empezar fewest en 0 es una trampa.
+- fewest empieza en 0.
+- ¿40 < 0? No. ¿12 < 0? No. ¿25 < 0? No. La línea 5 nunca se ejecuta, así que fewest nunca cambia.
+- ¡Ningún día tuvo 0 páginas! Python no dio ningún error, pero la respuesta está mal: el 0 les ganó a todos los valores reales antes de que empezara el bucle.
 
-**Start with real data**
+**Empieza con datos reales**
 
-- The fix: start with a real value from the list. `pages[0]` is the first item.
-- fewest starts at 40.
-- Pass 1 compares 40 with itself, so nothing happens. Pass 2: 12 < 40 is True, so fewest becomes 12.
-- Pass 3: 25 isn't smaller, so fewest stays 12. Now the answer is right.
+- La solución: empieza con un valor real de la lista. `pages[0]` es el primer elemento.
+- fewest empieza en 40.
+- La vuelta 1 compara 40 consigo mismo, así que no pasa nada. Vuelta 2: 12 < 40 es True, así que fewest pasa a ser 12.
+- Vuelta 3: 25 no es menor, así que fewest sigue en 12. Ahora la respuesta es correcta.
 
-**Key idea:** A loop repeats the same steps for every item. An accumulator carries a result from one pass to the next. Start it with a value that can't win by accident: 0 for a total, but the first item (not 0) for a minimum or maximum.
+**Idea clave:** un bucle repite los mismos pasos para cada elemento. Un acumulador lleva un resultado de una vuelta a la siguiente. Dale un valor inicial que no pueda ganar por accidente: 0 para un total, pero el primer elemento (no 0) para un mínimo o un máximo.
 :::
 
 ## Objetivos de aprendizaje
 
 Al terminar esta semana, podrás:
 
-- Use `for` loops to iterate over sequences
-- Use `while` loops for conditional repetition
-- Understand when to use each type of loop
-- Use `range()` to generate sequences
-- Control loop flow with `break` and `continue`
-- Nest loops within loops
-- Combine loops with functions
+- Usar bucles `for` para recorrer secuencias
+- Usar bucles `while` para repetir según una condición
+- Saber cuándo usar cada tipo de bucle
+- Usar `range()` para generar secuencias
+- Controlar el flujo de un bucle con `break` y `continue`
+- Anidar bucles dentro de otros bucles
+- Combinar bucles con funciones
 
 ## Temas
 
-1. **For Loops**
-   - Iterating over lists, strings, ranges
-   - Loop variables
-   - `range()` function
-   - Looping with indices using `enumerate()`
+1. **Bucles for**
+   - Recorrer listas, cadenas y rangos
+   - Variables del bucle
+   - La función `range()`
+   - Recorrer con índices usando `enumerate()`
 
-2. **While Loops**
-   - Condition-based looping
-   - Avoiding infinite loops
-   - Common while loop patterns
-   - User input loops
+2. **Bucles while**
+   - Bucles basados en una condición
+   - Evitar los bucles infinitos
+   - Patrones comunes con while
+   - Bucles para pedir datos al usuario
 
-3. **Loop Control**
-   - `break` - Exit loop early
-   - `continue` - Skip to next iteration
-   - `else` clause with loops
+3. **Control de bucles**
+   - `break`: sale del bucle antes de tiempo
+   - `continue`: pasa a la siguiente vuelta
+   - La cláusula `else` en los bucles
 
-4. **Nested Loops**
-   - Loops within loops
-   - Processing multi-dimensional data
-   - Performance considerations
+4. **Bucles anidados**
+   - Bucles dentro de bucles
+   - Procesar datos multidimensionales
+   - Consideraciones de rendimiento
 
-5. **Practical Applications**
-   - Processing data collections
-   - Accumulating values
-   - Finding items
-   - Validating input
+5. **Aplicaciones prácticas**
+   - Procesar colecciones de datos
+   - Acumular valores
+   - Encontrar elementos
+   - Validar la entrada
 
 ## Tareas de esta semana
 
@@ -88,19 +88,19 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Exercise 4** - Loop the Loop (assigned this week)
-- **Exercise 3** - Due this week
-- **Weekly Discussion** - Participate in forum
+- **Ejercicio 4**: bucle tras bucle (se asigna esta semana)
+- **Ejercicio 3**: se entrega esta semana
+- **Discusión semanal**: participa en el foro
 
 ## Lecturas
 
-**Required:**
-- Speight - Chapters 9, 10
-   - Mastrodomenico, R. (2022) - Chapter 11 (Loops)
-   - Parker - Chapter 2
-   - Review course materials on loops
+**Obligatorias:**
+- Speight: capítulos 9 y 10
+   - Mastrodomenico, R. (2022): capítulo 11 (bucles)
+   - Parker: capítulo 2
+   - Repasa los materiales del curso sobre bucles
 
-**Recommended:**
+**Recomendadas (en inglés):**
 - [W3Schools - Python For Loops](https://www.w3schools.com/python/python_for_loops.asp)
 - [W3Schools - Python While Loops](https://www.w3schools.com/python/python_while_loops.asp)
 - [Real Python - For Loops](https://realpython.com/python-for-loop/)
@@ -108,43 +108,43 @@ Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indi
 ## Conceptos clave
 
 ```{important}
-**Loops automate repetition.** Instead of writing the same code 100 times, write it once in a loop that runs 100 times.
+**Los bucles automatizan la repetición.** En lugar de escribir el mismo código 100 veces, escríbelo una vez en un bucle que se ejecute 100 veces.
 ```
 
-### For vs While
+### For frente a while
 
-**Use FOR when:**
-- You know how many times to loop
-- You're iterating over a collection
-- You're using a counter/range
+**Usa FOR cuando:**
+- Sabes cuántas veces quieres repetir
+- Recorres una colección
+- Usas un contador o un rango
 
-**Use WHILE when:**
-- Looping until a condition is met
-- You don't know how many iterations needed
-- Getting user input until valid
+**Usa WHILE cuando:**
+- Repites hasta que se cumpla una condición
+- No sabes cuántas vueltas harán falta
+- Pides datos al usuario hasta que sean válidos
 
 ## Lo que vas a construir
 
-This week you'll create programs that:
-- Process lists of data
-- Calculate totals and averages
-- Find maximum/minimum values
-- Validate user input repeatedly
-- Generate patterns and sequences
+Esta semana crearás programas que:
+- Procesan listas de datos
+- Calculan totales y promedios
+- Encuentran valores máximos y mínimos
+- Validan la entrada del usuario una y otra vez
+- Generan patrones y secuencias
 
 ## Consejos para tener éxito
 
-1. **Start simple** - Single loops before nested ones
-2. **Test small** - Use small datasets while learning
-3. **Watch for infinite loops** - Make sure while conditions can become False
-4. **Use descriptive loop variables** - Not just `i`, but `student`, `item`, etc.
-5. **Print debug info** - See what's happening each iteration
+1. **Empieza por lo sencillo**: bucles simples antes que anidados
+2. **Prueba en pequeño**: usa conjuntos de datos pequeños mientras aprendes
+3. **Cuidado con los bucles infinitos**: asegúrate de que las condiciones del while puedan volverse False
+4. **Usa variables de bucle descriptivas**: no solo `i`, sino `student`, `item`, etc.
+5. **Imprime información de depuración**: mira qué pasa en cada vuelta
 
 ---
 
-Let's start with [For Loops](for-loops.md)!
+¡Empecemos con los [Bucles for](for-loops.md)!
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI writes loops instantly, including off-by-one errors and loops that never stop. Tracing a loop by hand is how you catch them. This week's chapters end with an **AI check**.
+La IA escribe bucles al instante, incluidos los errores de "uno de más o de menos" y los bucles que nunca terminan. Seguir un bucle a mano es la forma de detectarlos. Los capítulos de esta semana terminan con una **comprobación de IA**.
 

@@ -1,0 +1,99 @@
+### 1 3a614cbc
+# Ejercicios de la semana 3: interactivos
+
+### 2 660ef261
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tdbowman/426python.github.io/blob/main/week03/exercises-interactive.ipynb)
+
+### 3 c21ea125
+Ejercicios sobre métodos de cadenas, entrada del usuario y formato, con calificación automática.
+
+### 4 64241540
+**Puntos:** 5 ejercicios × 20 = **100**. Cada ejercicio da crédito parcial, así que
+una respuesta equivocada te cuesta 4 puntos, no el ejercicio completo.
+
+### 5 0c186157
+**Ejecuta la celda auxiliar de abajo antes de las celdas de prueba.**
+
+### 6 fa8ef4b1
+**Entrega:** `LastName_FirstName_Exc3.ipynb` en la tarea de Canvas
+**Exercise 3 — Strings & Formatting**
+
+### 8 03788b9f
+Cada ejercicio vale 20 puntos, repartidos por igual entre sus comprobaciones, así que acertar
+
+### 9 4a9bcebf
+cuatro de cinco te da 16 en lugar de 0.
+
+### 10 acae9950
+## Ejercicio 1: métodos de cadenas (20 puntos)
+
+### 11 713b879e
+Empieza con `text = "  Python Programming  "`; fíjate en los espacios de ambos extremos.
+
+### 12 6a5ee414
+1. `clean_text`: `text` sin los espacios de los extremos (`.strip()`)
+2. `upper_text`: **`clean_text`** en mayúsculas
+3. `lower_text`: **`clean_text`** en minúsculas
+4. `title_text`: **`clean_text`** con mayúscula inicial en cada palabra
+5. `replaced_text`: **`clean_text`** con "Python" reemplazado por "Advanced Python"
+
+### 13 eb6afdc8
+⚠️ Construye los puntos 2–5 a partir de `clean_text`, no de `text`. Si llamas a `.upper()` sobre
+`text`, conservas los espacios de relleno y la comprobación fallará.
+
+### 16 ac430bbb
+## Ejercicio 2: formato de cadenas (20 puntos)
+
+### 17 e5de237e
+Crea las variables:
+- `name` = "Alice"
+- `age` = 25
+- `gpa` = 3.85
+
+### 18 1c5b96a2
+Crea `profile` con una f-string, con exactamente este formato:
+- `Name: Alice, Age: 25, GPA: 3.85`
+
+### 21 de488e6c
+## Ejercicio 3: rebanado de cadenas (20 puntos)
+
+### 22 e8a17b6e
+Dada `word = "Programming"`:
+1. `first_three`: los 3 primeros caracteres
+2. `last_three`: los 3 últimos caracteres
+3. `middle`: los caracteres del índice 3 al 7
+4. `every_other`: uno de cada dos caracteres
+5. `reversed_word`: la palabra al revés
+
+### 25 70bb2786
+## Ejercicio 4: dividir y unir (20 puntos)
+
+### 26 f5dea73e
+Dada `sentence = "Python is awesome"`:
+1. `words_list`: divídela en una lista de palabras
+2. `word_count`: el número de palabras
+3. `joined`: une las palabras con "-"
+4. `initials`: la primera letra de cada palabra ("Pia")
+
+### 29 2ab28da0
+## Ejercicio 5: validador de correo electrónico (20 puntos)
+
+### 30 bdb1ed0d
+Crea una función `validate_email(email)` que devuelva:
+- `True` si el correo contiene "@" y "."
+- `False` en cualquier otro caso
+
+### 31 773e32ae
+Devuelve un `True`/`False` de verdad, no un número ni una cadena.
+
+### 33 02cc5a10
+Agrega tu código
+
+### 34 af5a3867
+Prueba tu función
+
+### 35 f9f7e308
+Debería ser True
+
+### 36 e6382bcc
+Debería ser False

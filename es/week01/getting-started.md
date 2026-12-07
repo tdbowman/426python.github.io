@@ -1,136 +1,136 @@
-# Getting Started with Python
+# Primeros pasos con Python
 
-## What is Computer Programming?
+## ¿Qué es programar?
 
-Computer programming is the process of creating instructions that a computer can execute to perform specific tasks. Think of it as writing a recipe—you provide step-by-step directions that the computer follows precisely.
+Programar es el proceso de crear instrucciones que una computadora puede ejecutar para realizar tareas específicas. Piénsalo como escribir una receta: das indicaciones paso a paso que la computadora sigue al pie de la letra.
 
-### Why Learn Python?
+### ¿Por qué aprender Python?
 
-Python is an excellent first programming language because:
+Python es un excelente primer lenguaje de programación porque:
 
-- **Readable syntax** - Python code reads almost like English
-- **Versatile** - Used in web development, data science, AI, automation, and more
-- **Popular** - Huge community and abundant resources
-- **Powerful libraries** - Pre-built tools for almost any task
-- **Career-ready** - High demand in job market
+- **Su sintaxis se lee fácilmente**: el código de Python se lee casi como inglés
+- **Es versátil**: se usa en desarrollo web, ciencia de datos, IA, automatización y más
+- **Es popular**: tiene una comunidad enorme y muchísimos recursos
+- **Tiene bibliotecas potentes**: herramientas listas para casi cualquier tarea
+- **Abre puertas laborales**: tiene mucha demanda en el mercado de trabajo
 
 ```{tip}
-If you enjoy solving puzzles, programming is a skill that will allow you to solve countless puzzles!
+Si te gusta resolver acertijos, ¡programar es una habilidad que te permitirá resolver un sinfín de ellos!
 ```
 
-## Installing Anaconda
+## Instalar Anaconda
 
-Anaconda is a distribution of Python that includes everything you need to get started, including Jupyter Notebook.
+Anaconda es una distribución de Python que incluye todo lo que necesitas para empezar, incluido Jupyter Notebook.
 
-### Installation Steps
+### Pasos de instalación
 
-1. **Download Anaconda**
-   - Visit [anaconda.com/download](https://www.anaconda.com/download)
-   - Select your operating system (Windows, macOS, or Linux)
-   - Download the Python 3.x version (latest available)
+1. **Descarga Anaconda**
+   - Visita [anaconda.com/download](https://www.anaconda.com/download)
+   - Elige tu sistema operativo (Windows, macOS o Linux)
+   - Descarga la versión de Python 3.x (la más reciente)
 
-2. **Run the Installer**
-   - Double-click the downloaded file
-   - Follow the installation wizard
-   - **Important**: Check "Add Anaconda to my PATH environment variable" if prompted
-   - Default settings are usually fine
+2. **Ejecuta el instalador**
+   - Haz doble clic en el archivo descargado
+   - Sigue el asistente de instalación
+   - **Importante**: si te lo pregunta, marca "Add Anaconda to my PATH environment variable"
+   - La configuración predeterminada suele estar bien
 
-3. **Verify Installation**
-   - Open Anaconda Navigator (it will be in your applications)
-   - You should see Jupyter Notebook as an option
+3. **Comprueba la instalación**
+   - Abre Anaconda Navigator (estará entre tus aplicaciones)
+   - Deberías ver Jupyter Notebook como una de las opciones
 
-### Troubleshooting
+### Solución de problemas
 
-If you have issues:
-- Make sure you have enough disk space (at least 3GB free)
-- Try running the installer as administrator (Windows) or with sudo (Mac/Linux)
-- Check the [Anaconda documentation](https://docs.anaconda.com/anaconda/install/)
+Si tienes problemas:
+- Asegúrate de tener suficiente espacio en disco (al menos 3 GB libres)
+- Prueba a ejecutar el instalador como administrador (Windows) o con sudo (Mac/Linux)
+- Consulta la [documentación de Anaconda](https://docs.anaconda.com/anaconda/install/) (en inglés)
 
 ```{note}
-**No laptop handy?** Every notebook in this book also runs on Google Colab: click **Open in Colab** at the top of a notebook page. Use your own Jupyter installation for graded work, so your files are saved on your computer.
+**¿No tienes una laptop a mano?** Todos los cuadernos de este libro también funcionan en Google Colab: haz clic en **Open in Colab** al principio de la página de un cuaderno. Usa tu propia instalación de Jupyter para los trabajos calificados, así tus archivos se guardan en tu computadora.
 ```
 
-## Launching Jupyter Notebook
+## Abrir Jupyter Notebook
 
-Jupyter Notebook is an interactive environment where you can write and run Python code, add explanatory text, and see results immediately.
+Jupyter Notebook es un entorno interactivo donde puedes escribir y ejecutar código de Python, agregar texto explicativo y ver los resultados al instante.
 
-### Starting Jupyter
+### Iniciar Jupyter
 
-**Method 1: Anaconda Navigator**
-1. Open Anaconda Navigator
-2. Click "Launch" under Jupyter Notebook
-3. Your browser will open with the Jupyter interface
+**Método 1: Anaconda Navigator**
+1. Abre Anaconda Navigator
+2. Haz clic en "Launch" debajo de Jupyter Notebook
+3. Tu navegador se abrirá con la interfaz de Jupyter
 
-**Method 2: Command Line**
+**Método 2: línea de comandos**
 ```bash
 jupyter notebook
 ```
 
-### The Jupyter Interface
+### La interfaz de Jupyter
 
-When Jupyter opens, you'll see:
+Cuando Jupyter se abra, verás:
 
-- **File browser** - Navigate your computer's folders
-- **New button** - Create new notebooks
-- **Upload button** - Add existing files
+- **Explorador de archivos**: para moverte por las carpetas de tu computadora
+- **Botón New**: para crear cuadernos nuevos
+- **Botón Upload**: para agregar archivos que ya tienes
 
-## Creating Your First Notebook
+## Crear tu primer cuaderno
 
-Let's create your first Jupyter Notebook!
+¡Vamos a crear tu primer cuaderno de Jupyter!
 
-### Step-by-Step
+### Paso a paso
 
-1. **Click "New"** in the upper right
-2. **Select "Python 3"** from the dropdown
-3. **Name your notebook** by clicking on "Untitled" at the top
+1. **Haz clic en "New"** arriba a la derecha
+2. **Elige "Python 3"** en el menú desplegable
+3. **Ponle nombre a tu cuaderno** haciendo clic en "Untitled" en la parte superior
 
-Your notebook is now ready!
+¡Tu cuaderno está listo!
 
-### Understanding Cells
+### Las celdas
 
-Jupyter notebooks contain **cells** that can hold either:
+Los cuadernos de Jupyter contienen **celdas** que pueden ser:
 
-- **Code cells** - Python code that can be executed
-- **Markdown cells** - Text with formatting (like this textbook!)
+- **Celdas de código**: código de Python que se puede ejecutar
+- **Celdas de Markdown**: texto con formato (¡como este libro!)
 
-### Running Your First Code
+### Ejecutar tu primer código
 
-In the first cell, type:
+En la primera celda, escribe:
 
 ```python
 print("Hello, World!")
 ```
 
-Then:
-- Press **Shift + Enter** to run the cell
-- Or click the "Run" button in the toolbar
+Luego:
+- Presiona **Shift + Enter** para ejecutar la celda
+- O haz clic en el botón "Run" de la barra de herramientas
 
-You should see the output below the cell:
+Deberías ver la salida debajo de la celda:
 ```
 Hello, World!
 ```
 
-**Congratulations!** You've just written and executed your first Python program!
+**¡Felicidades!** ¡Acabas de escribir y ejecutar tu primer programa en Python!
 
-## Keyboard Shortcuts
+## Atajos de teclado
 
-Learning these shortcuts will make you much more efficient:
+Aprender estos atajos te hará mucho más eficiente:
 
-| Shortcut | Action |
+| Atajo | Acción |
 |----------|--------|
-| Shift + Enter | Run cell and move to next |
-| Ctrl + Enter | Run cell and stay on it |
-| Esc | Enter command mode |
-| Enter | Enter edit mode |
-| A (in command mode) | Insert cell above |
-| B (in command mode) | Insert cell below |
-| M (in command mode) | Change to Markdown cell |
-| Y (in command mode) | Change to Code cell |
-| DD (in command mode) | Delete cell |
+| Shift + Enter | Ejecuta la celda y pasa a la siguiente |
+| Ctrl + Enter | Ejecuta la celda y se queda en ella |
+| Esc | Entra en modo de comandos |
+| Enter | Entra en modo de edición |
+| A (en modo de comandos) | Inserta una celda arriba |
+| B (en modo de comandos) | Inserta una celda abajo |
+| M (en modo de comandos) | Convierte la celda en Markdown |
+| Y (en modo de comandos) | Convierte la celda en código |
+| DD (en modo de comandos) | Elimina la celda |
 
-## Markdown Basics
+## Lo básico de Markdown
 
-Markdown allows you to format text in your notebooks. Here are some basics:
+Markdown te permite dar formato al texto de tus cuadernos. Aquí tienes lo básico:
 
 ```markdown
 # Heading 1
@@ -149,56 +149,56 @@ Markdown allows you to format text in your notebooks. Here are some basics:
 [Link text](https://example.com)
 ```
 
-### Markdown Resources
+### Recursos de Markdown
 
-- [Markdown Cells in Jupyter](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html)
-- [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-- [Markdown Guide](https://www.markdownguide.org/cheat-sheet)
+- [Markdown Cells in Jupyter](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html) (en inglés)
+- [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (en inglés)
+- [Markdown Guide](https://www.markdownguide.org/cheat-sheet) (en inglés)
 
 ## ¡Pruébalo tú!
 
 ```{admonition} Ejercicio de práctica
 :class: tip
 
-Create a new Jupyter Notebook and:
+Crea un cuaderno de Jupyter nuevo y:
 
-1. Add a Markdown cell with a heading "My First Notebook"
-2. Add a Markdown cell explaining what you want to learn in this course
-3. Add a Code cell that prints your name
-4. Add a Code cell that calculates 2 + 2 and displays the result
-5. Save your notebook
+1. Agrega una celda de Markdown con el encabezado "Mi primer cuaderno"
+2. Agrega una celda de Markdown que explique qué quieres aprender en este curso
+3. Agrega una celda de código que imprima tu nombre
+4. Agrega una celda de código que calcule 2 + 2 y muestre el resultado
+5. Guarda tu cuaderno
 
-Don't worry if you make mistakes—that's part of learning!
+No te preocupes si te equivocas: ¡es parte de aprender!
 ```
 
-## Saving and Managing Notebooks
+## Guardar y organizar cuadernos
 
-### Saving
-- **Auto-save** - Jupyter saves automatically every 2 minutes
-- **Manual save** - Click the save icon or press Ctrl+S (Cmd+S on Mac)
-- **Checkpoint** - Jupyter creates checkpoints you can revert to
+### Guardar
+- **Guardado automático**: Jupyter guarda solo cada 2 minutos
+- **Guardado manual**: haz clic en el ícono de guardar o presiona Ctrl+S (Cmd+S en Mac)
+- **Puntos de control**: Jupyter crea puntos de control a los que puedes volver
 
-### File Format
-- Notebooks are saved as `.ipynb` files
-- They contain your code, output, and markdown text
-- You can share them with others or submit them for assignments
+### Formato de archivo
+- Los cuadernos se guardan como archivos `.ipynb`
+- Contienen tu código, la salida y el texto en Markdown
+- Puedes compartirlos con otras personas o entregarlos como tareas
 
-### Best Practices
-- Give your notebooks descriptive names
-- Organize them in folders by week or topic
-- Add comments and markdown to explain your work
-- Run cells in order from top to bottom
+### Buenas prácticas
+- Ponles nombres descriptivos a tus cuadernos
+- Organízalos en carpetas por semana o por tema
+- Agrega comentarios y Markdown para explicar tu trabajo
+- Ejecuta las celdas en orden, de arriba abajo
 
 ---
 
-**Next:** Learn about [Variables and Naming Conventions](variables-and-naming.md)
+**Siguiente:** aprende sobre [Variables y convenciones de nombres](variables-and-naming.md)
 
 ```{admonition} Comprobación de IA
 :class: tip
-**What AI tools do here.** AI assistants are built into the tools you'll use: Gemini in Google Colab, Copilot in VS Code. They can write a whole cell before you finish typing.
+**Qué hacen aquí las herramientas de IA.** Los asistentes de IA están integrados en las herramientas que vas a usar: Gemini en Google Colab, Copilot en VS Code. Pueden escribir una celda completa antes de que termines de teclear.
 
-**What you need to know to check them.** What a cell is, the order cells run in, and that a notebook remembers variables from cells you ran earlier. AI-written code often assumes something was defined in a cell you never ran.
+**Lo que necesitas saber para revisarlas.** Qué es una celda, en qué orden se ejecutan las celdas y que un cuaderno recuerda las variables de las celdas que ejecutaste antes. El código escrito por IA a menudo supone que algo se definió en una celda que nunca ejecutaste.
 
-**Try it.** Ask an AI to write a cell that prints your name and today's date. Before you run it, predict exactly what it will print, and explain every line. (Not for graded work; see the course's AI Use Policy.)
+**Pruébalo.** Pídele a una IA que escriba una celda que imprima tu nombre y la fecha de hoy. Antes de ejecutarla, predice exactamente qué va a imprimir y explica cada línea. (No es para trabajos calificados; consulta la política de uso de IA del curso.)
 ```
 

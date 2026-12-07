@@ -1,171 +1,171 @@
-# Wrap Up 🎓
+# Cierre 🎓
 
-You started this semester with a blank Jupyter cell and, for most of you, no idea
-what to put in it. You are finishing it having built an autonomous robot.
+Empezaste este semestre con una celda de Jupyter en blanco y, en la mayoría de los casos, sin idea
+de qué poner en ella. Lo terminas habiendo construido un robot autónomo.
 
-That's worth sitting with for a moment before you close the tab.
+Vale la pena detenerse en eso un momento antes de cerrar la pestaña.
 
 ---
 
-## What You Actually Learned
+## Lo que de verdad aprendiste
 
-Not the syllabus version — the honest version, block by block.
+No la versión del programa del curso, sino la versión honesta, bloque por bloque.
 
-### Block 1 — You learned to think in steps
+### Bloque 1: aprendiste a pensar en pasos
 
-Variables, types, strings, conditionals, functions. But underneath the syntax,
-the real skill was **decomposition**: taking a task described in one sentence of
-English and breaking it into steps a machine can follow. That skill transfers to
-work that has nothing to do with Python.
+Variables, tipos, cadenas, condicionales, funciones. Pero debajo de la sintaxis,
+la verdadera habilidad fue la **descomposición**: tomar una tarea descrita en una sola oración
+y dividirla en pasos que una máquina puede seguir. Esa habilidad se transfiere a
+trabajos que no tienen nada que ver con Python.
 
-You also learned that `SyntaxError` on line 12 usually means the problem is on
-line 11.
+También aprendiste que un `SyntaxError` en la línea 12 suele significar que el problema está en
+la línea 11.
 
-### Block 2 — You learned to work with data at scale
+### Bloque 2: aprendiste a trabajar con datos a gran escala
 
-Loops meant you stopped doing things once and started doing them a thousand
-times. Lists, tuples, and dictionaries gave you somewhere to put the results.
-The counting pattern —
+Con los bucles dejaste de hacer las cosas una vez y empezaste a hacerlas mil
+veces. Las listas, las tuplas y los diccionarios te dieron dónde guardar los resultados.
+El patrón de conteo
 
 ```python
 counts[key] = counts.get(key, 0) + 1
 ```
 
-— is four lines you will use for the rest of your career.
+son cuatro líneas que usarás durante el resto de tu carrera.
 
-### Block 3 — You learned that programs don't live alone
+### Bloque 3: aprendiste que los programas no viven solos
 
-Modules let you organize code across files. Files and CSVs let your programs
-remember things after they exit. APIs let them reach data you didn't create.
-JSON and SQL gave you two ways to store structure. And object-oriented
-programming gave you a way to keep data and the rules about that data in one
-place.
+Los módulos te permiten organizar el código en varios archivos. Los archivos y los CSV permiten que tus programas
+recuerden cosas después de terminar. Las API les permiten alcanzar datos que no creaste.
+JSON y SQL te dieron dos formas de guardar estructura. Y la programación
+orientada a objetos te dio una forma de mantener los datos y las reglas sobre esos datos en un solo
+lugar.
 
-This is the block where "writing a script" became "building a system."
+Este es el bloque en el que "escribir un script" se convirtió en "construir un sistema".
 
-### Block 4 — You built something that acts on its own
+### Bloque 4: construiste algo que actúa por sí solo
 
-A grid world, a robot, sensors, and a sense–think–act loop. Your robot perceives
-its environment, weighs its options, chooses, moves, and logs why. Every single
-piece of it came from an earlier block.
+Un mundo de cuadrícula, un robot, sensores y un bucle de percibir, pensar y actuar. Tu robot percibe
+su entorno, sopesa sus opciones, elige, avanza y registra por qué. Cada una de
+sus piezas vino de un bloque anterior.
 
-That's the point of the whole arc: the capstone wasn't new material. It was
-everything you already knew, pointed at one problem.
+Ese es el sentido de todo el recorrido: el proyecto final no era material nuevo. Era
+todo lo que ya sabías, apuntando a un solo problema.
 
 ---
 
-## A Self-Check
+## Una autoevaluación
 
-Not a quiz. Just an honest inventory. Can you, without looking anything up:
+No es un examen. Solo un inventario honesto. ¿Puedes, sin buscar nada:
 
-- Explain the difference between `=` and `==`?
-- Write a `for` loop that totals a list of numbers?
-- Say what a function `return`s if it only `print`s?
-- Look at `{"Dune": 42}` and `["Dune", 42]` and say which is which, and when
-  you'd want each?
-- Read a traceback and find the line that actually broke?
-- Write a class with an `__init__` and one method?
-- Explain to a non-programmer what an API is?
+- Explicar la diferencia entre `=` y `==`?
+- Escribir un bucle `for` que sume una lista de números?
+- Decir qué devuelve (`return`) una función que solo hace `print`?
+- Mirar `{"Dune": 42}` y `["Dune", 42]` y decir cuál es cuál, y cuándo
+  querrías cada uno?
+- Leer un traceback y encontrar la línea que de verdad falló?
+- Escribir una clase con un `__init__` y un método?
+- Explicarle a alguien que no programa qué es una API?
 
-If some of those are shaky, that's normal and it's fixable. The relevant week is
-still here, and so are the walkthrough notebooks.
+Si algunas de esas te hacen dudar, es normal y tiene arreglo. La semana correspondiente
+sigue aquí, y también los cuadernos de los recorridos guiados.
 
 ```{tip}
-The fastest way to find out what you really know: open a blank notebook and try
-to rebuild one of the walkthroughs from memory. What you can rebuild, you own.
-What you can't, you've only read.
+La forma más rápida de saber lo que de verdad sabes: abre un cuaderno en blanco e intenta
+reconstruir de memoria uno de los recorridos guiados. Lo que puedes reconstruir es tuyo.
+Lo que no, solo lo has leído.
 ```
 
 ---
 
-## Where to Go Next
+## Hacia dónde ir ahora
 
-Programming is a big country and you've walked one road through it. A few
-directions worth considering, depending on what you want to do:
+La programación es un país grande y tú has recorrido un camino a través de él. Algunas
+direcciones que vale la pena considerar, según lo que quieras hacer:
 
-### If you liked working with data
+### Si te gustó trabajar con datos
 
-**Next:** pandas properly, then a visualization library.
-Assignment 2 gave you a taste. Real proficiency with pandas is one of the most
-directly employable skills in information work — collection analysis, usage
-statistics, institutional reporting.
+**Siguiente:** pandas a fondo y luego una biblioteca de visualización.
+La tarea 2 te dio una probada. Dominar pandas de verdad es una de las habilidades con salida laboral
+más directa en el trabajo con información: análisis de colecciones, estadísticas de uso,
+informes institucionales.
 
-Start with the [pandas getting-started guides](https://pandas.pydata.org/docs/getting_started/index.html),
-then [seaborn](https://seaborn.pydata.org/) for charts.
+Empieza con las [guías de introducción de pandas](https://pandas.pydata.org/docs/getting_started/index.html) (en inglés),
+y luego [seaborn](https://seaborn.pydata.org/) (en inglés) para las gráficas.
 
-### If you liked the systems and APIs work
+### Si te gustó el trabajo con sistemas y API
 
-**Next:** more APIs, and then a small web application.
-Look at Flask or FastAPI — both let you go from "my program consumes an API" to
-"my program *is* an API." From there, automation: scripts that run on a schedule
-and do the boring parts of a job for you.
+**Siguiente:** más API y luego una pequeña aplicación web.
+Mira Flask o FastAPI: ambos te permiten pasar de "mi programa consume una API" a
+"mi programa *es* una API". Desde ahí, la automatización: scripts que se ejecutan según un horario
+y hacen por ti las partes aburridas de un trabajo.
 
-### If you liked the robotics capstone
+### Si te gustó el proyecto final de robótica
 
-**Next:** simulation with real physics, or actual hardware.
-[Webots](https://cyberbotics.com/) gives you a full simulator with a Python API.
-Or spend \$40 on a Raspberry Pi and a couple of sensors — everything you learned
-about the sense–think–act loop applies directly.
+**Siguiente:** simulación con física real, o hardware de verdad.
+[Webots](https://cyberbotics.com/) (en inglés) te da un simulador completo con una API de Python.
+O gasta \$40 en una Raspberry Pi y un par de sensores: todo lo que aprendiste
+sobre el bucle de percibir, pensar y actuar se aplica directamente.
 
-### If you're in an information-science program
+### Si estás en un programa de ciencias de la información
 
-**Next:** point Python at the systems you already work with.
-MARC records, OAI-PMH harvesting, institutional-repository APIs, link checking,
-metadata cleanup at scale. A lot of library work is repetitive in exactly the
-way computers are good at. `pymarc` is a reasonable first stop.
-
----
-
-## Keeping Your Code
-
-Your notebooks are worth more than the grade attached to them.
-
-1. **Put them on GitHub.** You made an account in Week 1. A public repository of
-   coursework is a perfectly respectable thing to point an employer at.
-2. **Write a README.** One paragraph per project: what it does, how to run it,
-   what you'd change. Future-you will not remember.
-3. **Keep the capstone somewhere findable.** It's the most substantial thing you
-   built, and it demonstrates OOP, control flow, data structures, and
-   documentation all at once.
+**Siguiente:** apunta Python a los sistemas con los que ya trabajas.
+Registros MARC, recolección con OAI-PMH, API de repositorios institucionales, comprobación de enlaces,
+limpieza de metadatos a gran escala. Gran parte del trabajo bibliotecario es repetitivo justo de la
+forma en que las computadoras lo hacen bien. `pymarc` es un buen primer paso.
 
 ---
 
-## How to Keep Learning
+## Conserva tu código
 
-The honest answer is: build things you actually want to exist. Tutorials teach
-you syntax; projects teach you programming. The gap between the two is where
-most people stall, and the only way across is to pick something small,
-personally useful, and slightly beyond you — then finish it.
+Tus cuadernos valen más que la calificación que llevan.
 
-A few habits worth keeping:
-
-- **Read other people's code.** Pick a small library on GitHub and read it.
-- **Keep a snippets file.** Every time you solve something fiddly, save it.
-- **Stay stuck productively.** Fifteen minutes on your own, then ask. Both halves
-  of that rule matter.
-- **Come back to the docs.** You'll understand [the tutorial](https://docs.python.org/3/tutorial/)
-  very differently now than you would have in August.
+1. **Súbelos a GitHub.** Creaste una cuenta en la semana 1. Un repositorio público con
+   tus trabajos del curso es algo perfectamente respetable para mostrarle a un empleador.
+2. **Escribe un README.** Un párrafo por proyecto: qué hace, cómo ejecutarlo,
+   qué cambiarías. Tu yo del futuro no lo va a recordar.
+3. **Guarda el proyecto final donde se pueda encontrar.** Es lo más sustancial que
+   construiste, y demuestra a la vez la POO, el flujo de control, las estructuras de datos y
+   la documentación.
 
 ---
 
-## Thank You
+## Cómo seguir aprendiendo
 
-Teaching people to program is my favourite thing about this job, mostly because
-of the moment it clicks — and it clicks at a different week for everyone.
+La respuesta honesta es: construye cosas que de verdad quieras que existan. Los tutoriales te enseñan
+sintaxis; los proyectos te enseñan a programar. El hueco entre los dos es donde
+la mayoría de la gente se estanca, y la única forma de cruzarlo es elegir algo pequeño,
+útil para ti y un poco por encima de tu nivel, y terminarlo.
 
-Thank you for the questions, for the code you typed out by hand when copying
-would have been faster, and for being patient with a course that asks you to be
-confused on purpose for fifteen weeks.
+Algunos hábitos que vale la pena conservar:
 
-If you build something you're proud of after this course ends, I'd genuinely like
-to hear about it.
+- **Lee el código de otras personas.** Elige una biblioteca pequeña en GitHub y léela.
+- **Ten un archivo de fragmentos.** Cada vez que resuelvas algo engorroso, guárdalo.
+- **Atáscate de forma productiva.** Quince minutos por tu cuenta y luego pregunta. Las dos mitades
+  de esa regla importan.
+- **Vuelve a la documentación.** Ahora entenderás [el tutorial](https://docs.python.org/es/3/tutorial/)
+  de una forma muy distinta a como lo habrías entendido en agosto.
+
+---
+
+## Gracias
+
+Enseñar a programar es lo que más me gusta de este trabajo, sobre todo por
+el momento en que todo encaja, y ese momento llega en una semana distinta para cada persona.
+
+Gracias por las preguntas, por el código que escribiste a mano cuando copiarlo
+habría sido más rápido, y por tener paciencia con un curso que te pide estar
+confundido a propósito durante quince semanas.
+
+Si construyes algo de lo que te sientas orgulloso después de que termine este curso, de verdad me gustaría
+saberlo.
 
 — **Dr. Timothy D. Bowman**
 
 ---
 
 ```{note}
-**One last practical thing.** This book stays online after the semester ends. The
-walkthroughs, the glossary, the reference list — all of it remains available, and
-none of it requires a Canvas login. Bookmark it.
+**Una última cosa práctica.** Este libro sigue en línea después de que termine el semestre. Los
+recorridos guiados, el glosario, la lista de referencias: todo sigue disponible, y
+nada de ello requiere iniciar sesión en Canvas. Guárdalo en tus marcadores.
 ```

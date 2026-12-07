@@ -1,131 +1,131 @@
-# Week 13: Robotics Simulation
+# Semana 13: Simulación robótica
 
 ## Descripción general
 
-Welcome to Week 13! This is where everything comes together. You'll apply all your Python skills to build and control a virtual robot—no hardware required!
+¡Te damos la bienvenida a la semana 13! Aquí es donde todo se junta. Vas a aplicar todas tus habilidades de Python para construir y controlar un robot virtual, ¡sin necesidad de hardware!
 
-## Watch: Robotics: Sense, Decide, Act
+## Mira: robótica, percibir, decidir, actuar
 
 :::{iframe} https://tdbowman.github.io/426python.github.io/videos/es-week13.html
 :width: 100%
 :label: week13-animation
 
-**Week 13 animation (0:58).** A virtual robot that reads its sensors and chooses what to do. Watch the code on the left, and what Python stores and prints on the right. Pause anytime.
+**Animación de la semana 13 (0:58).** Un robot virtual que lee sus sensores y elige qué hacer. Observa el código a la izquierda y, a la derecha, lo que Python guarda e imprime. Puedes pausar cuando quieras.
 :::
 
 :::{dropdown} Versión en texto de la animación
-**Set the scene**
+**Prepara la escena**
 
-- GridWorld, Robot, and GRID come from this week's textbook code. Our robot starts at row 0, col 0, heading east, among bookshelves (▥), with a goal (★).
+- GridWorld, Robot y GRID vienen del código del libro de esta semana. Nuestro robot empieza en la fila 0, columna 0, mirando al este, entre estanterías (▥), con una meta (★).
 
-**The loop**
+**El bucle**
 
-- Each tick: sense the world, decide with if/else, then act. The # comments label each part.
+- En cada paso: percibe el mundo, decide con if/else y luego actúa. Los comentarios # nombran cada parte.
 
 **Ejecútalo**
 
-- Tick 0: not at the goal, no obstacle ahead, so the else branch runs: move forward.
-- Tick 1: still clear. Move again.
-- Tick 2: `obstacle_ahead()` senses a shelf. The robot decides to turn right, and now heads south.
-- Tick 3: the way south is clear. Move.
-- Tick 4: move onto the goal square.
-- Tick 5: `at_goal()` is True, so break ends the loop early. `range(12)` was only a safety limit.
-- Five actions to reach the goal, all chosen by the robot itself.
+- Paso 0: no está en la meta ni hay un obstáculo delante, así que se ejecuta la rama else: avanzar.
+- Paso 1: sigue despejado. Avanza otra vez.
+- Paso 2: `obstacle_ahead()` detecta una estantería. El robot decide girar a la derecha y ahora va hacia el sur.
+- Paso 3: el camino hacia el sur está despejado. Avanza.
+- Paso 4: avanza hasta la casilla de la meta.
+- Paso 5: `at_goal()` es True, así que break termina el bucle antes de tiempo. `range(12)` era solo un límite de seguridad.
+- Cinco acciones para llegar a la meta, todas elegidas por el propio robot.
 
-**Key idea:** Robots sense, decide, and act, over and over. Each pass through the loop reads the sensors, picks an action with if/else, and changes the robot's state. A limit like `range(12)` keeps a confused robot from looping forever.
+**Idea clave:** los robots perciben, deciden y actúan, una y otra vez. Cada vuelta del bucle lee los sensores, elige una acción con if/else y cambia el estado del robot. Un límite como `range(12)` evita que un robot confundido se quede dando vueltas para siempre.
 :::
 
 ## Objetivos de aprendizaje
 
 Al terminar esta semana, podrás:
 
-- Design and implement a virtual robot using OOP
-- Create a grid-based simulation environment
-- Implement robot sensors (distance, obstacle detection)
-- Program decision-making algorithms
-- Use the sense-think-act control loop
-- Navigate a robot from start to goal
-- Log and analyze robot behavior
-- Debug autonomous systems
+- Diseñar e implementar un robot virtual con POO
+- Crear un entorno de simulación en forma de cuadrícula
+- Implementar sensores para el robot (distancia, detección de obstáculos)
+- Programar algoritmos de toma de decisiones
+- Usar el bucle de control de percibir, pensar y actuar
+- Llevar un robot del inicio a la meta
+- Registrar y analizar el comportamiento del robot
+- Depurar sistemas autónomos
 
 ## Temas
 
-1. **Robotics Fundamentals**
-   - What is robotics? (Sensing + Deciding + Acting)
-   - Why simulation matters
-   - Real-world applications
+1. **Fundamentos de la robótica**
+   - ¿Qué es la robótica? (percibir + decidir + actuar)
+   - Por qué importa la simulación
+   - Aplicaciones en el mundo real
 
-2. **Virtual Environment**
-   - Grid-based worlds
-   - Coordinates and positions
-   - Obstacles and goals
-   - Visualization
+2. **El entorno virtual**
+   - Mundos de cuadrícula
+   - Coordenadas y posiciones
+   - Obstáculos y metas
+   - Visualización
 
-3. **Robot Design (OOP)**
-   - Robot class structure
-   - State (position, direction, status)
-   - Methods (move, turn, sense)
-   - Inheritance for different robot types
+3. **Diseño del robot (POO)**
+   - La estructura de la clase Robot
+   - El estado (posición, dirección, situación)
+   - Los métodos (avanzar, girar, percibir)
+   - Herencia para distintos tipos de robot
 
-4. **Sensors**
-   - Virtual distance sensors
-   - Obstacle detection
-   - Goal detection
-   - Sensor data processing
+4. **Sensores**
+   - Sensores virtuales de distancia
+   - Detección de obstáculos
+   - Detección de la meta
+   - Procesamiento de los datos de los sensores
 
-5. **Decision-Making**
-   - Sense-think-act loop
-   - Conditional logic for navigation
-   - Path planning basics
-   - Handling stuck situations
+5. **Toma de decisiones**
+   - El bucle de percibir, pensar y actuar
+   - Lógica condicional para navegar
+   - Fundamentos de la planificación de rutas
+   - Qué hacer cuando el robot se atasca
 
-6. **Control Systems**
-   - Autonomous behavior
-   - Manual vs automatic control
-   - Event-driven programming
-   - Error handling
+6. **Sistemas de control**
+   - Comportamiento autónomo
+   - Control manual frente a automático
+   - Programación orientada a eventos
+   - Manejo de errores
 
 ## Tareas de esta semana
 
 ```{note}
-This week focuses on building the foundation for your final capstone project
+Esta semana se centra en construir las bases de tu proyecto final
 ```
 
-- **No formal assignment** - Focus on learning robotics concepts
-- **Prepare for Week 14** - Start planning your capstone robot
-- **Experiment** - Try different robot behaviors
-- **Weekly Discussion** - Share robot ideas
+- **Sin tarea formal**: céntrate en aprender los conceptos de robótica
+- **Prepárate para la semana 14**: empieza a planificar el robot de tu proyecto final
+- **Experimenta**: prueba distintos comportamientos del robot
+- **Discusión semanal**: comparte ideas de robots
 
 ## Conceptos clave
 
 ```{important}
-**Robotics = Sensing + Deciding + Acting**
+**Robótica = percibir + decidir + actuar**
 
-This is the core loop:
-1. **Sense** - Get information about the environment
-2. **Decide** - Process data and choose action
-3. **Act** - Execute the action
-4. **Repeat** - Loop continuously
+Este es el bucle central:
+1. **Percibir**: obtener información sobre el entorno
+2. **Decidir**: procesar los datos y elegir una acción
+3. **Actuar**: ejecutar la acción
+4. **Repetir**: dar vueltas continuamente
 ```
 
 
 ## Lecturas
 
-**Required:**
-- TBD
+**Obligatorias:**
+- Por definir
 
-**Recommended**
-- [RobotPy Documentation](https://robotpy.readthedocs.io/en/stable/)
-- [Webots - Robotics Simulation Services](https://cyberbotics.com/)
-- [Robot Framework](https://robotframework.org/)
-   - [A New Python API for Webots Robotics Simulations. July 22, 2022.](https://proceedings.scipy.org/articles/majora-212e5952-016) 
+**Recomendadas**
+- [Documentación de RobotPy](https://robotpy.readthedocs.io/en/stable/) (en inglés)
+- [Webots: servicios de simulación robótica](https://cyberbotics.com/) (en inglés)
+- [Robot Framework](https://robotframework.org/) (en inglés)
+   - [A New Python API for Webots Robotics Simulations. 22 de julio de 2022.](https://proceedings.scipy.org/articles/majora-212e5952-016) (en inglés)
 
 
 ---
 
-Let's start with [Robotics Fundamentals](robotics-basics.md)!
+¡Empecemos con los [Fundamentos de la robótica](robotics-basics.md)!
 
 ## 🤖 Primero los fundamentos: la IA y esta semana
 
-AI writes robot control loops. Safe stopping and handling missing sensor data are how you check code that moves things in the real world. This week's chapters end with an **AI check**.
+La IA escribe bucles de control para robots. Detenerse de forma segura y manejar los datos de sensores que faltan es como revisas el código que mueve cosas en el mundo real. Los capítulos de esta semana terminan con una **comprobación de IA**.
 
