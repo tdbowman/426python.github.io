@@ -46,6 +46,10 @@ If you have issues:
 - Try running the installer as administrator (Windows) or with sudo (Mac/Linux)
 - Check the [Anaconda documentation](https://docs.anaconda.com/anaconda/install/)
 
+```{note}
+**No laptop handy?** Every notebook in this book also runs on Google Colab: click **Open in Colab** at the top of a notebook page. Use your own Jupyter installation for graded work, so your files are saved on your computer.
+```
+
 ## Launching Jupyter Notebook
 
 Jupyter Notebook is an interactive environment where you can write and run Python code, add explanatory text, and see results immediately.

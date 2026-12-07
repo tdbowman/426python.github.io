@@ -99,8 +99,8 @@ pip install requests --break-system-packages
 ```python
 import requests
 
-# Make GET request
-response = requests.get("https://api.example.com/data")
+# Make GET request (JSONPlaceholder is a free practice API)
+response = requests.get("https://jsonplaceholder.typicode.com/posts/1")
 
 # Check if successful
 if response.status_code == 200:
@@ -115,16 +115,19 @@ else:
 ```python
 import requests
 
-# Get data from API
-response = requests.get("https://api.weather.com/current")
+# Get current weather for River Forest, IL from Open-Meteo (free, no API key)
+url = "https://api.open-meteo.com/v1/forecast"
+params = {"latitude": 41.89, "longitude": -87.81,
+          "current": "temperature_2m,wind_speed_10m", "temperature_unit": "fahrenheit"}
+response = requests.get(url, params=params)
 data = response.json()
 
-# Access data
-temperature = data["main"]["temp"]
-conditions = data["weather"][0]["description"]
+# Access data: JSON becomes nested dictionaries
+temperature = data["current"]["temperature_2m"]
+wind = data["current"]["wind_speed_10m"]
 
 print(f"Temperature: {temperature}°F")
-print(f"Conditions: {conditions}")
+print(f"Wind speed: {wind} km/h")
 ```
 
 ### Using API Keys
@@ -132,6 +135,8 @@ print(f"Conditions: {conditions}")
 ```python
 import requests
 
+# Pattern only: this needs a real service and your own key to run.
+# Keep real keys out of your code (this week's APIs chapter shows how).
 API_KEY = "your-api-key-here"
 url = "https://api.example.com/data"
 

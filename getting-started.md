@@ -62,6 +62,15 @@ Windows, macOS, and Linux.
 You do not need a powerful computer. Any laptop that can run a web browser
 comfortably can run everything in this course.
 
+### Two ways to run the code
+
+Every notebook in this book runs in two places:
+
+1. **On your own computer**, in Jupyter Notebook (from Anaconda) or VS Code. This is where you'll do your exercises and assignments, and where your files and databases stay between sessions.
+2. **On Google Colab**, in your browser with nothing to install. Click **Open in Colab** at the top of any notebook page and sign in with a Google account. Good for practicing on a library or lab computer. Colab sessions are temporary, so download your work (*File → Download → Download .ipynb*) before you close the tab.
+
+The code examples on the reading pages run in either place too: copy a code block into a notebook cell and run it.
+
 ```{tip}
 Install early, and open Jupyter once before Week 1 — just to confirm it launches.
 Installation problems are much easier to solve on a quiet Tuesday than fifteen
