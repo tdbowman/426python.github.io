@@ -91,7 +91,8 @@ Al terminar esta semana, podrás:
 Todas las tareas se entregan en Canvas antes de las 11:59 p. m. de la fecha indicada
 ```
 
-- **Tarea 1**: se entrega esta semana (procesamiento de datos con funciones)
+- **Ejercicio 4**: se entrega el lunes (de la semana 5)
+- **Tarea 1**: se entrega el viernes de esta semana (procesamiento de datos con funciones)
 - **Discusión semanal**: participa en el foro
 
 ## Lecturas

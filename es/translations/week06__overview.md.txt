@@ -153,3 +153,8 @@ El código de listas que escribe la IA suele funcionar. Saber la diferencia entr
 ### 25 8800397b
 - **Tarea 1**: se entrega esta semana (procesamiento de datos con funciones)
 - **Discusión semanal**: participa en el foro
+
+### 25 3b63f797
+- **Ejercicio 4**: se entrega el lunes (de la semana 5)
+- **Tarea 1**: se entrega el viernes de esta semana (procesamiento de datos con funciones)
+- **Discusión semanal**: participa en el foro

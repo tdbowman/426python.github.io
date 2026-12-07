@@ -172,3 +172,10 @@ Al terminar el Bloque 1, podrás:
   - Genera una lista de 30 temperaturas aleatorias (consulta *Crear datos de prueba con `random`* en la semana 4)
   - Escribe funciones para la media, el máximo y el mínimo
   - Documenta cada paso en un Jupyter Notebook
+
+### 20 1a6c2c8c
+### Tarea de programación
+- **Tarea 1: procesamiento de datos con funciones** (se asigna en la semana 4 y se entrega el viernes de la semana 6)
+  - Genera una lista de 30 temperaturas aleatorias (consulta *Crear datos de prueba con `random`* en la semana 4)
+  - Escribe funciones para la media, el máximo y el mínimo
+  - Documenta cada paso en un Jupyter Notebook

@@ -79,7 +79,7 @@ Programming isn't about memorizing syntax—it's about developing a new way of t
 - **Exercise 3** - Strings and Formatting 
 
 ### Programming Assignment
-- **Assignment 1: Data Processing with Functions** (assigned Week 4, due Week 6)
+- **Assignment 1: Data Processing with Functions** (assigned Week 4, due Friday of Week 6)
   - Generate a list of 30 random temperatures (see *Making Test Data with `random`* in Week 4)
   - Write functions for the mean, maximum, and minimum
   - Document each step in a Jupyter Notebook

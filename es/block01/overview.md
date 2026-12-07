@@ -79,7 +79,7 @@ Programar no consiste en memorizar sintaxis: consiste en desarrollar una nueva f
 - **Ejercicio 3**: cadenas y formato
 
 ### Tarea de programación
-- **Tarea 1: procesamiento de datos con funciones** (se asigna en la semana 4 y se entrega en la semana 6)
+- **Tarea 1: procesamiento de datos con funciones** (se asigna en la semana 4 y se entrega el viernes de la semana 6)
   - Genera una lista de 30 temperaturas aleatorias (consulta *Crear datos de prueba con `random`* en la semana 4)
   - Escribe funciones para la media, el máximo y el mínimo
   - Documenta cada paso en un Jupyter Notebook

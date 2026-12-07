@@ -145,3 +145,8 @@ La IA escribe bucles al instante, incluidos los errores de "uno de más o de men
 - **Ejercicio 4**: bucles (se asigna y se entrega esta semana)
 - **Ejercicio 3**: se entrega esta semana (de la semana 3)
 - **Discusión semanal**: participa en el foro
+
+### 25 31c3d035
+- **Ejercicio 4**: bucles (se asigna esta semana y se entrega el lunes de la semana 6)
+- **Ejercicio 3**: se entrega esta semana (de la semana 3)
+- **Discusión semanal**: participa en el foro

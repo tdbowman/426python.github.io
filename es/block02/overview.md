@@ -68,11 +68,11 @@ Los datos están en todas partes: en archivos, bases de datos, API y en lo que e
 ## 📝 Tareas de este bloque
 
 ### Ejercicios interactivos
-- **Ejercicio 4**: bucles (semana 5)
+- **Ejercicio 4**: bucles (se asigna en la semana 5 y se entrega el lunes de la semana 6)
 - **Ejercicio 5**: diccionarios (se asigna en la semana 7 y se entrega en la semana 8)
 
 ### Tareas de programación
-- **Tarea 1**: procesamiento de datos con funciones (se entrega en la semana 6)
+- **Tarea 1**: procesamiento de datos con funciones (se entrega el viernes de la semana 6)
 
 ### Evaluaciones
 - **EXAMEN PARCIAL** (semana 7)

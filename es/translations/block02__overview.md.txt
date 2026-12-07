@@ -270,3 +270,12 @@ El Bloque 3 se conecta con sistemas externos. Vas a necesitar:
 - Los ejercicios 1-4 y la tarea 1
 - Ejemplos de las discusiones semanales
 - Horas de consulta del profesor
+
+### 17 86f55723
+### Ejercicios interactivos
+- **Ejercicio 4**: bucles (se asigna en la semana 5 y se entrega el lunes de la semana 6)
+- **Ejercicio 5**: diccionarios (se asigna en la semana 7 y se entrega en la semana 8)
+
+### 18 efa33f19
+### Tareas de programación
+- **Tarea 1**: procesamiento de datos con funciones (se entrega el viernes de la semana 6)

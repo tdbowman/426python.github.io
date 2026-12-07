@@ -68,11 +68,11 @@ Data is everywhere—in files, databases, APIs, and user input. Block 2 teaches 
 ## 📝 Assignments in This Block
 
 ### Interactive Exercises
-- **Exercise 4** - Loops (Week 5)
+- **Exercise 4** - Loops (assigned Week 5, due Monday of Week 6)
 - **Exercise 5** - Dictionaries (assigned Week 7, due Week 8)
 
 ### Programming Assignments
-- **Assignment 1** - Data Processing with Functions (due Week 6)
+- **Assignment 1** - Data Processing with Functions (due Friday of Week 6)
 
 ### Assessments
 - **MIDTERM EXAM** (Week 7)
